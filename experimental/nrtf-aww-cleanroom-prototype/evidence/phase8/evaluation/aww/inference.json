@@ -1,0 +1,624 @@
+{
+  "pre_reload": [
+    {
+      "prompt": "The quick alpha follows the slow beta",
+      "prompt_ids": [
+        488,
+        553,
+        490,
+        528,
+        573,
+        567,
+        498
+      ],
+      "generated_ids": [
+        488,
+        553,
+        490,
+        528,
+        573,
+        567,
+        498,
+        2
+      ],
+      "decoded": "The quick alpha follows the slow beta",
+      "decoded_atoms": [
+        "The",
+        "quick",
+        "alpha",
+        "follows",
+        "the",
+        "slow",
+        "beta",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0008364999666810036,
+      "generated_count": 1
+    },
+    {
+      "prompt": "alpha",
+      "prompt_ids": [
+        490
+      ],
+      "generated_ids": [
+        490,
+        495,
+        547,
+        581,
+        378,
+        517,
+        580,
+        2
+      ],
+      "decoded": "alpha and omega transforms 93 epsilon tokens.",
+      "decoded_atoms": [
+        "alpha",
+        "and",
+        "omega",
+        "transforms",
+        "93",
+        "epsilon",
+        "tokens.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.002714799949899316,
+      "generated_count": 7
+    },
+    {
+      "prompt": "First gamma connects delta; then epsilon transforms 123; finally café follows alpha.",
+      "prompt_ids": [
+        416,
+        529,
+        507,
+        511,
+        574,
+        517,
+        581,
+        1,
+        527,
+        505,
+        528,
+        492
+      ],
+      "generated_ids": [
+        416,
+        529,
+        507,
+        511,
+        574,
+        517,
+        581,
+        1,
+        527,
+        505,
+        528,
+        492,
+        2
+      ],
+      "decoded": "First gamma connects delta; then epsilon transforms finally café follows alpha.",
+      "decoded_atoms": [
+        "First",
+        "gamma",
+        "connects",
+        "delta;",
+        "then",
+        "epsilon",
+        "transforms",
+        "<unk>",
+        "finally",
+        "café",
+        "follows",
+        "alpha.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0008018000517040491,
+      "generated_count": 1
+    },
+    {
+      "prompt": "The novel omega avoids sigma, while 世界 requires eta.",
+      "prompt_ids": [
+        488,
+        545,
+        547,
+        497,
+        563,
+        582,
+        593,
+        561,
+        524
+      ],
+      "generated_ids": [
+        488,
+        545,
+        547,
+        497,
+        563,
+        582,
+        593,
+        561,
+        524,
+        497,
+        571,
+        497,
+        2
+      ],
+      "decoded": "The novel omega avoids sigma, while 世界 requires eta. avoids stable avoids",
+      "decoded_atoms": [
+        "The",
+        "novel",
+        "omega",
+        "avoids",
+        "sigma,",
+        "while",
+        "世界",
+        "requires",
+        "eta.",
+        "avoids",
+        "stable",
+        "avoids",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0040480000898242,
+      "generated_count": 4
+    },
+    {
+      "prompt": "Q17: does alpha connect beta? A: yes, gamma does.",
+      "prompt_ids": [
+        1,
+        515,
+        490,
+        1,
+        502,
+        414,
+        583,
+        529,
+        516
+      ],
+      "generated_ids": [
+        1,
+        515,
+        490,
+        1,
+        502,
+        414,
+        583,
+        529,
+        516,
+        2
+      ],
+      "decoded": "does alpha beta? A: yes, gamma does.",
+      "decoded_atoms": [
+        "<unk>",
+        "does",
+        "alpha",
+        "<unk>",
+        "beta?",
+        "A:",
+        "yes,",
+        "gamma",
+        "does.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.001456800033338368,
+      "generated_count": 1
+    },
+    {
+      "prompt": "rare907 transforms zeta",
+      "prompt_ids": [
+        560,
+        581,
+        584
+      ],
+      "generated_ids": [
+        560,
+        581,
+        584,
+        528,
+        64,
+        555,
+        500,
+        2
+      ],
+      "decoded": "rare907 transforms zeta follows -> quiet beta.",
+      "decoded_atoms": [
+        "rare907",
+        "transforms",
+        "zeta",
+        "follows",
+        "->",
+        "quiet",
+        "beta.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.006888900068588555,
+      "generated_count": 5
+    },
+    {
+      "prompt": "café 世界 Привет",
+      "prompt_ids": [
+        505,
+        593,
+        589
+      ],
+      "generated_ids": [
+        505,
+        593,
+        589,
+        575,
+        574,
+        584,
+        514,
+        581,
+        527,
+        505,
+        528,
+        577,
+        2
+      ],
+      "decoded": "café 世界 Привет theta then zeta dense; transforms finally café follows theta.",
+      "decoded_atoms": [
+        "café",
+        "世界",
+        "Привет",
+        "theta",
+        "then",
+        "zeta",
+        "dense;",
+        "transforms",
+        "finally",
+        "café",
+        "follows",
+        "theta.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.00791500008199364,
+      "generated_count": 10
+    },
+    {
+      "prompt": "",
+      "prompt_ids": [
+        2
+      ],
+      "generated_ids": [
+        2,
+        495,
+        562,
+        561,
+        309,
+        547,
+        580,
+        2
+      ],
+      "decoded": "",
+      "decoded_atoms": [
+        "<eos>",
+        "and",
+        "sigma",
+        "requires",
+        "774",
+        "omega",
+        "tokens.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.00401649996638298,
+      "generated_count": 7
+    }
+  ],
+  "post_reload": [
+    {
+      "prompt": "The quick alpha follows the slow beta",
+      "prompt_ids": [
+        488,
+        553,
+        490,
+        528,
+        573,
+        567,
+        498
+      ],
+      "generated_ids": [
+        488,
+        553,
+        490,
+        528,
+        573,
+        567,
+        498,
+        2
+      ],
+      "decoded": "The quick alpha follows the slow beta",
+      "decoded_atoms": [
+        "The",
+        "quick",
+        "alpha",
+        "follows",
+        "the",
+        "slow",
+        "beta",
+        "<eos>"
+      ],
+      "latency_seconds": 0.000466400058940053,
+      "generated_count": 1
+    },
+    {
+      "prompt": "alpha",
+      "prompt_ids": [
+        490
+      ],
+      "generated_ids": [
+        490,
+        495,
+        547,
+        581,
+        378,
+        517,
+        580,
+        2
+      ],
+      "decoded": "alpha and omega transforms 93 epsilon tokens.",
+      "decoded_atoms": [
+        "alpha",
+        "and",
+        "omega",
+        "transforms",
+        "93",
+        "epsilon",
+        "tokens.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.004005299997515976,
+      "generated_count": 7
+    },
+    {
+      "prompt": "First gamma connects delta; then epsilon transforms 123; finally café follows alpha.",
+      "prompt_ids": [
+        416,
+        529,
+        507,
+        511,
+        574,
+        517,
+        581,
+        1,
+        527,
+        505,
+        528,
+        492
+      ],
+      "generated_ids": [
+        416,
+        529,
+        507,
+        511,
+        574,
+        517,
+        581,
+        1,
+        527,
+        505,
+        528,
+        492,
+        2
+      ],
+      "decoded": "First gamma connects delta; then epsilon transforms finally café follows alpha.",
+      "decoded_atoms": [
+        "First",
+        "gamma",
+        "connects",
+        "delta;",
+        "then",
+        "epsilon",
+        "transforms",
+        "<unk>",
+        "finally",
+        "café",
+        "follows",
+        "alpha.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0005172000965103507,
+      "generated_count": 1
+    },
+    {
+      "prompt": "The novel omega avoids sigma, while 世界 requires eta.",
+      "prompt_ids": [
+        488,
+        545,
+        547,
+        497,
+        563,
+        582,
+        593,
+        561,
+        524
+      ],
+      "generated_ids": [
+        488,
+        545,
+        547,
+        497,
+        563,
+        582,
+        593,
+        561,
+        524,
+        497,
+        571,
+        497,
+        2
+      ],
+      "decoded": "The novel omega avoids sigma, while 世界 requires eta. avoids stable avoids",
+      "decoded_atoms": [
+        "The",
+        "novel",
+        "omega",
+        "avoids",
+        "sigma,",
+        "while",
+        "世界",
+        "requires",
+        "eta.",
+        "avoids",
+        "stable",
+        "avoids",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0028879999881610274,
+      "generated_count": 4
+    },
+    {
+      "prompt": "Q17: does alpha connect beta? A: yes, gamma does.",
+      "prompt_ids": [
+        1,
+        515,
+        490,
+        1,
+        502,
+        414,
+        583,
+        529,
+        516
+      ],
+      "generated_ids": [
+        1,
+        515,
+        490,
+        1,
+        502,
+        414,
+        583,
+        529,
+        516,
+        2
+      ],
+      "decoded": "does alpha beta? A: yes, gamma does.",
+      "decoded_atoms": [
+        "<unk>",
+        "does",
+        "alpha",
+        "<unk>",
+        "beta?",
+        "A:",
+        "yes,",
+        "gamma",
+        "does.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0004285000031813979,
+      "generated_count": 1
+    },
+    {
+      "prompt": "rare907 transforms zeta",
+      "prompt_ids": [
+        560,
+        581,
+        584
+      ],
+      "generated_ids": [
+        560,
+        581,
+        584,
+        528,
+        64,
+        555,
+        500,
+        2
+      ],
+      "decoded": "rare907 transforms zeta follows -> quiet beta.",
+      "decoded_atoms": [
+        "rare907",
+        "transforms",
+        "zeta",
+        "follows",
+        "->",
+        "quiet",
+        "beta.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0027297999477013946,
+      "generated_count": 5
+    },
+    {
+      "prompt": "café 世界 Привет",
+      "prompt_ids": [
+        505,
+        593,
+        589
+      ],
+      "generated_ids": [
+        505,
+        593,
+        589,
+        575,
+        574,
+        584,
+        514,
+        581,
+        527,
+        505,
+        528,
+        577,
+        2
+      ],
+      "decoded": "café 世界 Привет theta then zeta dense; transforms finally café follows theta.",
+      "decoded_atoms": [
+        "café",
+        "世界",
+        "Привет",
+        "theta",
+        "then",
+        "zeta",
+        "dense;",
+        "transforms",
+        "finally",
+        "café",
+        "follows",
+        "theta.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.0038926999550312757,
+      "generated_count": 10
+    },
+    {
+      "prompt": "",
+      "prompt_ids": [
+        2
+      ],
+      "generated_ids": [
+        2,
+        495,
+        562,
+        561,
+        309,
+        547,
+        580,
+        2
+      ],
+      "decoded": "",
+      "decoded_atoms": [
+        "<eos>",
+        "and",
+        "sigma",
+        "requires",
+        "774",
+        "omega",
+        "tokens.",
+        "<eos>"
+      ],
+      "latency_seconds": 0.004778799950145185,
+      "generated_count": 7
+    }
+  ],
+  "reload_determinism": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "adapter": "nrtf_aww_cleanroom",
+  "decoded_with": "the same installed tokenizer used for training"
+}

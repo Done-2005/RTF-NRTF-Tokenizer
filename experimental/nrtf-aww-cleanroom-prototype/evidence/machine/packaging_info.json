@@ -1,0 +1,15 @@
+{
+  "wheel_members": [
+    "nrtf_aww_cleanroom/__init__.py",
+    "nrtf_aww_cleanroom/tokenizer.py",
+    "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/METADATA",
+    "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/WHEEL",
+    "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/top_level.txt",
+    "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/RECORD"
+  ],
+  "has_record": true,
+  "has_metadata": true,
+  "metadata": "Metadata-Version: 2.4\r\nName: nrtf-aww-cleanroom-prototype\r\nVersion: 0.1.0\r\nSummary: Independent clean-room Atomic Whole-Word tokenizer prototype for NRTF (internal research/evaluation; rights and distribution review pending)\r\nAuthor: NRTF Clean-Room Prototype Contributors (unverified)\r\nClassifier: Private :: Do Not Upload\r\nClassifier: Programming Language :: Python :: 3\r\nRequires-Python: >=3.10\r\nDescription-Content-Type: text/markdown\r\n\r\n# nrtf-aww-cleanroom-prototype\r\n\r\nIndependent clean-room Atomic Whole-Word (AWW) tokenizer prototype for the NRTF workstream.\r\n\r\n## Status\r\n- Internal research/evaluation prototype.\r\n- Rights and distribution review pending.\r\n- **Not** a repaired build of original `nrtf-aww-experiment` 0.1.0.\r\n- **Not** canonical NRTF/AWW.\r\n- **Not** authorized for public distribution.\r\n\r\n## Identity\r\n- Distribution: `nrtf-aww-cleanroom-prototype`\r\n- Import package: `nrtf_aww_cleanroom`\r\n- Version: `0.1.0`\r\n\r\n## Contract (implemented)\r\n- Atomic whole-word tokenization, whitespace-delimited boundaries (`str.split()` over NFC-normalized text).\r\n- Explicit NFC Unicode normalization before tokenization.\r\n- Special tokens: `<pad>=0`, `<unk>=1`, `<eos>=2`.\r\n- Deterministic vocabulary construction and token IDs.\r\n- Unknown policies: `unk` (map to `<unk>`) or `error` (raise).\r\n- Strict decode: rejects invalid IDs/types/out-of-range/bool.\r\n- Deterministic JSON serialization/deserialization with integrity validation.\r\n- Fresh-process save/load verification supported by tests.\r\n\r\n## Non-goals / exclusions\r\n- No casing/punctuation/stemming/subword/byte fallback/BPE behavior.\r\n- No claim of equivalence to original AWW 0.1.0.\r\n- No RTF dependency or RTF artifact reuse.\r\n\r\n## Build\r\n```bash\r\npython -m build\r\n```\r\n\r\n## Test\r\n```bash\r\npython -m pytest -q\r\n```\r\n\r\n## OOV tool\r\nSee `scripts/measure_oov.py`. Historical 25.12% remains `HISTORICAL_UNVALIDATED`.\r\n",
+  "record_lines": 6,
+  "record_missing_files": []
+}

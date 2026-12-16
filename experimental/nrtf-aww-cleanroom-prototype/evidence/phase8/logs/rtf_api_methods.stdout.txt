@@ -1,0 +1,126 @@
+{
+  "RTFTokenizer": {
+    "doc": null,
+    "methods": [
+      {
+        "name": "attach_connection",
+        "signature": "(self, conn) -> \"'RTFTokenizer'\"",
+        "doc": "Attach/restore a DB connection for a DB-backed kind.\n\nThis does not serialize credentials and does not invent a database.\nIt rebinds the in-memory DB-backed tokenizer to a caller-supplied\nconnection compatible with the fitted vocabulary/DB schema."
+      },
+      {
+        "name": "cross_domain",
+        "signature": "(self, subj: 'str', rel=None, obj=None)",
+        "doc": null
+      },
+      {
+        "name": "decode",
+        "signature": "(self, ids: 'list[int]') -> 'list[str]'",
+        "doc": null
+      },
+      {
+        "name": "decode_atoms",
+        "signature": "(self, ids: 'list[int]') -> 'list[tuple]'",
+        "doc": null
+      },
+      {
+        "name": "encode_document",
+        "signature": "(self, document_id: 'int') -> 'list[int]'",
+        "doc": null
+      },
+      {
+        "name": "encode_text",
+        "signature": "(self, text: 'str', language: 'str | None' = None, *, filename: 'str | None' = None) -> 'list[int]'",
+        "doc": "Encode raw text. Default behavior preserved; OOV report is additive."
+      },
+      {
+        "name": "encode_text_report",
+        "signature": "(self, text: 'str', language: 'str | None' = None, *, filename: 'str | None' = None) -> 'dict[str, Any]'",
+        "doc": "Additive OOV observability (OA-07). Default encoding unchanged."
+      },
+      {
+        "name": "encode_tool_call",
+        "signature": "(self, fn_call) -> 'list[int]'",
+        "doc": "Encode a function-call spec (dict or list of dicts) to ids."
+      },
+      {
+        "name": "fit",
+        "signature": "(self, conn=None) -> \"'RTFTokenizer'\"",
+        "doc": null
+      },
+      {
+        "name": "fit_texts",
+        "signature": "(self, texts, languages=None, *, filenames=None) -> \"'RTFTokenizer'\"",
+        "doc": "Fit a vocabulary from raw texts (no DB).\n\n- kind='char':   character vocabulary over the strings.\n- kind='atoms':  [T,R,V] vocabulary over campaign domains.\n  Each item may be a str or a function-call dict -> tool atoms.\n- filenames is an optional keyword-only sequence aligned with texts;\n  a bare string is applied to every item. Filename evidence is used\n  only when no explicit language is supplied."
+      },
+      {
+        "name": "fit_tool_examples",
+        "signature": "(self, examples) -> \"'RTFTokenizer'\"",
+        "doc": "Add function-call specs to the atoms vocabulary."
+      },
+      {
+        "name": "from_dict",
+        "signature": "(data: 'dict[str, Any]', *, strict_invalid_ids: 'bool' = False) -> \"'RTFTokenizer'\"",
+        "doc": null
+      },
+      {
+        "name": "id_to_token",
+        "signature": "(self, token_id: 'int') -> 'str'",
+        "doc": null
+      },
+      {
+        "name": "load",
+        "signature": "(path, *, strict_invalid_ids: 'bool' = False) -> \"'RTFTokenizer'\"",
+        "doc": null
+      },
+      {
+        "name": "relationships",
+        "signature": "(self, tag: 'str')",
+        "doc": null
+      },
+      {
+        "name": "respond_relation",
+        "signature": "(self, subj: 'str', rel=None, obj=None) -> 'list[str]'",
+        "doc": null
+      },
+      {
+        "name": "save",
+        "signature": "(self, path) -> 'str'",
+        "doc": null
+      },
+      {
+        "name": "token_to_id",
+        "signature": "(self, token: 'str') -> 'int'",
+        "doc": null
+      },
+      {
+        "name": "validate",
+        "signature": "(self) -> 'list[dict]'",
+        "doc": "Structural/schema guards over the fitted vocabulary."
+      },
+      {
+        "name": "vocab",
+        "signature": "(self) -> 'dict[str, int]'",
+        "doc": "Immutable snapshot of the token->id vocabulary."
+      }
+    ]
+  },
+  "ConventionalTokenizer": {
+    "doc": "Char-level control baseline over raw source text.",
+    "methods": [
+      {
+        "name": "encode",
+        "signature": "(self, text: 'str') -> 'list[int]'",
+        "doc": null
+      },
+      {
+        "name": "fit",
+        "signature": "(self, texts: 'list[str]') -> \"'ConventionalTokenizer'\"",
+        "doc": null
+      }
+    ]
+  },
+  "tokenize_text": {
+    "signature": "(text: 'str', language: 'str | None' = None, filename: 'str | None' = None) -> 'tuple[str, list[tuple[str, str]]]'",
+    "doc": "Tokenize raw text into (concept, value) atoms for one domain."
+  }
+}

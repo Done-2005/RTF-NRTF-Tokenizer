@@ -1,0 +1,453 @@
+{
+  "vocab": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2,
+    "alpha": 3,
+    "beta": 4,
+    "hello": 5,
+    "world": 6
+  },
+  "rows": [
+    {
+      "scenario": "eos_begin",
+      "seq": [
+        2,
+        5,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "eos_begin",
+      "seq": [
+        2,
+        5,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": ""
+    },
+    {
+      "scenario": "eos_begin",
+      "seq": [
+        2,
+        5,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "eos_begin",
+      "seq": [
+        2,
+        5,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "<eos> hello world"
+    },
+    {
+      "scenario": "eos_middle",
+      "seq": [
+        5,
+        2,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello"
+    },
+    {
+      "scenario": "eos_middle",
+      "seq": [
+        5,
+        2,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "hello"
+    },
+    {
+      "scenario": "eos_middle",
+      "seq": [
+        5,
+        2,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "eos_middle",
+      "seq": [
+        5,
+        2,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "hello <eos> world"
+    },
+    {
+      "scenario": "eos_end",
+      "seq": [
+        5,
+        6,
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "eos_end",
+      "seq": [
+        5,
+        6,
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "hello world"
+    },
+    {
+      "scenario": "eos_end",
+      "seq": [
+        5,
+        6,
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "eos_end",
+      "seq": [
+        5,
+        6,
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "hello world <eos>"
+    },
+    {
+      "scenario": "after_eos_tokens",
+      "seq": [
+        5,
+        2,
+        6,
+        5
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello"
+    },
+    {
+      "scenario": "after_eos_tokens",
+      "seq": [
+        5,
+        2,
+        6,
+        5
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "hello"
+    },
+    {
+      "scenario": "after_eos_tokens",
+      "seq": [
+        5,
+        2,
+        6,
+        5
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world hello"
+    },
+    {
+      "scenario": "after_eos_tokens",
+      "seq": [
+        5,
+        2,
+        6,
+        5
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "hello <eos> world hello"
+    },
+    {
+      "scenario": "multiple_eos",
+      "seq": [
+        5,
+        2,
+        2,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello"
+    },
+    {
+      "scenario": "multiple_eos",
+      "seq": [
+        5,
+        2,
+        2,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "hello"
+    },
+    {
+      "scenario": "multiple_eos",
+      "seq": [
+        5,
+        2,
+        2,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "multiple_eos",
+      "seq": [
+        5,
+        2,
+        2,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "hello <eos> <eos> world"
+    },
+    {
+      "scenario": "pad_before_after_eos",
+      "seq": [
+        0,
+        5,
+        2,
+        0,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello"
+    },
+    {
+      "scenario": "pad_before_after_eos",
+      "seq": [
+        0,
+        5,
+        2,
+        0,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "<pad> hello"
+    },
+    {
+      "scenario": "pad_before_after_eos",
+      "seq": [
+        0,
+        5,
+        2,
+        0,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "pad_before_after_eos",
+      "seq": [
+        0,
+        5,
+        2,
+        0,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "<pad> hello <eos> <pad> world"
+    },
+    {
+      "scenario": "unk_before_after_eos",
+      "seq": [
+        1,
+        5,
+        2,
+        1,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": "hello"
+    },
+    {
+      "scenario": "unk_before_after_eos",
+      "seq": [
+        1,
+        5,
+        2,
+        1,
+        6
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "<unk> hello"
+    },
+    {
+      "scenario": "unk_before_after_eos",
+      "seq": [
+        1,
+        5,
+        2,
+        1,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": "hello world"
+    },
+    {
+      "scenario": "unk_before_after_eos",
+      "seq": [
+        1,
+        5,
+        2,
+        1,
+        6
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "<unk> hello <eos> <unk> world"
+    },
+    {
+      "scenario": "empty",
+      "seq": [],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "empty",
+      "seq": [],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": ""
+    },
+    {
+      "scenario": "empty",
+      "seq": [],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "empty",
+      "seq": [],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": ""
+    },
+    {
+      "scenario": "only_specials",
+      "seq": [
+        0,
+        1,
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "only_specials",
+      "seq": [
+        0,
+        1,
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": "<pad> <unk>"
+    },
+    {
+      "scenario": "only_specials",
+      "seq": [
+        0,
+        1,
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "only_specials",
+      "seq": [
+        0,
+        1,
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "<pad> <unk> <eos>"
+    },
+    {
+      "scenario": "only_eos",
+      "seq": [
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "only_eos",
+      "seq": [
+        2
+      ],
+      "stop_at_eos": true,
+      "skip_special": false,
+      "output": ""
+    },
+    {
+      "scenario": "only_eos",
+      "seq": [
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": true,
+      "output": ""
+    },
+    {
+      "scenario": "only_eos",
+      "seq": [
+        2
+      ],
+      "stop_at_eos": false,
+      "skip_special": false,
+      "output": "<eos>"
+    }
+  ]
+}

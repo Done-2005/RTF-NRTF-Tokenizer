@@ -1,0 +1,10 @@
+Name: nrtf-aww-cleanroom-prototype
+Version: 0.1.0
+Summary: Independent clean-room Atomic Whole-Word tokenizer prototype for NRTF (internal research/evaluation; rights and distribution review pending)
+Home-page: 
+Author: NRTF Clean-Room Prototype Contributors (unverified)
+Author-email: 
+License: 
+Location: <workspace>/NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence\phase8\environment\phase8_env_nrtf_aww\Lib\site-packages
+Requires: 
+Required-by: 

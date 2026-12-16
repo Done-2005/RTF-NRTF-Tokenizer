@@ -1,0 +1,2 @@
+Processing <user_home>/rtf-v5\nrtf_aww_cleanroom_implementation_001\dist\nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl
+nrtf-aww-cleanroom-prototype is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.

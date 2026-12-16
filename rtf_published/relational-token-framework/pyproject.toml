@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relational-token-framework"
+version = "0.2.1"
+description = "Relational Token Framework: TAG/ROW/VALUE/CELL representation, [T,R,V] and canonical typed-atom tokenizers, structural registries and the Copy-3 architecture"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["tokenizer", "relational", "representation", "language-model"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+torch = ["torch"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

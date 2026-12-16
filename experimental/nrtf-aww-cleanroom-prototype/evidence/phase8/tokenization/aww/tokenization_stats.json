@@ -1,0 +1,163 @@
+{
+  "adapter": "nrtf_aww_cleanroom",
+  "api_info": {
+    "module": "nrtf_aww_cleanroom",
+    "module_file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Lib\\site-packages\\nrtf_aww_cleanroom\\__init__.py",
+    "version": "0.1.0",
+    "vocab_construction": "fit(texts): NFC normalize, whitespace split, sorted unique words",
+    "encode": "encode(text, add_eos=True)",
+    "decode": "decode(ids, skip_special=True, stop_at_eos=True)",
+    "specials": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2
+    },
+    "unknown_policy": "unk",
+    "normalization": "NFC",
+    "serialization": "deterministic JSON snapshot with SHA-256 integrity"
+  },
+  "tokenizer_guards": null,
+  "specials": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2
+  },
+  "max_len": 64,
+  "splits": {
+    "train": {
+      "examples": 480,
+      "total_ids_including_eos": 4678,
+      "total_non_eos_units": 4198,
+      "unknown_token_count": 0,
+      "unknown_token_rate": 0.0,
+      "truncated_sequences": 0,
+      "length_min": 8,
+      "length_max": 21,
+      "length_mean": 9.745833333333334,
+      "length_median": 10.0
+    },
+    "val": {
+      "examples": 60,
+      "total_ids_including_eos": 566,
+      "total_non_eos_units": 506,
+      "unknown_token_count": 54,
+      "unknown_token_rate": 0.1067193675889328,
+      "truncated_sequences": 0,
+      "length_min": 8,
+      "length_max": 17,
+      "length_mean": 9.433333333333334,
+      "length_median": 9.0
+    },
+    "test": {
+      "examples": 60,
+      "total_ids_including_eos": 595,
+      "total_non_eos_units": 535,
+      "unknown_token_count": 61,
+      "unknown_token_rate": 0.11401869158878504,
+      "truncated_sequences": 0,
+      "length_min": 8,
+      "length_max": 17,
+      "length_mean": 9.916666666666666,
+      "length_median": 10.0
+    }
+  },
+  "empty_input": {
+    "ids": [
+      2
+    ],
+    "decoded": "",
+    "atoms": [
+      "<eos>"
+    ]
+  },
+  "round_trip_examples": [
+    {
+      "id": "ex-0540",
+      "raw": "Sequence 701: gamma theta omega; quick slow; precedes مرحبا.",
+      "ids": [
+        487,
+        1,
+        529,
+        575,
+        550,
+        553,
+        568,
+        552,
+        592,
+        2
+      ],
+      "decoded_text": "Sequence gamma theta omega; quick slow; precedes مرحبا.",
+      "decoded_atoms": [
+        "Sequence",
+        "<unk>",
+        "gamma",
+        "theta",
+        "omega;",
+        "quick",
+        "slow;",
+        "precedes",
+        "مرحبا.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": false
+    },
+    {
+      "id": "ex-0541",
+      "raw": "zeta and alpha requires 304 omega tokens.",
+      "ids": [
+        584,
+        495,
+        490,
+        561,
+        1,
+        547,
+        580,
+        2
+      ],
+      "decoded_text": "zeta and alpha requires omega tokens.",
+      "decoded_atoms": [
+        "zeta",
+        "and",
+        "alpha",
+        "requires",
+        "<unk>",
+        "omega",
+        "tokens.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": false
+    },
+    {
+      "id": "ex-0542",
+      "raw": "The bright zeta follows the quiet theta.",
+      "ids": [
+        488,
+        503,
+        584,
+        528,
+        573,
+        555,
+        577,
+        2
+      ],
+      "decoded_text": "The bright zeta follows the quiet theta.",
+      "decoded_atoms": [
+        "The",
+        "bright",
+        "zeta",
+        "follows",
+        "the",
+        "quiet",
+        "theta.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": true
+    }
+  ],
+  "persistence": {
+    "path": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\tokenization\\nrtf_aww_cleanroom\\tokenizer_state.json",
+    "vocab_size_before": 597,
+    "vocab_size_after": 597,
+    "probe_ids_equal": true
+  }
+}

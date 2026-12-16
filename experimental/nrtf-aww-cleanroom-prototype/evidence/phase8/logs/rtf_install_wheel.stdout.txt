@@ -1,0 +1,3 @@
+Processing .\RTF_NRTF_PHASE7_RTF_IMPLEMENTATION_001\dist_phase8\relational_token_framework-0.2.2rc1-py3-none-any.whl
+Installing collected packages: relational-token-framework
+Successfully installed relational-token-framework-0.2.2rc1

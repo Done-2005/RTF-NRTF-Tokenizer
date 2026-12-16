@@ -1,0 +1,1 @@
+{"version": "0.1.0", "file": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_install_1d8fcw5b\\venv\\Lib\\site-packages\\nrtf_aww_cleanroom\\__init__.py", "cwd": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_install_1d8fcw5b"}

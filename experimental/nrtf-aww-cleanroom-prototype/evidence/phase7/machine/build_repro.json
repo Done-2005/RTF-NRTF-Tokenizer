@@ -1,0 +1,34 @@
+[
+  {
+    "cmd": [
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-m",
+      "build"
+    ],
+    "cwd": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_build1_0az5pg_r\\src",
+    "rc": 0,
+    "stdout": "evidence/phase7/logs/build_1.stdout.txt",
+    "stderr": "evidence/phase7/logs/build_1.stderr.txt",
+    "tmp": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_build1_0az5pg_r\\src",
+    "artifacts": {
+      "nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl": "7a32d17c21f37b40b7f18b522efd8eec909b6e5ec1834911960e184226683d9d",
+      "nrtf_aww_cleanroom_prototype-0.1.0.tar.gz": "c09d1a0778b200c8794dd174147f19ed5351c0e693366e21ee016c0b26e2e3a7"
+    }
+  },
+  {
+    "cmd": [
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-m",
+      "build"
+    ],
+    "cwd": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_build2_hivtjtlm\\src",
+    "rc": 0,
+    "stdout": "evidence/phase7/logs/build_2.stdout.txt",
+    "stderr": "evidence/phase7/logs/build_2.stderr.txt",
+    "tmp": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_p7_build2_hivtjtlm\\src",
+    "artifacts": {
+      "nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl": "7baee5ae71440b2239f7fa862415a2664b0ee6b7e2d0ea5482133b17f4e8ae47",
+      "nrtf_aww_cleanroom_prototype-0.1.0.tar.gz": "757c7d58bfa9a3ec56bad9b36e47f78c9b05f559b75529819d3e96691b0c5a53"
+    }
+  }
+]

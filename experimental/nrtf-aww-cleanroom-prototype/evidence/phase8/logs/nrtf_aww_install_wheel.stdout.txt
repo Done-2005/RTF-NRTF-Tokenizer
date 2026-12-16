@@ -1,0 +1,3 @@
+Processing .\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\dist\nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl
+Installing collected packages: nrtf-aww-cleanroom-prototype
+Successfully installed nrtf-aww-cleanroom-prototype-0.1.0

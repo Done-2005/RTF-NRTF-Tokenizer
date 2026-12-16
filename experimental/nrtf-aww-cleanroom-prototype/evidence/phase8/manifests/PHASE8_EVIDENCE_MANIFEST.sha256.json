@@ -1,0 +1,620 @@
+{
+  "scope": "phase8 evidence excluding environment venv contents; evidence manifest excludes itself to avoid self-hash circularity",
+  "files": [
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/adapters/__pycache__/phase8_adapters.cpython-312.pyc",
+      "bytes": 11062,
+      "sha256": "461308d14ac413436dd1451989023eb06ab02467373648dd923426152108629b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/adapters/phase8_adapters.py",
+      "bytes": 6354,
+      "sha256": "e4e446d09a228879a3948b993e7f0b9ed33cca77ccb6953a55b3b3a28149728f"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/dataset/synthetic_dataset.json",
+      "bytes": 78389,
+      "sha256": "5e71008e310dd91a5e17eb932517d55aad05319152d017f685950a49f0aca979"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/evaluation/aww/inference.json",
+      "bytes": 11269,
+      "sha256": "d8f8a1b8f6be68e6eed59c0da968bb760355deaf62d95ada2fbcb1608e5e4cf2"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/evaluation/aww/metrics.json",
+      "bytes": 945,
+      "sha256": "d33e4be361e87c204018cfba7fb3fdb665fad97afd442818128c301375035797"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/evaluation/aww/metrics_pre_checkpoint_fix.json",
+      "bytes": 800,
+      "sha256": "0af70efc7430f9ab11fa8473fc96036936aba46be629f58437d6c10c82ebb20a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/evaluation/rtf/inference.json",
+      "bytes": 22679,
+      "sha256": "f18ed696c676b453528562afb3916f3196fb11d9eb70282b17aa08ad48d6fb8a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/evaluation/rtf/metrics.json",
+      "bytes": 946,
+      "sha256": "9a2bf2fbdfa6042fda70b372c4507cf6b8edea28afcc20cd1f7e4365883df994"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_api_inspection.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_api_inspection.stdout.txt",
+      "bytes": 1048,
+      "sha256": "a2bd839117449f6529e9e31677edd78a71156adb46cddfed8e95fc67d36fd74b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow.stdout.txt",
+      "bytes": 5784,
+      "sha256": "1e7e1ad63a4db774b7d845320f7f36cb0e9dec9daa32ce53fa951c697276d345"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt1.stderr.txt",
+      "bytes": 2942,
+      "sha256": "969f67927f4bed27f4b241f14a32baf37c9622847a5e8b2e4c58e382cd998e86"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt1.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt2.stderr.txt",
+      "bytes": 4504,
+      "sha256": "5f13003f74fa3f728015a4fdd35881a6eddc33ed4215ea2e53f0f3c82bbcf5a1"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt2.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt3.stderr.txt",
+      "bytes": 5514,
+      "sha256": "cfe4085a30d61efe13a4befefd7b48ccc43af401860d50848987a7b3b534f503"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt3.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt4.stderr.txt",
+      "bytes": 2442,
+      "sha256": "472a607c5debff29493bfc536a2bf2f5ecc3691f47d73762bec24f0416a10ae6"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt4.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt5.stderr.txt",
+      "bytes": 3096,
+      "sha256": "6e5de12b13ea30604fbe005a12679ee3ffeda8aba8723406d5a17d64960aa10f"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_attempt5.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_run_pre_checkpoint_fix.stderr.txt",
+      "bytes": 1540,
+      "sha256": "07f5925f6184dc3183eb2b594bd8884d2361dc9d82e86603ffa00f159a568d96"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_run_pre_checkpoint_fix.stdout.txt",
+      "bytes": 5492,
+      "sha256": "8cf77f97fff0157258c7ef45e2a6b1914386658ebbcbf73819733edad297c18b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_run_pre_final_fixes.stderr.txt",
+      "bytes": 1540,
+      "sha256": "07f5925f6184dc3183eb2b594bd8884d2361dc9d82e86603ffa00f159a568d96"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/aww_workflow_run_pre_final_fixes.stdout.txt",
+      "bytes": 5492,
+      "sha256": "8cf77f97fff0157258c7ef45e2a6b1914386658ebbcbf73819733edad297c18b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/generate_reports.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/generate_reports.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_import_verify.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_import_verify.stdout.txt",
+      "bytes": 912,
+      "sha256": "a01bd4cf31d511258b6e9bf3f1896ca9976fc42417e0790619211edddc69b8ee"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_install_runtime.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_install_runtime.stdout.txt",
+      "bytes": 2144,
+      "sha256": "8906967eb11a374d61c82e590fdd2bd1340c63313f40bba494437a00d7e35fbf"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_install_wheel.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_install_wheel.stdout.txt",
+      "bytes": 229,
+      "sha256": "a4621281f79e1dc311d4a235a62d25597713b45e15417c40628e2fc028f3d7e6"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_check.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_check.stdout.txt",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_editable.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_editable.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_show.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_show.stdout.txt",
+      "bytes": 471,
+      "sha256": "7dd5488c7a3dd14c446bba7ee659770407dca074c208b80c3104d403bcfaf7ae"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_upgrade.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_upgrade.stdout.txt",
+      "bytes": 518,
+      "sha256": "bd701b3ffe763bd3ff7cffb33334f5dbd480bedbd5427dcd5d19ea6562e2437e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_pip_version.stdout.txt",
+      "bytes": 166,
+      "sha256": "a6bf4a8e7fefc258dd0c4ec9017463cfc0218769af2e6fefaf29babefa657677"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_python_version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/nrtf_aww_python_version.stdout.txt",
+      "bytes": 16,
+      "sha256": "6a5d9f6462ca5dfc6788cfd216ba579fffd7875776ab9d9b35659be78858f73a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/prepare_dataset.log",
+      "bytes": 3464,
+      "sha256": "fde4f56b0d7e58a1ff06a7ddff2ca567a243e4f0b28d8cad78d9853441e34a73"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspect.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspect.stdout.txt",
+      "bytes": 6183,
+      "sha256": "660af7030edcc3e5227cfb35fded85f720452c94d2ff0dc0a43aa882296e0e4b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspect2.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspect2.stdout.txt",
+      "bytes": 9455,
+      "sha256": "8ddcc58d4e9ed2c0243ff70537a85a31b70a6b150961c7d806e59d424ea0136d"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspection.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_inspection.stdout.txt",
+      "bytes": 972,
+      "sha256": "2656b380b403b6b67ed925d9a211f8e3f1a26ec70e144cc1489b1b2abebbfc42"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_methods.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_api_methods.stdout.txt",
+      "bytes": 4580,
+      "sha256": "0b5d11e2585f0f537355ecbee8c2c2eec9fffb666408a953cae0ef73c18f422c"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify.stderr.txt",
+      "bytes": 610,
+      "sha256": "7b1ede391bda372147e9fd38271145daa90f90c90552edb12ff3d648c9b2b60d"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify_correct.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify_correct.stdout.txt",
+      "bytes": 1410,
+      "sha256": "fec93349f04da878c27b411b21ea966b5c8141dea0fcddf44faa6fa0b88ca016"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify_correct2.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_import_verify_correct2.stdout.txt",
+      "bytes": 1744,
+      "sha256": "664697e94f5190227f02c9bb8845eef981dfba46c45e221ac6bd4b8b22bca3a2"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_install_runtime.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_install_runtime.stdout.txt",
+      "bytes": 2146,
+      "sha256": "b724c8927cb094fab71c1e2119bac2154ace45b9f7e255606e58855c0215df6b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_install_wheel.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_install_wheel.stdout.txt",
+      "bytes": 237,
+      "sha256": "eae5064fbe8ed3ddfe73926343059fe9d061a5b2e2876090b406bc96792a5441"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_kind_probe.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_kind_probe.stdout.txt",
+      "bytes": 5643,
+      "sha256": "df2011d6063485a456903a6eab3d64f137155dfa9ab892361bf755baf2a17544"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_check.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_check.stdout.txt",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_editable.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_editable.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_show.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_show.stdout.txt",
+      "bytes": 436,
+      "sha256": "2e14ab9314fd8124dc2f4e215195f41ee626fdf3f050ab16a3e831574a3200ce"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_upgrade.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_upgrade.stdout.txt",
+      "bytes": 513,
+      "sha256": "fdc6efb6aff62c29c6b97f097e2e1cc959b6b3d45012f0d2d2d9764a92320d8d"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_pip_version.stdout.txt",
+      "bytes": 161,
+      "sha256": "08c03d6d0cd6fccc6ca98ea4db82c0f9c8bd4013c1050173328759543b4bb9dd"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_python_version.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_python_version.stdout.txt",
+      "bytes": 16,
+      "sha256": "6a5d9f6462ca5dfc6788cfd216ba579fffd7875776ab9d9b35659be78858f73a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_workflow.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/logs/rtf_workflow.stdout.txt",
+      "bytes": 5790,
+      "sha256": "202b4f3b28f99c119dbff788308c45afcd515c1733e514baf742fbc42902460e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/api_nrtf_aww.json",
+      "bytes": 6480,
+      "sha256": "62c68c4571f3aa5bc6f334731905f45e0d18b3976b4305bd666c757fdf63f63e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/api_rtf.json",
+      "bytes": 48894,
+      "sha256": "89e8bc4c40b2b9641211471e2cbce9acc06a69e84d0b511313f91148656e9a44"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/aww_run.json",
+      "bytes": 3073,
+      "sha256": "60d4443211035630ebffa01a4677e04d0ec79c057f736a9b2c46039c767dac95"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/dataset_spec.json",
+      "bytes": 1671,
+      "sha256": "fac54e9f771454ca0b3ed8543a5c0805bb7443fe7122c2c737b11c12c3207d0a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/environments.json",
+      "bytes": 10181,
+      "sha256": "cb42d4fa40aa93106439af2e058de71b4c6421a9676b0c487f4ff07f2b6a7d64"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/protected_hashes_post.json",
+      "bytes": 366,
+      "sha256": "3d6f37ad7e511cae9114936c211dbe0619bf27e9aafbed12cdd17bbdfbfe3803"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/rtf_run.json",
+      "bytes": 3077,
+      "sha256": "7601955f866c69732fd4441ad0b8f3d1b0fc59b33c6ab113dae16a879c0bc831"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/machine/wheel_identity.json",
+      "bytes": 26417,
+      "sha256": "5b1622c9fe88cbb28ac17429c4958e0b4e7c984ef21db8999abfc396996fadf8"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/manifests/PHASE8_CODE_MANIFEST.sha256.json",
+      "bytes": 2014,
+      "sha256": "d24deea6d36c4ead7612779c40030f32909c265ccd3ce1bb865f018f4004011c"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_COMPARISON_REPORT.md",
+      "bytes": 694,
+      "sha256": "7ad797ed98e8649c12fd22c016a5e9068b8434cac9ecae506dd3ceea5a5e6b62"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_COMPLETION_REPORT.md",
+      "bytes": 2298,
+      "sha256": "224d6cd29cf51f2e73cf7ff070ae0c3422a0df4211476169c4343f81e0d57c5c"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_DATASET_SPEC.md",
+      "bytes": 1618,
+      "sha256": "65c11615b74fd1032031c10a0ff5dfa773e155e452e9523b7f34c06e2b9b3bf4"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_DEFECT_AND_ITERATION_REGISTER.json",
+      "bytes": 1496,
+      "sha256": "fc76844c615b3639d835bdd180ad4d8707bf7c7b2696850abfbfa898261511a5"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_DEFECT_AND_ITERATION_REGISTER.md",
+      "bytes": 1154,
+      "sha256": "bc7c5ad95b225ddee62d0e74d409bd09a634c973d9995b885da7bab001a396a2"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_ENVIRONMENT_REPORT.md",
+      "bytes": 5826,
+      "sha256": "0058533ab2ba9f915c008189a58398eb07d79a3f4d8a609159cedf08c2d45327"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_EVALUATION_REPORT.md",
+      "bytes": 786,
+      "sha256": "0b64de844085091248026e3f7b715619ba46c258e3201aa5f2bf89aade656244"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_EXECUTION_PLAN.md",
+      "bytes": 1789,
+      "sha256": "6fa47eb8c81f33c56503196ade1ce74f859c1720653128b5d1ee7a16f976b7c5"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_INSTALLATION_REPORT.md",
+      "bytes": 1281,
+      "sha256": "dbae14c0069e5337827a7ee21c65d171b9ec048381231f363471b667d70e3d9c"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_TOKENIZATION_REPORT.md",
+      "bytes": 1773,
+      "sha256": "3db2385b9b96e4b35eadb8116a563fa5d08f5ea54657ddae0d58722dde918219"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_TRAINING_REPORT.md",
+      "bytes": 1430,
+      "sha256": "2d343502fed9e6fb258f4cf70859be9b67b5532e4dffba5d1b27a9f2a41f7518"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/reports/PHASE8_WHEEL_IDENTITY_REPORT.md",
+      "bytes": 1477,
+      "sha256": "5c4f05585b365a718328ed48ca6530d1db7a511de6263182a815533cfe5ddb9e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/__pycache__/phase8_workflow.cpython-312.pyc",
+      "bytes": 24933,
+      "sha256": "82745e7accd0b4de32280585cb336b975c3e453ca4eea7a5797536f1ae553c40"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/debug_attention.py",
+      "bytes": 691,
+      "sha256": "06dac6002f8bb80bed213ad3158aba68d30df5152f8d261f5e0b0293ae5b8590"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/debug_forward.py",
+      "bytes": 1056,
+      "sha256": "7aab09462f068ddef0c31b31b84cc0ec28291a424f43e862c08cf54775d4211f"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/generate_reports.py",
+      "bytes": 17093,
+      "sha256": "bdd9c31693eba303abf617a89b98bcee87b1012dbb4d02bd895562cc2c6aba35"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/inspect_installed_api.py",
+      "bytes": 3362,
+      "sha256": "0187d223211612688b6c400f43716a96e2f2969fa440e85f8f1abd237f03a22e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/phase8_workflow.py",
+      "bytes": 16746,
+      "sha256": "b8557901a083ec9fc19cb14d1529b8fd69a157fc9973a00e3c062fcd94b7931a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/prepare_dataset.py",
+      "bytes": 3170,
+      "sha256": "607844902ba822c9d27bd5287d44cf994e34eef3375e989716ab30862570ddbe"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/aww/tokenization_stats.json",
+      "bytes": 3855,
+      "sha256": "be90f0a5e2bee763b38f851edb84182aa1b4562c9811c3b8428947584621d961"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/nrtf_aww_cleanroom/tokenization_stats.json",
+      "bytes": 3855,
+      "sha256": "be90f0a5e2bee763b38f851edb84182aa1b4562c9811c3b8428947584621d961"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/nrtf_aww_cleanroom/tokenizer_state.json",
+      "bytes": 10607,
+      "sha256": "382621c55ba18f403409e640215a2586a8099f3cedf4daefabc3c0ae20d1efd9"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/rtf/tokenization_stats.json",
+      "bytes": 6373,
+      "sha256": "685ec99a464da70db82b0c1c0182bbbd53e5636822915c48c3f4a470138a32cb"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/rtf_atoms/tokenization_stats.json",
+      "bytes": 6373,
+      "sha256": "685ec99a464da70db82b0c1c0182bbbd53e5636822915c48c3f4a470138a32cb"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/tokenization/rtf_atoms/tokenizer_state.json",
+      "bytes": 10837,
+      "sha256": "5818e88fab9a3a77235b4f5b19e169285be19ce9a1e0b3ffd1c80477d7e31141"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/aww/best_checkpoint.pt",
+      "bytes": 602655,
+      "sha256": "bd5f8cb81319f9b4f42823978295a89a7ade07155db4455a7ccaaf483fc4f9ea"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/aww/final_checkpoint.pt",
+      "bytes": 602689,
+      "sha256": "e899086c5bde50c78e52a9e97f686eebe800e9f347d75f88a479600bcd50fbc4"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/aww/training_config.json",
+      "bytes": 533,
+      "sha256": "6fd837bc6b15510d26214d034cce37b9df43fe7cc173a4771dbff7a8da152c5d"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/aww/training_history.json",
+      "bytes": 2162,
+      "sha256": "623858ab74c2ad3bfc8a98ea8e8811ace2e4ca198f6836f83c2da903e2b42b2a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/rtf/best_checkpoint.pt",
+      "bytes": 530399,
+      "sha256": "5cfbcf5107a9b53cd482dd2453771de8e09b48e0acd131589786ec575270e891"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/rtf/final_checkpoint.pt",
+      "bytes": 530433,
+      "sha256": "a8d34a4d70980a62d1701736f860409e01febfd4db7a3a8b91e7aa635af95e0a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/rtf/training_config.json",
+      "bytes": 533,
+      "sha256": "610a5afa8addf1cdf81f511d1d94f0bb4fbccafa6be5eed2a811079bdaea8d28"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/training/rtf/training_history.json",
+      "bytes": 2164,
+      "sha256": "93bdecb22df54cb48bdc20677c3141e20f6d06d16efff0429e5523ea7b5aa5dc"
+    }
+  ]
+}

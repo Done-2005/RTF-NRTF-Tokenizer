@@ -1,0 +1,2 @@
+pip 25.0.1 from <workspace>/NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence\phase8\environment\phase8_env_nrtf_aww\Lib\site-packages\pip (python 3.12)
+

@@ -1,0 +1,10 @@
+Name: relational-token-framework
+Version: 0.2.2rc1
+Summary: Relational Token Framework: TAG/ROW/VALUE/CELL representation, [T,R,V] and canonical typed-atom tokenizers, structural registries and the Copy-3 architecture
+Home-page: 
+Author: 
+Author-email: 
+License: MIT
+Location: <workspace>/NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence\phase8\environment\phase8_env_rtf\Lib\site-packages
+Requires: 
+Required-by: 

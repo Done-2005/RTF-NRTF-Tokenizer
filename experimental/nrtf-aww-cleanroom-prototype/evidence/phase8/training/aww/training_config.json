@@ -1,0 +1,25 @@
+{
+  "seed": 20261203,
+  "max_len": 64,
+  "d_model": 64,
+  "nhead": 4,
+  "n_layers": 2,
+  "ffn": 128,
+  "epochs": 15,
+  "batch_size": 32,
+  "lr": 0.003,
+  "optimizer": "Adam",
+  "schedule": "constant",
+  "gradient_clip": 1.0,
+  "device": "cpu",
+  "precision": "float32",
+  "torch_version": "2.15.0+cpu",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "vocab_size": 597,
+  "specials": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2
+  }
+}

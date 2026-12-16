@@ -1,0 +1,24 @@
+{
+  "tokenizer": "aww",
+  "final_training_loss": 0.929668148358663,
+  "best_validation_loss": 2.2161346673965454,
+  "final_validation_loss": 2.8443747758865356,
+  "final_validation_token_accuracy": 0.35968379446640314,
+  "test_loss": 2.7993420362472534,
+  "test_token_accuracy": 0.39065420560747666,
+  "test_perplexity": 16.433830348392203,
+  "test_loss_after_checkpoint_reload": 2.2168638110160828,
+  "test_accuracy_after_checkpoint_reload": 0.3850467289719626,
+  "checkpoint_reload_ok": false,
+  "training_duration_seconds": 12.411436999915168,
+  "tokens_processed_per_second": 5653.656381648605,
+  "mean_inference_latency_seconds": 0.0019281874992884696,
+  "successful_decode_rate": 1.0,
+  "vocab_size": 597,
+  "specials": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2
+  },
+  "seed": 20261203
+}

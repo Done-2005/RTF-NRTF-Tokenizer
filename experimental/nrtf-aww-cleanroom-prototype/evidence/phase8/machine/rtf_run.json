@@ -1,0 +1,97 @@
+{
+  "tokenizer": "rtf",
+  "config": {
+    "seed": 20261203,
+    "max_len": 64,
+    "d_model": 64,
+    "nhead": 4,
+    "n_layers": 2,
+    "ffn": 128,
+    "epochs": 15,
+    "batch_size": 32,
+    "lr": 0.003,
+    "optimizer": "Adam",
+    "schedule": "constant",
+    "gradient_clip": 1.0,
+    "device": "cpu",
+    "precision": "float32",
+    "torch_version": "2.15.0+cpu",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "vocab_size": 457,
+    "specials": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2
+    }
+  },
+  "tokenization": {
+    "train": {
+      "examples": 480,
+      "total_ids_including_eos": 12792,
+      "total_non_eos_units": 12312,
+      "unknown_token_count": 0,
+      "unknown_token_rate": 0.0,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 62,
+      "length_mean": 26.65,
+      "length_median": 26.0
+    },
+    "val": {
+      "examples": 60,
+      "total_ids_including_eos": 1498,
+      "total_non_eos_units": 1438,
+      "unknown_token_count": 49,
+      "unknown_token_rate": 0.034075104311543813,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 44,
+      "length_mean": 24.966666666666665,
+      "length_median": 26.0
+    },
+    "test": {
+      "examples": 60,
+      "total_ids_including_eos": 1666,
+      "total_non_eos_units": 1606,
+      "unknown_token_count": 45,
+      "unknown_token_rate": 0.028019925280199254,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 50,
+      "length_mean": 27.766666666666666,
+      "length_median": 30.0
+    }
+  },
+  "metrics": {
+    "tokenizer": "rtf",
+    "final_training_loss": 0.6556317051251729,
+    "best_validation_loss": 0.9195848658618742,
+    "final_validation_loss": 0.9436523267722097,
+    "final_validation_token_accuracy": 0.7385257301808067,
+    "test_loss": 0.9006339675314251,
+    "test_token_accuracy": 0.7584059775840598,
+    "test_perplexity": 2.461162914049568,
+    "test_loss_after_checkpoint_reload": 0.9006339675314251,
+    "test_accuracy_after_checkpoint_reload": 0.7584059775840598,
+    "checkpoint_reload_ok": true,
+    "checkpoint_reloaded": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\training\\rtf\\final_checkpoint.pt",
+    "training_duration_seconds": 11.624714500037953,
+    "tokens_processed_per_second": 16506.211829922664,
+    "mean_inference_latency_seconds": 0.006574362487299368,
+    "successful_decode_rate": 1.0,
+    "vocab_size": 457,
+    "specials": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2
+    },
+    "seed": 20261203
+  },
+  "checkpoint_files": [
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\training\\rtf\\best_checkpoint.pt",
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\training\\rtf\\final_checkpoint.pt"
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.15.0+cpu"
+}

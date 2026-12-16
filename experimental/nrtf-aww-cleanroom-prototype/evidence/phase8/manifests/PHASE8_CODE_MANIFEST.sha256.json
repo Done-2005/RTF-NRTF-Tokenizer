@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/adapters/__pycache__/phase8_adapters.cpython-312.pyc",
+      "bytes": 11062,
+      "sha256": "461308d14ac413436dd1451989023eb06ab02467373648dd923426152108629b"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/adapters/phase8_adapters.py",
+      "bytes": 6354,
+      "sha256": "e4e446d09a228879a3948b993e7f0b9ed33cca77ccb6953a55b3b3a28149728f"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/__pycache__/phase8_workflow.cpython-312.pyc",
+      "bytes": 24933,
+      "sha256": "82745e7accd0b4de32280585cb336b975c3e453ca4eea7a5797536f1ae553c40"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/debug_attention.py",
+      "bytes": 691,
+      "sha256": "06dac6002f8bb80bed213ad3158aba68d30df5152f8d261f5e0b0293ae5b8590"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/debug_forward.py",
+      "bytes": 1056,
+      "sha256": "7aab09462f068ddef0c31b31b84cc0ec28291a424f43e862c08cf54775d4211f"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/generate_reports.py",
+      "bytes": 17093,
+      "sha256": "bdd9c31693eba303abf617a89b98bcee87b1012dbb4d02bd895562cc2c6aba35"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/inspect_installed_api.py",
+      "bytes": 3362,
+      "sha256": "0187d223211612688b6c400f43716a96e2f2969fa440e85f8f1abd237f03a22e"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/phase8_workflow.py",
+      "bytes": 16746,
+      "sha256": "b8557901a083ec9fc19cb14d1529b8fd69a157fc9973a00e3c062fcd94b7931a"
+    },
+    {
+      "path": "NRTF_AWW_CLEANROOM_IMPLEMENTATION_001/evidence/phase8/scripts/prepare_dataset.py",
+      "bytes": 3170,
+      "sha256": "607844902ba822c9d27bd5287d44cf994e34eef3375e989716ab30862570ddbe"
+    }
+  ]
+}

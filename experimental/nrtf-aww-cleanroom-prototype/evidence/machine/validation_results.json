@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "name": "pytest",
+      "cmd": [
+        "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "rc": 0,
+      "stdout": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\pytest.stdout.txt",
+      "stderr": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\pytest.stderr.txt"
+    },
+    {
+      "name": "build",
+      "cmd": [
+        "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "build"
+      ],
+      "rc": 0,
+      "stdout": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\build.stdout.txt",
+      "stderr": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\build.stderr.txt"
+    },
+    {
+      "name": "pip_install_wheel",
+      "cmd": [
+        "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_cleanroom_9twkkrz9\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\dist\\nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl"
+      ],
+      "rc": 0,
+      "stdout": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\pip_install_wheel.stdout.txt",
+      "stderr": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\pip_install_wheel.stderr.txt"
+    },
+    {
+      "name": "import_outside_source",
+      "cmd": [
+        "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_cleanroom_9twkkrz9\\venv\\Scripts\\python.exe",
+        "-c",
+        "import nrtf_aww_cleanroom, json; print(nrtf_aww_cleanroom.__version__)"
+      ],
+      "rc": 0,
+      "stdout": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\import_outside_source.stdout.txt",
+      "stderr": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\test_logs\\import_outside_source.stderr.txt"
+    }
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "tmp": "C:\\Users\\DONEMS~1\\AppData\\Local\\Temp\\aww_cleanroom_9twkkrz9"
+}

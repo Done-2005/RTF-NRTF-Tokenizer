@@ -1,0 +1,3014 @@
+{
+  "version": "nrtf-phase8-synthetic-001",
+  "seed": 20261203,
+  "generator": "evidence/phase8/scripts/prepare_dataset.py",
+  "counts": {
+    "total": 600,
+    "train": 480,
+    "val": 60,
+    "test": 60
+  },
+  "examples": [
+    {
+      "id": "ex-0000",
+      "split": "train",
+      "text": "First gamma requires alpha; then sigma requires 87; finally مرحبا follows gamma. Note rare311 appears here. Extra: beta sigma 9787."
+    },
+    {
+      "id": "ex-0001",
+      "split": "train",
+      "text": "Sequence 570: eta theta gamma; stable bright; likes 世界."
+    },
+    {
+      "id": "ex-0002",
+      "split": "train",
+      "text": "The quick kappa transforms the quiet gamma."
+    },
+    {
+      "id": "ex-0003",
+      "split": "train",
+      "text": "Rule 282: dense omega -> bright theta (282)."
+    },
+    {
+      "id": "ex-0004",
+      "split": "train",
+      "text": "eta and beta precedes 767 omega tokens."
+    },
+    {
+      "id": "ex-0005",
+      "split": "train",
+      "text": "Sequence 788: omega zeta gamma; dense sparse; requires مرحبا."
+    },
+    {
+      "id": "ex-0006",
+      "split": "train",
+      "text": "The quick omega mentions the quiet alpha."
+    },
+    {
+      "id": "ex-0007",
+      "split": "train",
+      "text": "The Привет delta likes novel omega, while eta avoids 228."
+    },
+    {
+      "id": "ex-0008",
+      "split": "train",
+      "text": "omega and sigma requires 537 gamma tokens."
+    },
+    {
+      "id": "ex-0009",
+      "split": "train",
+      "text": "Rule 740: bright gamma -> slow alpha (740)."
+    },
+    {
+      "id": "ex-0010",
+      "split": "train",
+      "text": "First delta likes sigma; then beta likes 329; finally naïve follows delta."
+    },
+    {
+      "id": "ex-0011",
+      "split": "train",
+      "text": "When epsilon meets omega, kappa mentions 504."
+    },
+    {
+      "id": "ex-0012",
+      "split": "train",
+      "text": "When zeta meets sigma, delta transforms 998."
+    },
+    {
+      "id": "ex-0013",
+      "split": "train",
+      "text": "The novel beta follows the sparse zeta."
+    },
+    {
+      "id": "ex-0014",
+      "split": "train",
+      "text": "When kappa meets epsilon, theta requires 548."
+    },
+    {
+      "id": "ex-0015",
+      "split": "train",
+      "text": "Q496: does kappa precedes alpha? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0016",
+      "split": "train",
+      "text": "The Привет kappa follows quick epsilon, while sigma avoids 122."
+    },
+    {
+      "id": "ex-0017",
+      "split": "train",
+      "text": "The 世界 kappa likes dense epsilon, while beta avoids 526."
+    },
+    {
+      "id": "ex-0018",
+      "split": "train",
+      "text": "epsilon and beta requires 494 zeta tokens."
+    },
+    {
+      "id": "ex-0019",
+      "split": "train",
+      "text": "Q490: does theta avoids beta? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0020",
+      "split": "train",
+      "text": "Q14: does sigma precedes epsilon? A: yes, theta does."
+    },
+    {
+      "id": "ex-0021",
+      "split": "train",
+      "text": "Sequence 52: epsilon beta zeta; sparse stable; transforms café."
+    },
+    {
+      "id": "ex-0022",
+      "split": "train",
+      "text": "Sequence 780: kappa sigma zeta; slow bright; mentions 世界."
+    },
+    {
+      "id": "ex-0023",
+      "split": "train",
+      "text": "sigma and alpha precedes 207 beta tokens."
+    },
+    {
+      "id": "ex-0024",
+      "split": "train",
+      "text": "First delta likes sigma; then epsilon likes 761; finally café follows delta."
+    },
+    {
+      "id": "ex-0025",
+      "split": "train",
+      "text": "Q800: does beta likes theta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0026",
+      "split": "train",
+      "text": "Sequence 92: gamma theta beta; stable novel; transforms naïve."
+    },
+    {
+      "id": "ex-0027",
+      "split": "train",
+      "text": "Sequence 565: theta gamma delta; sparse slow; mentions 😀."
+    },
+    {
+      "id": "ex-0028",
+      "split": "train",
+      "text": "theta and zeta connects 364 eta tokens."
+    },
+    {
+      "id": "ex-0029",
+      "split": "train",
+      "text": "When alpha meets omega, gamma follows 72."
+    },
+    {
+      "id": "ex-0030",
+      "split": "train",
+      "text": "gamma and alpha requires 823 theta tokens."
+    },
+    {
+      "id": "ex-0031",
+      "split": "train",
+      "text": "Q411: does delta connects kappa? A: yes, zeta does."
+    },
+    {
+      "id": "ex-0032",
+      "split": "train",
+      "text": "Rule 649: sparse eta -> dense sigma (649)."
+    },
+    {
+      "id": "ex-0033",
+      "split": "train",
+      "text": "When eta meets epsilon, beta transforms 218."
+    },
+    {
+      "id": "ex-0034",
+      "split": "train",
+      "text": "The مرحبا beta connects sparse kappa, while gamma avoids 385."
+    },
+    {
+      "id": "ex-0035",
+      "split": "train",
+      "text": "First kappa follows alpha; then epsilon follows 377; finally café follows kappa."
+    },
+    {
+      "id": "ex-0036",
+      "split": "train",
+      "text": "The stable gamma avoids the slow zeta."
+    },
+    {
+      "id": "ex-0037",
+      "split": "train",
+      "text": "First epsilon connects beta; then gamma connects 913; finally 世界 follows epsilon. Note rare311 appears here."
+    },
+    {
+      "id": "ex-0038",
+      "split": "train",
+      "text": "First sigma transforms theta; then gamma transforms 773; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0039",
+      "split": "train",
+      "text": "Rule 22: dense delta -> slow beta (22)."
+    },
+    {
+      "id": "ex-0040",
+      "split": "train",
+      "text": "Sequence 210: omega delta alpha; bright quick; avoids Привет."
+    },
+    {
+      "id": "ex-0041",
+      "split": "train",
+      "text": "eta and delta precedes 136 theta tokens."
+    },
+    {
+      "id": "ex-0042",
+      "split": "train",
+      "text": "sigma and eta transforms 235 alpha tokens."
+    },
+    {
+      "id": "ex-0043",
+      "split": "train",
+      "text": "Q148: does alpha likes zeta? A: yes, delta does."
+    },
+    {
+      "id": "ex-0044",
+      "split": "train",
+      "text": "Q822: does zeta likes epsilon? A: yes, eta does."
+    },
+    {
+      "id": "ex-0045",
+      "split": "train",
+      "text": "Rule 773: quick gamma -> novel theta (773)."
+    },
+    {
+      "id": "ex-0046",
+      "split": "train",
+      "text": "Q841: does epsilon avoids alpha? A: yes, eta does."
+    },
+    {
+      "id": "ex-0047",
+      "split": "train",
+      "text": "When theta meets kappa, alpha follows 466."
+    },
+    {
+      "id": "ex-0048",
+      "split": "train",
+      "text": "delta and gamma requires 953 alpha tokens."
+    },
+    {
+      "id": "ex-0049",
+      "split": "train",
+      "text": "The مرحبا alpha precedes quick sigma, while epsilon avoids 453."
+    },
+    {
+      "id": "ex-0050",
+      "split": "train",
+      "text": "Rule 896: quick gamma -> sparse sigma (896)."
+    },
+    {
+      "id": "ex-0051",
+      "split": "train",
+      "text": "Sequence 900: omega gamma theta; novel slow; avoids Привет."
+    },
+    {
+      "id": "ex-0052",
+      "split": "train",
+      "text": "When omega meets gamma, delta mentions 260."
+    },
+    {
+      "id": "ex-0053",
+      "split": "train",
+      "text": "Q301: does beta transforms omega? A: yes, alpha does. Extra: sigma sigma 6749."
+    },
+    {
+      "id": "ex-0054",
+      "split": "train",
+      "text": "Sequence 975: delta gamma alpha; novel quick; follows 世界."
+    },
+    {
+      "id": "ex-0055",
+      "split": "train",
+      "text": "theta and omega follows 949 gamma tokens."
+    },
+    {
+      "id": "ex-0056",
+      "split": "train",
+      "text": "Sequence 954: gamma delta eta; quick stable; transforms 😀."
+    },
+    {
+      "id": "ex-0057",
+      "split": "train",
+      "text": "theta and zeta avoids 599 delta tokens."
+    },
+    {
+      "id": "ex-0058",
+      "split": "train",
+      "text": "First delta connects alpha; then gamma connects 64; finally café follows delta."
+    },
+    {
+      "id": "ex-0059",
+      "split": "train",
+      "text": "epsilon and kappa avoids 574 omega tokens."
+    },
+    {
+      "id": "ex-0060",
+      "split": "train",
+      "text": "First beta connects delta; then kappa connects 522; finally Привет follows beta."
+    },
+    {
+      "id": "ex-0061",
+      "split": "train",
+      "text": "When omega meets alpha, theta follows 0."
+    },
+    {
+      "id": "ex-0062",
+      "split": "train",
+      "text": "Rule 407: bright delta -> stable gamma (407)."
+    },
+    {
+      "id": "ex-0063",
+      "split": "train",
+      "text": "The 😀 alpha likes quick kappa, while omega avoids 724."
+    },
+    {
+      "id": "ex-0064",
+      "split": "train",
+      "text": "beta and alpha likes 923 kappa tokens."
+    },
+    {
+      "id": "ex-0065",
+      "split": "train",
+      "text": "Q148: does sigma connects eta? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0066",
+      "split": "train",
+      "text": "Sequence 736: epsilon delta beta; quiet stable; likes naïve."
+    },
+    {
+      "id": "ex-0067",
+      "split": "train",
+      "text": "First sigma likes zeta; then omega likes 68; finally Привет follows sigma."
+    },
+    {
+      "id": "ex-0068",
+      "split": "train",
+      "text": "Rule 96: quick eta -> quiet theta (96)."
+    },
+    {
+      "id": "ex-0069",
+      "split": "train",
+      "text": "When sigma meets theta, omega avoids 889."
+    },
+    {
+      "id": "ex-0070",
+      "split": "train",
+      "text": "Q918: does alpha precedes epsilon? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0071",
+      "split": "train",
+      "text": "sigma and delta mentions 87 beta tokens."
+    },
+    {
+      "id": "ex-0072",
+      "split": "train",
+      "text": "When kappa meets alpha, sigma follows 870."
+    },
+    {
+      "id": "ex-0073",
+      "split": "train",
+      "text": "Sequence 553: eta delta gamma; dense stable; transforms naïve."
+    },
+    {
+      "id": "ex-0074",
+      "split": "train",
+      "text": "alpha and omega connects 331 sigma tokens. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0075",
+      "split": "train",
+      "text": "The 😀 omega requires bright gamma, while kappa avoids 565."
+    },
+    {
+      "id": "ex-0076",
+      "split": "train",
+      "text": "First sigma precedes omega; then kappa precedes 257; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0077",
+      "split": "train",
+      "text": "The naïve sigma avoids novel kappa, while beta avoids 456."
+    },
+    {
+      "id": "ex-0078",
+      "split": "train",
+      "text": "First sigma transforms eta; then zeta transforms 166; finally café follows sigma."
+    },
+    {
+      "id": "ex-0079",
+      "split": "train",
+      "text": "Rule 464: stable alpha -> bright sigma (464)."
+    },
+    {
+      "id": "ex-0080",
+      "split": "train",
+      "text": "Sequence 703: omega kappa sigma; bright stable; mentions مرحبا."
+    },
+    {
+      "id": "ex-0081",
+      "split": "train",
+      "text": "Sequence 210: alpha zeta kappa; quick slow; likes مرحبا."
+    },
+    {
+      "id": "ex-0082",
+      "split": "train",
+      "text": "Q11: does kappa likes gamma? A: yes, beta does."
+    },
+    {
+      "id": "ex-0083",
+      "split": "train",
+      "text": "beta and omega avoids 157 alpha tokens."
+    },
+    {
+      "id": "ex-0084",
+      "split": "train",
+      "text": "The bright sigma requires the quick epsilon."
+    },
+    {
+      "id": "ex-0085",
+      "split": "train",
+      "text": "When eta meets sigma, alpha mentions 694."
+    },
+    {
+      "id": "ex-0086",
+      "split": "train",
+      "text": "The dense sigma transforms the slow epsilon."
+    },
+    {
+      "id": "ex-0087",
+      "split": "train",
+      "text": "Rule 25: quiet omega -> bright alpha (25)."
+    },
+    {
+      "id": "ex-0088",
+      "split": "train",
+      "text": "sigma and alpha requires 394 kappa tokens."
+    },
+    {
+      "id": "ex-0089",
+      "split": "train",
+      "text": "The café zeta requires quiet sigma, while epsilon avoids 90."
+    },
+    {
+      "id": "ex-0090",
+      "split": "train",
+      "text": "The novel beta requires the sparse theta."
+    },
+    {
+      "id": "ex-0091",
+      "split": "train",
+      "text": "The stable eta follows the sparse omega."
+    },
+    {
+      "id": "ex-0092",
+      "split": "train",
+      "text": "The novel kappa connects the dense zeta."
+    },
+    {
+      "id": "ex-0093",
+      "split": "train",
+      "text": "When kappa meets theta, epsilon connects 872."
+    },
+    {
+      "id": "ex-0094",
+      "split": "train",
+      "text": "The Привет zeta mentions slow delta, while gamma avoids 444."
+    },
+    {
+      "id": "ex-0095",
+      "split": "train",
+      "text": "First gamma precedes theta; then delta precedes 945; finally 😀 follows gamma."
+    },
+    {
+      "id": "ex-0096",
+      "split": "train",
+      "text": "Q420: does delta connects kappa? A: yes, sigma does."
+    },
+    {
+      "id": "ex-0097",
+      "split": "train",
+      "text": "First kappa precedes gamma; then omega precedes 818; finally naïve follows kappa."
+    },
+    {
+      "id": "ex-0098",
+      "split": "train",
+      "text": "When delta meets theta, epsilon follows 74."
+    },
+    {
+      "id": "ex-0099",
+      "split": "train",
+      "text": "Rule 280: dense beta -> stable epsilon (280)."
+    },
+    {
+      "id": "ex-0100",
+      "split": "train",
+      "text": "Sequence 454: beta gamma sigma; novel stable; transforms naïve."
+    },
+    {
+      "id": "ex-0101",
+      "split": "train",
+      "text": "The novel sigma transforms the quick theta."
+    },
+    {
+      "id": "ex-0102",
+      "split": "train",
+      "text": "Sequence 912: sigma delta alpha; slow dense; follows 世界."
+    },
+    {
+      "id": "ex-0103",
+      "split": "train",
+      "text": "First beta requires gamma; then eta requires 453; finally Привет follows beta."
+    },
+    {
+      "id": "ex-0104",
+      "split": "train",
+      "text": "The 😀 theta transforms quick zeta, while kappa avoids 476."
+    },
+    {
+      "id": "ex-0105",
+      "split": "train",
+      "text": "The sparse kappa avoids the slow gamma."
+    },
+    {
+      "id": "ex-0106",
+      "split": "train",
+      "text": "First delta connects alpha; then kappa connects 928; finally naïve follows delta. Extra: epsilon sigma 5252."
+    },
+    {
+      "id": "ex-0107",
+      "split": "train",
+      "text": "Q222: does gamma avoids delta? A: yes, theta does."
+    },
+    {
+      "id": "ex-0108",
+      "split": "train",
+      "text": "Sequence 54: alpha epsilon gamma; quiet bright; follows 世界."
+    },
+    {
+      "id": "ex-0109",
+      "split": "train",
+      "text": "Sequence 380: eta delta gamma; dense stable; avoids مرحبا."
+    },
+    {
+      "id": "ex-0110",
+      "split": "train",
+      "text": "The novel omega mentions the quiet beta."
+    },
+    {
+      "id": "ex-0111",
+      "split": "train",
+      "text": "When sigma meets omega, eta connects 675. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0112",
+      "split": "train",
+      "text": "Sequence 300: theta beta gamma; slow novel; precedes 😀."
+    },
+    {
+      "id": "ex-0113",
+      "split": "train",
+      "text": "beta and sigma requires 989 theta tokens."
+    },
+    {
+      "id": "ex-0114",
+      "split": "train",
+      "text": "When omega meets zeta, beta mentions 995."
+    },
+    {
+      "id": "ex-0115",
+      "split": "train",
+      "text": "beta and alpha follows 667 theta tokens."
+    },
+    {
+      "id": "ex-0116",
+      "split": "train",
+      "text": "First kappa avoids sigma; then theta avoids 459; finally Привет follows kappa."
+    },
+    {
+      "id": "ex-0117",
+      "split": "train",
+      "text": "Rule 496: dense theta -> quiet zeta (496)."
+    },
+    {
+      "id": "ex-0118",
+      "split": "train",
+      "text": "First delta connects beta; then eta connects 912; finally 😀 follows delta."
+    },
+    {
+      "id": "ex-0119",
+      "split": "train",
+      "text": "When epsilon meets eta, alpha connects 980."
+    },
+    {
+      "id": "ex-0120",
+      "split": "train",
+      "text": "Rule 552: sparse kappa -> quiet sigma (552)."
+    },
+    {
+      "id": "ex-0121",
+      "split": "train",
+      "text": "Sequence 320: alpha zeta gamma; quiet stable; transforms 世界."
+    },
+    {
+      "id": "ex-0122",
+      "split": "train",
+      "text": "gamma and sigma requires 774 omega tokens."
+    },
+    {
+      "id": "ex-0123",
+      "split": "train",
+      "text": "First eta avoids omega; then gamma avoids 294; finally Привет follows eta."
+    },
+    {
+      "id": "ex-0124",
+      "split": "train",
+      "text": "Rule 131: quick sigma -> novel zeta (131)."
+    },
+    {
+      "id": "ex-0125",
+      "split": "train",
+      "text": "zeta and beta mentions 890 alpha tokens."
+    },
+    {
+      "id": "ex-0126",
+      "split": "train",
+      "text": "Q935: does gamma follows epsilon? A: yes, zeta does."
+    },
+    {
+      "id": "ex-0127",
+      "split": "train",
+      "text": "Rule 468: slow epsilon -> dense alpha (468)."
+    },
+    {
+      "id": "ex-0128",
+      "split": "train",
+      "text": "Q472: does epsilon mentions delta? A: yes, beta does."
+    },
+    {
+      "id": "ex-0129",
+      "split": "train",
+      "text": "When theta meets beta, alpha avoids 569."
+    },
+    {
+      "id": "ex-0130",
+      "split": "train",
+      "text": "First kappa follows beta; then sigma follows 695; finally مرحبا follows kappa."
+    },
+    {
+      "id": "ex-0131",
+      "split": "train",
+      "text": "First zeta transforms epsilon; then theta transforms 218; finally naïve follows zeta."
+    },
+    {
+      "id": "ex-0132",
+      "split": "train",
+      "text": "Sequence 709: theta gamma zeta; quiet dense; transforms 世界."
+    },
+    {
+      "id": "ex-0133",
+      "split": "train",
+      "text": "The quiet eta precedes the sparse sigma."
+    },
+    {
+      "id": "ex-0134",
+      "split": "train",
+      "text": "The bright eta precedes the dense gamma."
+    },
+    {
+      "id": "ex-0135",
+      "split": "train",
+      "text": "Sequence 327: delta theta zeta; stable sparse; avoids naïve."
+    },
+    {
+      "id": "ex-0136",
+      "split": "train",
+      "text": "The bright sigma connects the dense epsilon."
+    },
+    {
+      "id": "ex-0137",
+      "split": "train",
+      "text": "First delta connects omega; then epsilon connects 990; finally 世界 follows delta."
+    },
+    {
+      "id": "ex-0138",
+      "split": "train",
+      "text": "Rule 871: slow zeta -> dense omega (871)."
+    },
+    {
+      "id": "ex-0139",
+      "split": "train",
+      "text": "The café beta follows stable omega, while delta avoids 29."
+    },
+    {
+      "id": "ex-0140",
+      "split": "train",
+      "text": "Q601: does omega avoids kappa? A: yes, theta does."
+    },
+    {
+      "id": "ex-0141",
+      "split": "train",
+      "text": "Sequence 492: sigma theta omega; sparse quick; transforms مرحبا."
+    },
+    {
+      "id": "ex-0142",
+      "split": "train",
+      "text": "First kappa precedes omega; then gamma precedes 334; finally naïve follows kappa."
+    },
+    {
+      "id": "ex-0143",
+      "split": "train",
+      "text": "kappa and sigma requires 466 delta tokens."
+    },
+    {
+      "id": "ex-0144",
+      "split": "train",
+      "text": "When delta meets omega, theta avoids 454."
+    },
+    {
+      "id": "ex-0145",
+      "split": "train",
+      "text": "The quick gamma transforms the bright delta."
+    },
+    {
+      "id": "ex-0146",
+      "split": "train",
+      "text": "The 世界 sigma mentions bright kappa, while eta avoids 204."
+    },
+    {
+      "id": "ex-0147",
+      "split": "train",
+      "text": "First alpha mentions kappa; then beta mentions 687; finally Привет follows alpha."
+    },
+    {
+      "id": "ex-0148",
+      "split": "train",
+      "text": "First omega avoids zeta; then eta avoids 296; finally مرحبا follows omega. Note rare907 appears here."
+    },
+    {
+      "id": "ex-0149",
+      "split": "train",
+      "text": "Rule 260: slow alpha -> novel beta (260)."
+    },
+    {
+      "id": "ex-0150",
+      "split": "train",
+      "text": "The naïve zeta likes sparse omega, while epsilon avoids 778."
+    },
+    {
+      "id": "ex-0151",
+      "split": "train",
+      "text": "Rule 378: quick eta -> bright omega (378)."
+    },
+    {
+      "id": "ex-0152",
+      "split": "train",
+      "text": "Rule 64: sparse epsilon -> novel delta (64)."
+    },
+    {
+      "id": "ex-0153",
+      "split": "train",
+      "text": "Q485: does epsilon likes sigma? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0154",
+      "split": "train",
+      "text": "Rule 11: sparse sigma -> novel kappa (11)."
+    },
+    {
+      "id": "ex-0155",
+      "split": "train",
+      "text": "The dense zeta mentions the slow omega."
+    },
+    {
+      "id": "ex-0156",
+      "split": "train",
+      "text": "The Привет theta likes quiet omega, while kappa avoids 894."
+    },
+    {
+      "id": "ex-0157",
+      "split": "train",
+      "text": "Q327: does kappa requires beta? A: yes, zeta does."
+    },
+    {
+      "id": "ex-0158",
+      "split": "train",
+      "text": "When sigma meets gamma, kappa connects 477."
+    },
+    {
+      "id": "ex-0159",
+      "split": "train",
+      "text": "Sequence 991: eta beta theta; sparse quick; transforms café. Extra: omega beta 7896."
+    },
+    {
+      "id": "ex-0160",
+      "split": "train",
+      "text": "Sequence 961: theta kappa sigma; bright stable; transforms مرحبا."
+    },
+    {
+      "id": "ex-0161",
+      "split": "train",
+      "text": "Q821: does beta connects delta? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0162",
+      "split": "train",
+      "text": "delta and omega avoids 959 zeta tokens."
+    },
+    {
+      "id": "ex-0163",
+      "split": "train",
+      "text": "Q379: does theta follows delta? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0164",
+      "split": "train",
+      "text": "kappa and eta likes 297 theta tokens."
+    },
+    {
+      "id": "ex-0165",
+      "split": "train",
+      "text": "Rule 374: quick zeta -> quiet beta (374)."
+    },
+    {
+      "id": "ex-0166",
+      "split": "train",
+      "text": "Q209: does gamma transforms beta? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0167",
+      "split": "train",
+      "text": "The novel omega requires the quiet sigma."
+    },
+    {
+      "id": "ex-0168",
+      "split": "train",
+      "text": "When sigma meets beta, epsilon avoids 590."
+    },
+    {
+      "id": "ex-0169",
+      "split": "train",
+      "text": "Rule 86: quiet delta -> bright theta (86)."
+    },
+    {
+      "id": "ex-0170",
+      "split": "train",
+      "text": "Q115: does eta requires sigma? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0171",
+      "split": "train",
+      "text": "First zeta connects sigma; then kappa connects 860; finally 世界 follows zeta."
+    },
+    {
+      "id": "ex-0172",
+      "split": "train",
+      "text": "theta and beta requires 9 delta tokens."
+    },
+    {
+      "id": "ex-0173",
+      "split": "train",
+      "text": "The café sigma avoids quiet delta, while epsilon avoids 866."
+    },
+    {
+      "id": "ex-0174",
+      "split": "train",
+      "text": "Rule 577: stable sigma -> dense theta (577)."
+    },
+    {
+      "id": "ex-0175",
+      "split": "train",
+      "text": "First alpha requires zeta; then kappa requires 53; finally café follows alpha."
+    },
+    {
+      "id": "ex-0176",
+      "split": "train",
+      "text": "The novel epsilon likes the quick theta."
+    },
+    {
+      "id": "ex-0177",
+      "split": "train",
+      "text": "Q850: does kappa transforms omega? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0178",
+      "split": "train",
+      "text": "The stable delta requires the dense gamma."
+    },
+    {
+      "id": "ex-0179",
+      "split": "train",
+      "text": "When epsilon meets theta, alpha avoids 373."
+    },
+    {
+      "id": "ex-0180",
+      "split": "train",
+      "text": "Q84: does alpha connects gamma? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0181",
+      "split": "train",
+      "text": "Q464: does epsilon connects beta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0182",
+      "split": "train",
+      "text": "The quiet delta likes the stable omega."
+    },
+    {
+      "id": "ex-0183",
+      "split": "train",
+      "text": "When theta meets beta, gamma requires 257."
+    },
+    {
+      "id": "ex-0184",
+      "split": "train",
+      "text": "When delta meets epsilon, alpha avoids 731."
+    },
+    {
+      "id": "ex-0185",
+      "split": "train",
+      "text": "Q450: does eta follows alpha? A: yes, sigma does. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0186",
+      "split": "train",
+      "text": "First epsilon mentions gamma; then theta mentions 106; finally café follows epsilon."
+    },
+    {
+      "id": "ex-0187",
+      "split": "train",
+      "text": "When kappa meets delta, epsilon transforms 74."
+    },
+    {
+      "id": "ex-0188",
+      "split": "train",
+      "text": "Rule 310: dense beta -> bright delta (310)."
+    },
+    {
+      "id": "ex-0189",
+      "split": "train",
+      "text": "The 世界 epsilon mentions quick beta, while alpha avoids 833."
+    },
+    {
+      "id": "ex-0190",
+      "split": "train",
+      "text": "Q540: does theta requires eta? A: yes, beta does."
+    },
+    {
+      "id": "ex-0191",
+      "split": "train",
+      "text": "The quiet eta mentions the quick delta."
+    },
+    {
+      "id": "ex-0192",
+      "split": "train",
+      "text": "Q437: does zeta follows gamma? A: yes, eta does."
+    },
+    {
+      "id": "ex-0193",
+      "split": "train",
+      "text": "When beta meets epsilon, zeta follows 263."
+    },
+    {
+      "id": "ex-0194",
+      "split": "train",
+      "text": "The 世界 zeta avoids quiet omega, while alpha avoids 709."
+    },
+    {
+      "id": "ex-0195",
+      "split": "train",
+      "text": "Sequence 325: sigma theta gamma; novel slow; mentions 世界."
+    },
+    {
+      "id": "ex-0196",
+      "split": "train",
+      "text": "Rule 56: slow delta -> dense epsilon (56)."
+    },
+    {
+      "id": "ex-0197",
+      "split": "train",
+      "text": "Q532: does beta follows epsilon? A: yes, zeta does."
+    },
+    {
+      "id": "ex-0198",
+      "split": "train",
+      "text": "Rule 56: sparse gamma -> novel zeta (56)."
+    },
+    {
+      "id": "ex-0199",
+      "split": "train",
+      "text": "When delta meets omega, epsilon avoids 494."
+    },
+    {
+      "id": "ex-0200",
+      "split": "train",
+      "text": "When eta meets delta, zeta precedes 589."
+    },
+    {
+      "id": "ex-0201",
+      "split": "train",
+      "text": "Rule 230: quick theta -> bright eta (230)."
+    },
+    {
+      "id": "ex-0202",
+      "split": "train",
+      "text": "Rule 695: quick theta -> bright eta (695)."
+    },
+    {
+      "id": "ex-0203",
+      "split": "train",
+      "text": "Q771: does theta transforms delta? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0204",
+      "split": "train",
+      "text": "Q68: does gamma connects omega? A: yes, delta does."
+    },
+    {
+      "id": "ex-0205",
+      "split": "train",
+      "text": "Sequence 492: beta alpha theta; stable sparse; transforms 世界."
+    },
+    {
+      "id": "ex-0206",
+      "split": "train",
+      "text": "Q632: does beta likes omega? A: yes, delta does."
+    },
+    {
+      "id": "ex-0207",
+      "split": "train",
+      "text": "The stable delta precedes the sparse alpha."
+    },
+    {
+      "id": "ex-0208",
+      "split": "train",
+      "text": "Sequence 585: kappa sigma gamma; quick quiet; precedes مرحبا."
+    },
+    {
+      "id": "ex-0209",
+      "split": "train",
+      "text": "Sequence 85: delta eta beta; slow sparse; avoids مرحبا."
+    },
+    {
+      "id": "ex-0210",
+      "split": "train",
+      "text": "Sequence 589: epsilon kappa alpha; bright dense; transforms 😀."
+    },
+    {
+      "id": "ex-0211",
+      "split": "train",
+      "text": "First epsilon follows beta; then sigma follows 538; finally 😀 follows epsilon."
+    },
+    {
+      "id": "ex-0212",
+      "split": "train",
+      "text": "Sequence 691: beta delta theta; quiet slow; avoids مرحبا. Extra: alpha alpha 1543."
+    },
+    {
+      "id": "ex-0213",
+      "split": "train",
+      "text": "Sequence 181: beta gamma delta; dense quiet; mentions 😀."
+    },
+    {
+      "id": "ex-0214",
+      "split": "train",
+      "text": "First beta likes eta; then zeta likes 768; finally 😀 follows beta."
+    },
+    {
+      "id": "ex-0215",
+      "split": "train",
+      "text": "The 世界 omega precedes slow zeta, while delta avoids 522."
+    },
+    {
+      "id": "ex-0216",
+      "split": "train",
+      "text": "The novel gamma requires the stable eta."
+    },
+    {
+      "id": "ex-0217",
+      "split": "train",
+      "text": "When eta meets theta, sigma mentions 840."
+    },
+    {
+      "id": "ex-0218",
+      "split": "train",
+      "text": "First alpha requires beta; then delta requires 706; finally 😀 follows alpha."
+    },
+    {
+      "id": "ex-0219",
+      "split": "train",
+      "text": "Rule 213: novel eta -> quick delta (213)."
+    },
+    {
+      "id": "ex-0220",
+      "split": "train",
+      "text": "Sequence 272: epsilon eta kappa; sparse novel; mentions 世界."
+    },
+    {
+      "id": "ex-0221",
+      "split": "train",
+      "text": "The café zeta follows dense kappa, while gamma avoids 414."
+    },
+    {
+      "id": "ex-0222",
+      "split": "train",
+      "text": "zeta and theta transforms 795 gamma tokens. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0223",
+      "split": "train",
+      "text": "Q340: does zeta mentions epsilon? A: yes, theta does."
+    },
+    {
+      "id": "ex-0224",
+      "split": "train",
+      "text": "When kappa meets sigma, gamma precedes 357."
+    },
+    {
+      "id": "ex-0225",
+      "split": "train",
+      "text": "Q653: does beta requires epsilon? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0226",
+      "split": "train",
+      "text": "Sequence 146: gamma delta kappa; quick slow; precedes مرحبا."
+    },
+    {
+      "id": "ex-0227",
+      "split": "train",
+      "text": "When omega meets kappa, epsilon precedes 879."
+    },
+    {
+      "id": "ex-0228",
+      "split": "train",
+      "text": "Q956: does gamma avoids delta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0229",
+      "split": "train",
+      "text": "kappa and gamma likes 172 epsilon tokens."
+    },
+    {
+      "id": "ex-0230",
+      "split": "train",
+      "text": "The مرحبا kappa mentions stable epsilon, while theta avoids 562."
+    },
+    {
+      "id": "ex-0231",
+      "split": "train",
+      "text": "Sequence 810: eta beta kappa; dense bright; transforms café."
+    },
+    {
+      "id": "ex-0232",
+      "split": "train",
+      "text": "The quick gamma mentions the novel alpha."
+    },
+    {
+      "id": "ex-0233",
+      "split": "train",
+      "text": "Rule 89: quick zeta -> bright epsilon (89)."
+    },
+    {
+      "id": "ex-0234",
+      "split": "train",
+      "text": "delta and sigma transforms 282 kappa tokens."
+    },
+    {
+      "id": "ex-0235",
+      "split": "train",
+      "text": "The stable sigma avoids the novel delta."
+    },
+    {
+      "id": "ex-0236",
+      "split": "train",
+      "text": "eta and alpha follows 278 omega tokens."
+    },
+    {
+      "id": "ex-0237",
+      "split": "train",
+      "text": "Rule 957: dense theta -> bright kappa (957)."
+    },
+    {
+      "id": "ex-0238",
+      "split": "train",
+      "text": "The naïve kappa mentions stable sigma, while zeta avoids 340."
+    },
+    {
+      "id": "ex-0239",
+      "split": "train",
+      "text": "Q47: does delta likes zeta? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0240",
+      "split": "train",
+      "text": "The 😀 beta requires sparse zeta, while eta avoids 462."
+    },
+    {
+      "id": "ex-0241",
+      "split": "train",
+      "text": "Q864: does gamma connects alpha? A: yes, beta does."
+    },
+    {
+      "id": "ex-0242",
+      "split": "train",
+      "text": "Sequence 191: theta sigma delta; slow dense; requires Привет."
+    },
+    {
+      "id": "ex-0243",
+      "split": "train",
+      "text": "omega and gamma requires 896 alpha tokens."
+    },
+    {
+      "id": "ex-0244",
+      "split": "train",
+      "text": "When sigma meets gamma, beta precedes 736."
+    },
+    {
+      "id": "ex-0245",
+      "split": "train",
+      "text": "The dense delta mentions the sparse alpha."
+    },
+    {
+      "id": "ex-0246",
+      "split": "train",
+      "text": "Sequence 731: sigma beta zeta; novel quiet; precedes 😀."
+    },
+    {
+      "id": "ex-0247",
+      "split": "train",
+      "text": "theta and eta follows 752 kappa tokens."
+    },
+    {
+      "id": "ex-0248",
+      "split": "train",
+      "text": "The slow omega likes the quick epsilon."
+    },
+    {
+      "id": "ex-0249",
+      "split": "train",
+      "text": "The novel beta transforms the stable gamma."
+    },
+    {
+      "id": "ex-0250",
+      "split": "train",
+      "text": "Q614: does theta connects omega? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0251",
+      "split": "train",
+      "text": "First theta mentions zeta; then eta mentions 369; finally naïve follows theta."
+    },
+    {
+      "id": "ex-0252",
+      "split": "train",
+      "text": "The naïve gamma requires sparse kappa, while zeta avoids 596."
+    },
+    {
+      "id": "ex-0253",
+      "split": "train",
+      "text": "When omega meets sigma, kappa precedes 608."
+    },
+    {
+      "id": "ex-0254",
+      "split": "train",
+      "text": "The dense theta precedes the bright zeta."
+    },
+    {
+      "id": "ex-0255",
+      "split": "train",
+      "text": "The Привет gamma mentions sparse alpha, while omega avoids 9."
+    },
+    {
+      "id": "ex-0256",
+      "split": "train",
+      "text": "zeta and alpha follows 176 delta tokens."
+    },
+    {
+      "id": "ex-0257",
+      "split": "train",
+      "text": "Rule 458: bright gamma -> dense zeta (458)."
+    },
+    {
+      "id": "ex-0258",
+      "split": "train",
+      "text": "Rule 963: slow omega -> stable gamma (963)."
+    },
+    {
+      "id": "ex-0259",
+      "split": "train",
+      "text": "Q961: does beta requires theta? A: yes, zeta does. Note rare788 appears here."
+    },
+    {
+      "id": "ex-0260",
+      "split": "train",
+      "text": "When zeta meets sigma, epsilon precedes 241."
+    },
+    {
+      "id": "ex-0261",
+      "split": "train",
+      "text": "When zeta meets theta, beta likes 548."
+    },
+    {
+      "id": "ex-0262",
+      "split": "train",
+      "text": "First epsilon connects delta; then theta connects 804; finally مرحبا follows epsilon."
+    },
+    {
+      "id": "ex-0263",
+      "split": "train",
+      "text": "First sigma follows delta; then zeta follows 300; finally مرحبا follows sigma."
+    },
+    {
+      "id": "ex-0264",
+      "split": "train",
+      "text": "First zeta follows omega; then alpha follows 810; finally مرحبا follows zeta."
+    },
+    {
+      "id": "ex-0265",
+      "split": "train",
+      "text": "When eta meets omega, sigma requires 790. Extra: theta beta 3252."
+    },
+    {
+      "id": "ex-0266",
+      "split": "train",
+      "text": "Sequence 704: alpha theta delta; quick dense; follows Привет."
+    },
+    {
+      "id": "ex-0267",
+      "split": "train",
+      "text": "Rule 266: slow beta -> stable theta (266)."
+    },
+    {
+      "id": "ex-0268",
+      "split": "train",
+      "text": "omega and zeta likes 552 gamma tokens."
+    },
+    {
+      "id": "ex-0269",
+      "split": "train",
+      "text": "The dense epsilon follows the slow delta."
+    },
+    {
+      "id": "ex-0270",
+      "split": "train",
+      "text": "Rule 221: bright gamma -> dense zeta (221)."
+    },
+    {
+      "id": "ex-0271",
+      "split": "train",
+      "text": "kappa and epsilon avoids 293 gamma tokens."
+    },
+    {
+      "id": "ex-0272",
+      "split": "train",
+      "text": "When sigma meets eta, epsilon follows 482."
+    },
+    {
+      "id": "ex-0273",
+      "split": "train",
+      "text": "Sequence 150: sigma eta omega; slow stable; transforms naïve."
+    },
+    {
+      "id": "ex-0274",
+      "split": "train",
+      "text": "First sigma transforms eta; then zeta transforms 81; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0275",
+      "split": "train",
+      "text": "kappa and epsilon precedes 462 alpha tokens."
+    },
+    {
+      "id": "ex-0276",
+      "split": "train",
+      "text": "The Привет gamma requires quick zeta, while sigma avoids 93."
+    },
+    {
+      "id": "ex-0277",
+      "split": "train",
+      "text": "Rule 622: novel gamma -> bright theta (622)."
+    },
+    {
+      "id": "ex-0278",
+      "split": "train",
+      "text": "Q356: does gamma mentions zeta? A: yes, delta does."
+    },
+    {
+      "id": "ex-0279",
+      "split": "train",
+      "text": "sigma and theta likes 755 alpha tokens."
+    },
+    {
+      "id": "ex-0280",
+      "split": "train",
+      "text": "Q377: does beta connects omega? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0281",
+      "split": "train",
+      "text": "epsilon and delta transforms 648 beta tokens."
+    },
+    {
+      "id": "ex-0282",
+      "split": "train",
+      "text": "When delta meets kappa, zeta likes 163."
+    },
+    {
+      "id": "ex-0283",
+      "split": "train",
+      "text": "When gamma meets beta, delta avoids 958."
+    },
+    {
+      "id": "ex-0284",
+      "split": "train",
+      "text": "Rule 416: sparse theta -> bright zeta (416)."
+    },
+    {
+      "id": "ex-0285",
+      "split": "train",
+      "text": "When epsilon meets eta, zeta connects 976."
+    },
+    {
+      "id": "ex-0286",
+      "split": "train",
+      "text": "sigma and omega requires 336 eta tokens."
+    },
+    {
+      "id": "ex-0287",
+      "split": "train",
+      "text": "Rule 540: stable epsilon -> dense eta (540)."
+    },
+    {
+      "id": "ex-0288",
+      "split": "train",
+      "text": "Sequence 780: theta delta kappa; quiet slow; likes naïve."
+    },
+    {
+      "id": "ex-0289",
+      "split": "train",
+      "text": "First kappa likes alpha; then beta likes 894; finally مرحبا follows kappa."
+    },
+    {
+      "id": "ex-0290",
+      "split": "train",
+      "text": "The 😀 kappa avoids slow epsilon, while omega avoids 934."
+    },
+    {
+      "id": "ex-0291",
+      "split": "train",
+      "text": "Rule 114: stable gamma -> quick epsilon (114)."
+    },
+    {
+      "id": "ex-0292",
+      "split": "train",
+      "text": "The Привет kappa transforms slow beta, while zeta avoids 101."
+    },
+    {
+      "id": "ex-0293",
+      "split": "train",
+      "text": "When sigma meets kappa, alpha requires 995."
+    },
+    {
+      "id": "ex-0294",
+      "split": "train",
+      "text": "When epsilon meets omega, gamma avoids 929."
+    },
+    {
+      "id": "ex-0295",
+      "split": "train",
+      "text": "Rule 226: slow kappa -> bright beta (226)."
+    },
+    {
+      "id": "ex-0296",
+      "split": "train",
+      "text": "Q494: does omega mentions alpha? A: yes, beta does. Note rare311 appears here."
+    },
+    {
+      "id": "ex-0297",
+      "split": "train",
+      "text": "Rule 968: stable gamma -> quiet kappa (968)."
+    },
+    {
+      "id": "ex-0298",
+      "split": "train",
+      "text": "The quiet beta avoids the novel zeta."
+    },
+    {
+      "id": "ex-0299",
+      "split": "train",
+      "text": "Q251: does zeta mentions omega? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0300",
+      "split": "train",
+      "text": "The مرحبا alpha transforms dense sigma, while zeta avoids 381."
+    },
+    {
+      "id": "ex-0301",
+      "split": "train",
+      "text": "kappa and delta avoids 15 eta tokens."
+    },
+    {
+      "id": "ex-0302",
+      "split": "train",
+      "text": "When delta meets kappa, omega mentions 799."
+    },
+    {
+      "id": "ex-0303",
+      "split": "train",
+      "text": "Q548: does gamma follows theta? A: yes, beta does."
+    },
+    {
+      "id": "ex-0304",
+      "split": "train",
+      "text": "First zeta avoids sigma; then beta avoids 2; finally café follows zeta."
+    },
+    {
+      "id": "ex-0305",
+      "split": "train",
+      "text": "Q462: does theta follows delta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0306",
+      "split": "train",
+      "text": "The sparse beta transforms the slow theta."
+    },
+    {
+      "id": "ex-0307",
+      "split": "train",
+      "text": "When epsilon meets eta, sigma likes 419."
+    },
+    {
+      "id": "ex-0308",
+      "split": "train",
+      "text": "beta and alpha precedes 855 epsilon tokens."
+    },
+    {
+      "id": "ex-0309",
+      "split": "train",
+      "text": "Sequence 185: sigma eta theta; bright novel; requires café."
+    },
+    {
+      "id": "ex-0310",
+      "split": "train",
+      "text": "The naïve theta transforms dense alpha, while beta avoids 778."
+    },
+    {
+      "id": "ex-0311",
+      "split": "train",
+      "text": "The naïve eta precedes bright omega, while alpha avoids 10."
+    },
+    {
+      "id": "ex-0312",
+      "split": "train",
+      "text": "The slow delta follows the quick alpha."
+    },
+    {
+      "id": "ex-0313",
+      "split": "train",
+      "text": "Rule 908: bright eta -> quick zeta (908)."
+    },
+    {
+      "id": "ex-0314",
+      "split": "train",
+      "text": "First sigma requires zeta; then delta requires 143; finally Привет follows sigma."
+    },
+    {
+      "id": "ex-0315",
+      "split": "train",
+      "text": "Q407: does alpha connects gamma? A: yes, sigma does."
+    },
+    {
+      "id": "ex-0316",
+      "split": "train",
+      "text": "Q189: does omega transforms beta? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0317",
+      "split": "train",
+      "text": "Rule 861: sparse sigma -> stable omega (861)."
+    },
+    {
+      "id": "ex-0318",
+      "split": "train",
+      "text": "The sparse kappa transforms the novel sigma. Extra: eta theta 8214."
+    },
+    {
+      "id": "ex-0319",
+      "split": "train",
+      "text": "The 世界 sigma follows novel omega, while eta avoids 221."
+    },
+    {
+      "id": "ex-0320",
+      "split": "train",
+      "text": "Q413: does eta requires gamma? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0321",
+      "split": "train",
+      "text": "First alpha transforms beta; then kappa transforms 211; finally naïve follows alpha."
+    },
+    {
+      "id": "ex-0322",
+      "split": "train",
+      "text": "Rule 729: stable theta -> slow gamma (729)."
+    },
+    {
+      "id": "ex-0323",
+      "split": "train",
+      "text": "The 😀 sigma transforms quiet epsilon, while delta avoids 806."
+    },
+    {
+      "id": "ex-0324",
+      "split": "train",
+      "text": "The naïve omega requires sparse theta, while kappa avoids 487."
+    },
+    {
+      "id": "ex-0325",
+      "split": "train",
+      "text": "Sequence 199: eta epsilon beta; stable quiet; avoids naïve."
+    },
+    {
+      "id": "ex-0326",
+      "split": "train",
+      "text": "Q732: does beta likes alpha? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0327",
+      "split": "train",
+      "text": "epsilon and omega likes 154 beta tokens."
+    },
+    {
+      "id": "ex-0328",
+      "split": "train",
+      "text": "Sequence 493: delta epsilon gamma; stable quiet; connects Привет."
+    },
+    {
+      "id": "ex-0329",
+      "split": "train",
+      "text": "Sequence 950: omega theta kappa; quiet quick; avoids naïve."
+    },
+    {
+      "id": "ex-0330",
+      "split": "train",
+      "text": "gamma and eta connects 178 epsilon tokens."
+    },
+    {
+      "id": "ex-0331",
+      "split": "train",
+      "text": "Rule 843: quick omega -> dense theta (843)."
+    },
+    {
+      "id": "ex-0332",
+      "split": "train",
+      "text": "The مرحبا sigma requires novel alpha, while gamma avoids 812."
+    },
+    {
+      "id": "ex-0333",
+      "split": "train",
+      "text": "The slow epsilon follows the quiet gamma. Note rare788 appears here."
+    },
+    {
+      "id": "ex-0334",
+      "split": "train",
+      "text": "Rule 772: quiet delta -> dense omega (772)."
+    },
+    {
+      "id": "ex-0335",
+      "split": "train",
+      "text": "Q4: does kappa avoids eta? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0336",
+      "split": "train",
+      "text": "The quick beta connects the quiet sigma."
+    },
+    {
+      "id": "ex-0337",
+      "split": "train",
+      "text": "The café theta connects quick epsilon, while beta avoids 404."
+    },
+    {
+      "id": "ex-0338",
+      "split": "train",
+      "text": "First sigma mentions omega; then epsilon mentions 32; finally café follows sigma."
+    },
+    {
+      "id": "ex-0339",
+      "split": "train",
+      "text": "First epsilon precedes eta; then zeta precedes 30; finally Привет follows epsilon."
+    },
+    {
+      "id": "ex-0340",
+      "split": "train",
+      "text": "The dense delta precedes the novel sigma."
+    },
+    {
+      "id": "ex-0341",
+      "split": "train",
+      "text": "Sequence 990: epsilon sigma theta; quiet sparse; avoids مرحبا."
+    },
+    {
+      "id": "ex-0342",
+      "split": "train",
+      "text": "alpha and kappa requires 203 epsilon tokens."
+    },
+    {
+      "id": "ex-0343",
+      "split": "train",
+      "text": "The naïve zeta avoids novel delta, while beta avoids 445."
+    },
+    {
+      "id": "ex-0344",
+      "split": "train",
+      "text": "When omega meets theta, sigma transforms 937."
+    },
+    {
+      "id": "ex-0345",
+      "split": "train",
+      "text": "Rule 617: quick epsilon -> dense gamma (617)."
+    },
+    {
+      "id": "ex-0346",
+      "split": "train",
+      "text": "When kappa meets eta, gamma follows 744."
+    },
+    {
+      "id": "ex-0347",
+      "split": "train",
+      "text": "Rule 754: sparse beta -> quiet eta (754)."
+    },
+    {
+      "id": "ex-0348",
+      "split": "train",
+      "text": "Rule 959: dense eta -> quick epsilon (959)."
+    },
+    {
+      "id": "ex-0349",
+      "split": "train",
+      "text": "When kappa meets sigma, eta requires 419."
+    },
+    {
+      "id": "ex-0350",
+      "split": "train",
+      "text": "The 世界 alpha transforms bright gamma, while omega avoids 328."
+    },
+    {
+      "id": "ex-0351",
+      "split": "train",
+      "text": "theta and gamma follows 561 zeta tokens."
+    },
+    {
+      "id": "ex-0352",
+      "split": "train",
+      "text": "The مرحبا epsilon requires sparse delta, while alpha avoids 432."
+    },
+    {
+      "id": "ex-0353",
+      "split": "train",
+      "text": "The quiet alpha follows the slow epsilon."
+    },
+    {
+      "id": "ex-0354",
+      "split": "train",
+      "text": "Q818: does delta avoids theta? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0355",
+      "split": "train",
+      "text": "The Привет alpha transforms dense kappa, while eta avoids 91."
+    },
+    {
+      "id": "ex-0356",
+      "split": "train",
+      "text": "When theta meets gamma, beta precedes 100."
+    },
+    {
+      "id": "ex-0357",
+      "split": "train",
+      "text": "Sequence 929: alpha epsilon beta; quick quiet; follows naïve."
+    },
+    {
+      "id": "ex-0358",
+      "split": "train",
+      "text": "When sigma meets alpha, theta transforms 414."
+    },
+    {
+      "id": "ex-0359",
+      "split": "train",
+      "text": "Q159: does alpha avoids beta? A: yes, omega does."
+    },
+    {
+      "id": "ex-0360",
+      "split": "train",
+      "text": "Q931: does kappa connects epsilon? A: yes, delta does."
+    },
+    {
+      "id": "ex-0361",
+      "split": "train",
+      "text": "Rule 874: sparse delta -> quiet epsilon (874)."
+    },
+    {
+      "id": "ex-0362",
+      "split": "train",
+      "text": "First beta follows eta; then alpha follows 610; finally naïve follows beta."
+    },
+    {
+      "id": "ex-0363",
+      "split": "train",
+      "text": "When epsilon meets alpha, sigma likes 59."
+    },
+    {
+      "id": "ex-0364",
+      "split": "train",
+      "text": "Q276: does zeta likes eta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0365",
+      "split": "train",
+      "text": "When epsilon meets gamma, kappa avoids 713."
+    },
+    {
+      "id": "ex-0366",
+      "split": "train",
+      "text": "The novel eta mentions the quick beta."
+    },
+    {
+      "id": "ex-0367",
+      "split": "train",
+      "text": "sigma and omega transforms 361 theta tokens."
+    },
+    {
+      "id": "ex-0368",
+      "split": "train",
+      "text": "First delta transforms sigma; then gamma transforms 967; finally Привет follows delta."
+    },
+    {
+      "id": "ex-0369",
+      "split": "train",
+      "text": "The dense sigma transforms the stable omega."
+    },
+    {
+      "id": "ex-0370",
+      "split": "train",
+      "text": "Sequence 911: beta eta sigma; quiet bright; precedes 世界. Note rare907 appears here."
+    },
+    {
+      "id": "ex-0371",
+      "split": "train",
+      "text": "The sparse sigma mentions the dense eta. Extra: sigma delta 7655."
+    },
+    {
+      "id": "ex-0372",
+      "split": "train",
+      "text": "The 😀 epsilon connects bright kappa, while delta avoids 901."
+    },
+    {
+      "id": "ex-0373",
+      "split": "train",
+      "text": "First kappa connects epsilon; then zeta connects 468; finally 世界 follows kappa."
+    },
+    {
+      "id": "ex-0374",
+      "split": "train",
+      "text": "The dense kappa likes the stable alpha."
+    },
+    {
+      "id": "ex-0375",
+      "split": "train",
+      "text": "The sparse delta connects the slow alpha."
+    },
+    {
+      "id": "ex-0376",
+      "split": "train",
+      "text": "First zeta avoids delta; then alpha avoids 694; finally café follows zeta."
+    },
+    {
+      "id": "ex-0377",
+      "split": "train",
+      "text": "Rule 835: novel kappa -> quick eta (835)."
+    },
+    {
+      "id": "ex-0378",
+      "split": "train",
+      "text": "When sigma meets gamma, delta mentions 954."
+    },
+    {
+      "id": "ex-0379",
+      "split": "train",
+      "text": "When eta meets omega, kappa precedes 687."
+    },
+    {
+      "id": "ex-0380",
+      "split": "train",
+      "text": "sigma and gamma connects 558 alpha tokens."
+    },
+    {
+      "id": "ex-0381",
+      "split": "train",
+      "text": "When delta meets sigma, omega precedes 716."
+    },
+    {
+      "id": "ex-0382",
+      "split": "train",
+      "text": "First theta likes kappa; then delta likes 212; finally café follows theta."
+    },
+    {
+      "id": "ex-0383",
+      "split": "train",
+      "text": "eta and sigma likes 525 delta tokens."
+    },
+    {
+      "id": "ex-0384",
+      "split": "train",
+      "text": "The novel epsilon precedes the dense zeta."
+    },
+    {
+      "id": "ex-0385",
+      "split": "train",
+      "text": "Rule 499: quiet zeta -> novel eta (499)."
+    },
+    {
+      "id": "ex-0386",
+      "split": "train",
+      "text": "The café zeta precedes quiet omega, while epsilon avoids 435."
+    },
+    {
+      "id": "ex-0387",
+      "split": "train",
+      "text": "First beta transforms sigma; then omega transforms 476; finally naïve follows beta."
+    },
+    {
+      "id": "ex-0388",
+      "split": "train",
+      "text": "epsilon and alpha precedes 922 sigma tokens."
+    },
+    {
+      "id": "ex-0389",
+      "split": "train",
+      "text": "The quick epsilon mentions the sparse delta."
+    },
+    {
+      "id": "ex-0390",
+      "split": "train",
+      "text": "The café gamma avoids stable alpha, while zeta avoids 129."
+    },
+    {
+      "id": "ex-0391",
+      "split": "train",
+      "text": "Rule 498: slow eta -> bright omega (498)."
+    },
+    {
+      "id": "ex-0392",
+      "split": "train",
+      "text": "Sequence 921: beta eta epsilon; dense quiet; mentions café."
+    },
+    {
+      "id": "ex-0393",
+      "split": "train",
+      "text": "First sigma likes gamma; then delta likes 160; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0394",
+      "split": "train",
+      "text": "First gamma mentions sigma; then omega mentions 121; finally Привет follows gamma."
+    },
+    {
+      "id": "ex-0395",
+      "split": "train",
+      "text": "theta and zeta precedes 981 epsilon tokens."
+    },
+    {
+      "id": "ex-0396",
+      "split": "train",
+      "text": "The naïve beta precedes slow zeta, while eta avoids 206."
+    },
+    {
+      "id": "ex-0397",
+      "split": "train",
+      "text": "gamma and epsilon transforms 248 sigma tokens."
+    },
+    {
+      "id": "ex-0398",
+      "split": "train",
+      "text": "The quick epsilon requires the quiet omega."
+    },
+    {
+      "id": "ex-0399",
+      "split": "train",
+      "text": "First gamma follows omega; then delta follows 160; finally 😀 follows gamma."
+    },
+    {
+      "id": "ex-0400",
+      "split": "train",
+      "text": "The slow eta likes the novel beta."
+    },
+    {
+      "id": "ex-0401",
+      "split": "train",
+      "text": "Q137: does delta connects zeta? A: yes, theta does."
+    },
+    {
+      "id": "ex-0402",
+      "split": "train",
+      "text": "sigma and gamma mentions 287 epsilon tokens."
+    },
+    {
+      "id": "ex-0403",
+      "split": "train",
+      "text": "When epsilon meets delta, alpha transforms 297."
+    },
+    {
+      "id": "ex-0404",
+      "split": "train",
+      "text": "beta and sigma requires 354 eta tokens."
+    },
+    {
+      "id": "ex-0405",
+      "split": "train",
+      "text": "zeta and omega likes 405 alpha tokens."
+    },
+    {
+      "id": "ex-0406",
+      "split": "train",
+      "text": "The quiet eta likes the slow sigma."
+    },
+    {
+      "id": "ex-0407",
+      "split": "train",
+      "text": "Sequence 27: sigma epsilon alpha; slow bright; follows café. Note rare311 appears here."
+    },
+    {
+      "id": "ex-0408",
+      "split": "train",
+      "text": "Sequence 526: epsilon theta beta; stable dense; mentions 😀."
+    },
+    {
+      "id": "ex-0409",
+      "split": "train",
+      "text": "The naïve omega follows stable zeta, while eta avoids 987."
+    },
+    {
+      "id": "ex-0410",
+      "split": "train",
+      "text": "sigma and beta transforms 513 eta tokens."
+    },
+    {
+      "id": "ex-0411",
+      "split": "train",
+      "text": "The café theta precedes sparse sigma, while alpha avoids 221."
+    },
+    {
+      "id": "ex-0412",
+      "split": "train",
+      "text": "The slow sigma mentions the quiet eta."
+    },
+    {
+      "id": "ex-0413",
+      "split": "train",
+      "text": "The مرحبا zeta follows quick gamma, while delta avoids 263."
+    },
+    {
+      "id": "ex-0414",
+      "split": "train",
+      "text": "beta and alpha precedes 152 sigma tokens."
+    },
+    {
+      "id": "ex-0415",
+      "split": "train",
+      "text": "When theta meets zeta, alpha requires 418."
+    },
+    {
+      "id": "ex-0416",
+      "split": "train",
+      "text": "Sequence 224: kappa theta gamma; sparse novel; follows 😀."
+    },
+    {
+      "id": "ex-0417",
+      "split": "train",
+      "text": "Q383: does beta avoids epsilon? A: yes, theta does."
+    },
+    {
+      "id": "ex-0418",
+      "split": "train",
+      "text": "alpha and omega transforms 93 epsilon tokens."
+    },
+    {
+      "id": "ex-0419",
+      "split": "train",
+      "text": "Q794: does kappa avoids gamma? A: yes, eta does."
+    },
+    {
+      "id": "ex-0420",
+      "split": "train",
+      "text": "zeta and eta precedes 905 epsilon tokens."
+    },
+    {
+      "id": "ex-0421",
+      "split": "train",
+      "text": "The Привет kappa follows bright omega, while epsilon avoids 136."
+    },
+    {
+      "id": "ex-0422",
+      "split": "train",
+      "text": "The quick zeta transforms the sparse sigma."
+    },
+    {
+      "id": "ex-0423",
+      "split": "train",
+      "text": "Rule 685: stable delta -> bright alpha (685)."
+    },
+    {
+      "id": "ex-0424",
+      "split": "train",
+      "text": "The sparse gamma follows the quick omega. Extra: beta alpha 5206."
+    },
+    {
+      "id": "ex-0425",
+      "split": "train",
+      "text": "Q353: does theta mentions epsilon? A: yes, omega does."
+    },
+    {
+      "id": "ex-0426",
+      "split": "train",
+      "text": "Q292: does sigma follows eta? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0427",
+      "split": "train",
+      "text": "First gamma precedes alpha; then delta precedes 820; finally naïve follows gamma."
+    },
+    {
+      "id": "ex-0428",
+      "split": "train",
+      "text": "Sequence 985: alpha eta zeta; slow quick; connects café."
+    },
+    {
+      "id": "ex-0429",
+      "split": "train",
+      "text": "Rule 404: quiet gamma -> quick alpha (404)."
+    },
+    {
+      "id": "ex-0430",
+      "split": "train",
+      "text": "Sequence 593: omega gamma kappa; slow dense; transforms مرحبا."
+    },
+    {
+      "id": "ex-0431",
+      "split": "train",
+      "text": "Rule 766: stable epsilon -> quiet theta (766)."
+    },
+    {
+      "id": "ex-0432",
+      "split": "train",
+      "text": "Q777: does beta likes gamma? A: yes, sigma does."
+    },
+    {
+      "id": "ex-0433",
+      "split": "train",
+      "text": "zeta and delta avoids 753 sigma tokens."
+    },
+    {
+      "id": "ex-0434",
+      "split": "train",
+      "text": "The sparse kappa connects the novel zeta."
+    },
+    {
+      "id": "ex-0435",
+      "split": "train",
+      "text": "Rule 304: quiet gamma -> bright omega (304)."
+    },
+    {
+      "id": "ex-0436",
+      "split": "train",
+      "text": "Q363: does delta connects beta? A: yes, eta does."
+    },
+    {
+      "id": "ex-0437",
+      "split": "train",
+      "text": "The naïve delta avoids stable gamma, while sigma avoids 657."
+    },
+    {
+      "id": "ex-0438",
+      "split": "train",
+      "text": "When beta meets zeta, alpha follows 964."
+    },
+    {
+      "id": "ex-0439",
+      "split": "train",
+      "text": "Sequence 7: epsilon eta beta; novel sparse; precedes café."
+    },
+    {
+      "id": "ex-0440",
+      "split": "train",
+      "text": "gamma and epsilon likes 297 omega tokens."
+    },
+    {
+      "id": "ex-0441",
+      "split": "train",
+      "text": "Q317: does delta requires beta? A: yes, eta does."
+    },
+    {
+      "id": "ex-0442",
+      "split": "train",
+      "text": "First epsilon likes theta; then alpha likes 593; finally 😀 follows epsilon."
+    },
+    {
+      "id": "ex-0443",
+      "split": "train",
+      "text": "eta and delta avoids 323 gamma tokens."
+    },
+    {
+      "id": "ex-0444",
+      "split": "train",
+      "text": "The Привет kappa transforms slow epsilon, while delta avoids 941. Note rare788 appears here."
+    },
+    {
+      "id": "ex-0445",
+      "split": "train",
+      "text": "The slow beta precedes the novel kappa."
+    },
+    {
+      "id": "ex-0446",
+      "split": "train",
+      "text": "Sequence 882: epsilon sigma alpha; sparse bright; follows مرحبا."
+    },
+    {
+      "id": "ex-0447",
+      "split": "train",
+      "text": "Rule 658: quick delta -> dense eta (658)."
+    },
+    {
+      "id": "ex-0448",
+      "split": "train",
+      "text": "Q95: does sigma requires theta? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0449",
+      "split": "train",
+      "text": "Q364: does alpha transforms epsilon? A: yes, theta does."
+    },
+    {
+      "id": "ex-0450",
+      "split": "train",
+      "text": "Q422: does sigma requires epsilon? A: yes, eta does."
+    },
+    {
+      "id": "ex-0451",
+      "split": "train",
+      "text": "zeta and delta likes 635 epsilon tokens."
+    },
+    {
+      "id": "ex-0452",
+      "split": "train",
+      "text": "The Привет zeta avoids sparse theta, while sigma avoids 962."
+    },
+    {
+      "id": "ex-0453",
+      "split": "train",
+      "text": "gamma and sigma avoids 495 kappa tokens."
+    },
+    {
+      "id": "ex-0454",
+      "split": "train",
+      "text": "The slow gamma transforms the novel delta."
+    },
+    {
+      "id": "ex-0455",
+      "split": "train",
+      "text": "Sequence 608: beta sigma omega; novel sparse; avoids 😀."
+    },
+    {
+      "id": "ex-0456",
+      "split": "train",
+      "text": "Q784: does gamma requires theta? A: yes, eta does."
+    },
+    {
+      "id": "ex-0457",
+      "split": "train",
+      "text": "When kappa meets sigma, alpha precedes 542."
+    },
+    {
+      "id": "ex-0458",
+      "split": "train",
+      "text": "sigma and epsilon connects 88 omega tokens."
+    },
+    {
+      "id": "ex-0459",
+      "split": "train",
+      "text": "Rule 607: quiet epsilon -> bright eta (607)."
+    },
+    {
+      "id": "ex-0460",
+      "split": "train",
+      "text": "Q809: does kappa transforms alpha? A: yes, eta does."
+    },
+    {
+      "id": "ex-0461",
+      "split": "train",
+      "text": "The novel epsilon likes the quiet sigma."
+    },
+    {
+      "id": "ex-0462",
+      "split": "train",
+      "text": "First beta transforms eta; then gamma transforms 991; finally 😀 follows beta."
+    },
+    {
+      "id": "ex-0463",
+      "split": "train",
+      "text": "alpha and epsilon connects 200 eta tokens."
+    },
+    {
+      "id": "ex-0464",
+      "split": "train",
+      "text": "kappa and delta mentions 313 sigma tokens."
+    },
+    {
+      "id": "ex-0465",
+      "split": "train",
+      "text": "Sequence 420: gamma eta delta; dense quick; connects naïve."
+    },
+    {
+      "id": "ex-0466",
+      "split": "train",
+      "text": "The sparse omega transforms the stable delta."
+    },
+    {
+      "id": "ex-0467",
+      "split": "train",
+      "text": "epsilon and zeta likes 863 gamma tokens."
+    },
+    {
+      "id": "ex-0468",
+      "split": "train",
+      "text": "The café omega transforms novel alpha, while epsilon avoids 242."
+    },
+    {
+      "id": "ex-0469",
+      "split": "train",
+      "text": "Rule 823: quick kappa -> bright epsilon (823)."
+    },
+    {
+      "id": "ex-0470",
+      "split": "train",
+      "text": "When zeta meets eta, kappa likes 53."
+    },
+    {
+      "id": "ex-0471",
+      "split": "train",
+      "text": "First sigma follows beta; then eta follows 449; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0472",
+      "split": "train",
+      "text": "The stable delta requires the slow sigma."
+    },
+    {
+      "id": "ex-0473",
+      "split": "train",
+      "text": "The café gamma transforms quiet epsilon, while beta avoids 605."
+    },
+    {
+      "id": "ex-0474",
+      "split": "train",
+      "text": "The 😀 theta follows quiet gamma, while omega avoids 780."
+    },
+    {
+      "id": "ex-0475",
+      "split": "train",
+      "text": "Rule 712: quick omega -> slow delta (712)."
+    },
+    {
+      "id": "ex-0476",
+      "split": "train",
+      "text": "Q394: does sigma mentions alpha? A: yes, omega does."
+    },
+    {
+      "id": "ex-0477",
+      "split": "train",
+      "text": "gamma and eta likes 390 theta tokens. Extra: omega beta 1204."
+    },
+    {
+      "id": "ex-0478",
+      "split": "train",
+      "text": "Rule 888: quick omega -> novel eta (888)."
+    },
+    {
+      "id": "ex-0479",
+      "split": "train",
+      "text": "theta and alpha transforms 809 gamma tokens."
+    },
+    {
+      "id": "ex-0480",
+      "split": "val",
+      "text": "First delta mentions eta; then epsilon mentions 108; finally naïve follows delta."
+    },
+    {
+      "id": "ex-0481",
+      "split": "val",
+      "text": "The bright gamma precedes the slow beta. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0482",
+      "split": "val",
+      "text": "zeta and theta follows 613 omega tokens."
+    },
+    {
+      "id": "ex-0483",
+      "split": "val",
+      "text": "The novel omega connects the slow delta."
+    },
+    {
+      "id": "ex-0484",
+      "split": "val",
+      "text": "Sequence 101: sigma beta epsilon; novel quiet; transforms café."
+    },
+    {
+      "id": "ex-0485",
+      "split": "val",
+      "text": "The stable theta likes the novel delta."
+    },
+    {
+      "id": "ex-0486",
+      "split": "val",
+      "text": "Sequence 801: epsilon delta zeta; slow quiet; mentions naïve."
+    },
+    {
+      "id": "ex-0487",
+      "split": "val",
+      "text": "When zeta meets beta, kappa avoids 557."
+    },
+    {
+      "id": "ex-0488",
+      "split": "val",
+      "text": "When zeta meets theta, delta avoids 806."
+    },
+    {
+      "id": "ex-0489",
+      "split": "val",
+      "text": "Sequence 199: beta omega alpha; novel bright; connects مرحبا."
+    },
+    {
+      "id": "ex-0490",
+      "split": "val",
+      "text": "Rule 102: quick zeta -> slow beta (102)."
+    },
+    {
+      "id": "ex-0491",
+      "split": "val",
+      "text": "The novel delta follows the sparse epsilon."
+    },
+    {
+      "id": "ex-0492",
+      "split": "val",
+      "text": "Rule 826: dense beta -> slow delta (826)."
+    },
+    {
+      "id": "ex-0493",
+      "split": "val",
+      "text": "The Привет eta connects quiet kappa, while zeta avoids 686."
+    },
+    {
+      "id": "ex-0494",
+      "split": "val",
+      "text": "theta and gamma mentions 701 sigma tokens."
+    },
+    {
+      "id": "ex-0495",
+      "split": "val",
+      "text": "Q396: does theta follows kappa? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0496",
+      "split": "val",
+      "text": "The sparse alpha follows the quiet zeta."
+    },
+    {
+      "id": "ex-0497",
+      "split": "val",
+      "text": "Rule 110: novel gamma -> quiet sigma (110)."
+    },
+    {
+      "id": "ex-0498",
+      "split": "val",
+      "text": "Q135: does theta transforms kappa? A: yes, beta does."
+    },
+    {
+      "id": "ex-0499",
+      "split": "val",
+      "text": "The naïve eta follows novel zeta, while gamma avoids 401."
+    },
+    {
+      "id": "ex-0500",
+      "split": "val",
+      "text": "The 😀 gamma requires dense omega, while alpha avoids 587."
+    },
+    {
+      "id": "ex-0501",
+      "split": "val",
+      "text": "theta and sigma transforms 209 alpha tokens."
+    },
+    {
+      "id": "ex-0502",
+      "split": "val",
+      "text": "The quiet theta mentions the stable sigma."
+    },
+    {
+      "id": "ex-0503",
+      "split": "val",
+      "text": "Sequence 233: beta kappa omega; sparse slow; precedes Привет."
+    },
+    {
+      "id": "ex-0504",
+      "split": "val",
+      "text": "When gamma meets omega, beta connects 802."
+    },
+    {
+      "id": "ex-0505",
+      "split": "val",
+      "text": "The مرحبا beta transforms dense alpha, while gamma avoids 959."
+    },
+    {
+      "id": "ex-0506",
+      "split": "val",
+      "text": "When gamma meets delta, sigma avoids 157."
+    },
+    {
+      "id": "ex-0507",
+      "split": "val",
+      "text": "epsilon and omega likes 537 theta tokens."
+    },
+    {
+      "id": "ex-0508",
+      "split": "val",
+      "text": "Rule 545: quick zeta -> sparse gamma (545)."
+    },
+    {
+      "id": "ex-0509",
+      "split": "val",
+      "text": "When delta meets theta, alpha avoids 403."
+    },
+    {
+      "id": "ex-0510",
+      "split": "val",
+      "text": "Q962: does sigma likes kappa? A: yes, gamma does."
+    },
+    {
+      "id": "ex-0511",
+      "split": "val",
+      "text": "The novel zeta precedes the quiet kappa."
+    },
+    {
+      "id": "ex-0512",
+      "split": "val",
+      "text": "Rule 636: slow zeta -> sparse epsilon (636)."
+    },
+    {
+      "id": "ex-0513",
+      "split": "val",
+      "text": "First omega connects zeta; then gamma connects 480; finally café follows omega."
+    },
+    {
+      "id": "ex-0514",
+      "split": "val",
+      "text": "kappa and theta connects 576 beta tokens."
+    },
+    {
+      "id": "ex-0515",
+      "split": "val",
+      "text": "The bright gamma avoids the quiet beta."
+    },
+    {
+      "id": "ex-0516",
+      "split": "val",
+      "text": "First kappa follows eta; then gamma follows 17; finally 世界 follows kappa."
+    },
+    {
+      "id": "ex-0517",
+      "split": "val",
+      "text": "The naïve alpha requires quiet delta, while theta avoids 956."
+    },
+    {
+      "id": "ex-0518",
+      "split": "val",
+      "text": "First eta mentions zeta; then alpha mentions 441; finally 世界 follows eta. Note rare524 appears here."
+    },
+    {
+      "id": "ex-0519",
+      "split": "val",
+      "text": "The café beta precedes stable gamma, while delta avoids 107."
+    },
+    {
+      "id": "ex-0520",
+      "split": "val",
+      "text": "Q991: does zeta connects sigma? A: yes, delta does."
+    },
+    {
+      "id": "ex-0521",
+      "split": "val",
+      "text": "When delta meets zeta, beta connects 402."
+    },
+    {
+      "id": "ex-0522",
+      "split": "val",
+      "text": "The stable zeta transforms the dense delta."
+    },
+    {
+      "id": "ex-0523",
+      "split": "val",
+      "text": "beta and sigma connects 939 theta tokens."
+    },
+    {
+      "id": "ex-0524",
+      "split": "val",
+      "text": "Rule 498: bright kappa -> novel epsilon (498)."
+    },
+    {
+      "id": "ex-0525",
+      "split": "val",
+      "text": "When beta meets gamma, omega precedes 406."
+    },
+    {
+      "id": "ex-0526",
+      "split": "val",
+      "text": "delta and omega likes 615 sigma tokens."
+    },
+    {
+      "id": "ex-0527",
+      "split": "val",
+      "text": "When beta meets theta, kappa connects 393."
+    },
+    {
+      "id": "ex-0528",
+      "split": "val",
+      "text": "Rule 276: bright alpha -> novel epsilon (276)."
+    },
+    {
+      "id": "ex-0529",
+      "split": "val",
+      "text": "The dense beta likes the quiet alpha."
+    },
+    {
+      "id": "ex-0530",
+      "split": "val",
+      "text": "theta and kappa transforms 464 beta tokens. Extra: epsilon kappa 7479."
+    },
+    {
+      "id": "ex-0531",
+      "split": "val",
+      "text": "omega and theta connects 74 alpha tokens."
+    },
+    {
+      "id": "ex-0532",
+      "split": "val",
+      "text": "The café alpha likes dense sigma, while kappa avoids 980."
+    },
+    {
+      "id": "ex-0533",
+      "split": "val",
+      "text": "When zeta meets kappa, delta requires 748."
+    },
+    {
+      "id": "ex-0534",
+      "split": "val",
+      "text": "Q64: does eta follows delta? A: yes, theta does."
+    },
+    {
+      "id": "ex-0535",
+      "split": "val",
+      "text": "When zeta meets beta, alpha follows 6."
+    },
+    {
+      "id": "ex-0536",
+      "split": "val",
+      "text": "Rule 107: bright eta -> dense kappa (107)."
+    },
+    {
+      "id": "ex-0537",
+      "split": "val",
+      "text": "kappa and eta follows 711 alpha tokens."
+    },
+    {
+      "id": "ex-0538",
+      "split": "val",
+      "text": "Q995: does kappa follows theta? A: yes, alpha does."
+    },
+    {
+      "id": "ex-0539",
+      "split": "val",
+      "text": "First epsilon follows sigma; then beta follows 222; finally 😀 follows epsilon."
+    },
+    {
+      "id": "ex-0540",
+      "split": "test",
+      "text": "Sequence 701: gamma theta omega; quick slow; precedes مرحبا."
+    },
+    {
+      "id": "ex-0541",
+      "split": "test",
+      "text": "zeta and alpha requires 304 omega tokens."
+    },
+    {
+      "id": "ex-0542",
+      "split": "test",
+      "text": "The bright zeta follows the quiet theta."
+    },
+    {
+      "id": "ex-0543",
+      "split": "test",
+      "text": "Rule 330: stable zeta -> quiet delta (330)."
+    },
+    {
+      "id": "ex-0544",
+      "split": "test",
+      "text": "delta and gamma transforms 980 beta tokens."
+    },
+    {
+      "id": "ex-0545",
+      "split": "test",
+      "text": "First zeta mentions gamma; then delta mentions 894; finally مرحبا follows zeta."
+    },
+    {
+      "id": "ex-0546",
+      "split": "test",
+      "text": "sigma and beta follows 658 alpha tokens."
+    },
+    {
+      "id": "ex-0547",
+      "split": "test",
+      "text": "kappa and delta transforms 802 omega tokens."
+    },
+    {
+      "id": "ex-0548",
+      "split": "test",
+      "text": "Sequence 228: delta sigma eta; novel slow; likes 世界."
+    },
+    {
+      "id": "ex-0549",
+      "split": "test",
+      "text": "Q522: does kappa follows sigma? A: yes, epsilon does."
+    },
+    {
+      "id": "ex-0550",
+      "split": "test",
+      "text": "Rule 380: bright eta -> slow omega (380)."
+    },
+    {
+      "id": "ex-0551",
+      "split": "test",
+      "text": "Sequence 513: alpha eta kappa; slow stable; mentions Привет."
+    },
+    {
+      "id": "ex-0552",
+      "split": "test",
+      "text": "Rule 381: dense omega -> slow alpha (381)."
+    },
+    {
+      "id": "ex-0553",
+      "split": "test",
+      "text": "Sequence 648: zeta epsilon delta; bright quiet; requires Привет."
+    },
+    {
+      "id": "ex-0554",
+      "split": "test",
+      "text": "The Привет sigma requires sparse omega, while epsilon avoids 504."
+    },
+    {
+      "id": "ex-0555",
+      "split": "test",
+      "text": "First sigma connects zeta; then beta connects 421; finally مرحبا follows sigma. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0556",
+      "split": "test",
+      "text": "zeta and sigma avoids 670 omega tokens."
+    },
+    {
+      "id": "ex-0557",
+      "split": "test",
+      "text": "Rule 988: quick theta -> bright delta (988)."
+    },
+    {
+      "id": "ex-0558",
+      "split": "test",
+      "text": "delta and kappa requires 524 zeta tokens."
+    },
+    {
+      "id": "ex-0559",
+      "split": "test",
+      "text": "Rule 174: sparse delta -> quick omega (174)."
+    },
+    {
+      "id": "ex-0560",
+      "split": "test",
+      "text": "zeta and eta transforms 184 omega tokens."
+    },
+    {
+      "id": "ex-0561",
+      "split": "test",
+      "text": "The naïve alpha transforms novel kappa, while omega avoids 422."
+    },
+    {
+      "id": "ex-0562",
+      "split": "test",
+      "text": "Rule 297: dense epsilon -> bright beta (297)."
+    },
+    {
+      "id": "ex-0563",
+      "split": "test",
+      "text": "The bright eta precedes the sparse alpha."
+    },
+    {
+      "id": "ex-0564",
+      "split": "test",
+      "text": "Sequence 899: epsilon delta omega; dense slow; follows مرحبا."
+    },
+    {
+      "id": "ex-0565",
+      "split": "test",
+      "text": "When alpha meets omega, gamma precedes 428."
+    },
+    {
+      "id": "ex-0566",
+      "split": "test",
+      "text": "Sequence 658: epsilon kappa delta; quiet slow; transforms مرحبا."
+    },
+    {
+      "id": "ex-0567",
+      "split": "test",
+      "text": "Rule 531: dense delta -> bright sigma (531)."
+    },
+    {
+      "id": "ex-0568",
+      "split": "test",
+      "text": "First delta connects kappa; then gamma connects 890; finally café follows delta."
+    },
+    {
+      "id": "ex-0569",
+      "split": "test",
+      "text": "Rule 649: quiet kappa -> novel gamma (649)."
+    },
+    {
+      "id": "ex-0570",
+      "split": "test",
+      "text": "Rule 718: slow eta -> dense delta (718)."
+    },
+    {
+      "id": "ex-0571",
+      "split": "test",
+      "text": "Rule 983: dense eta -> quick sigma (983)."
+    },
+    {
+      "id": "ex-0572",
+      "split": "test",
+      "text": "First beta mentions epsilon; then sigma mentions 638; finally naïve follows beta."
+    },
+    {
+      "id": "ex-0573",
+      "split": "test",
+      "text": "When epsilon meets zeta, sigma precedes 921."
+    },
+    {
+      "id": "ex-0574",
+      "split": "test",
+      "text": "Sequence 609: theta omega epsilon; stable slow; requires naïve."
+    },
+    {
+      "id": "ex-0575",
+      "split": "test",
+      "text": "alpha and epsilon likes 179 theta tokens."
+    },
+    {
+      "id": "ex-0576",
+      "split": "test",
+      "text": "First alpha mentions zeta; then beta mentions 551; finally 😀 follows alpha."
+    },
+    {
+      "id": "ex-0577",
+      "split": "test",
+      "text": "First sigma follows zeta; then gamma follows 661; finally 😀 follows sigma."
+    },
+    {
+      "id": "ex-0578",
+      "split": "test",
+      "text": "sigma and beta transforms 147 delta tokens."
+    },
+    {
+      "id": "ex-0579",
+      "split": "test",
+      "text": "When delta meets alpha, eta connects 888."
+    },
+    {
+      "id": "ex-0580",
+      "split": "test",
+      "text": "beta and eta follows 429 zeta tokens."
+    },
+    {
+      "id": "ex-0581",
+      "split": "test",
+      "text": "The مرحبا delta precedes quiet eta, while kappa avoids 22."
+    },
+    {
+      "id": "ex-0582",
+      "split": "test",
+      "text": "The quick gamma mentions the dense beta."
+    },
+    {
+      "id": "ex-0583",
+      "split": "test",
+      "text": "delta and kappa requires 626 omega tokens. Extra: sigma beta 8127."
+    },
+    {
+      "id": "ex-0584",
+      "split": "test",
+      "text": "Q751: does sigma follows omega? A: yes, zeta does."
+    },
+    {
+      "id": "ex-0585",
+      "split": "test",
+      "text": "Q307: does sigma transforms kappa? A: yes, omega does."
+    },
+    {
+      "id": "ex-0586",
+      "split": "test",
+      "text": "Q825: does theta transforms omega? A: yes, beta does."
+    },
+    {
+      "id": "ex-0587",
+      "split": "test",
+      "text": "First eta likes sigma; then gamma likes 733; finally مرحبا follows eta."
+    },
+    {
+      "id": "ex-0588",
+      "split": "test",
+      "text": "The quick delta precedes the bright kappa."
+    },
+    {
+      "id": "ex-0589",
+      "split": "test",
+      "text": "Q69: does kappa follows alpha? A: yes, eta does."
+    },
+    {
+      "id": "ex-0590",
+      "split": "test",
+      "text": "Q782: does beta follows alpha? A: yes, eta does."
+    },
+    {
+      "id": "ex-0591",
+      "split": "test",
+      "text": "Q905: does zeta precedes theta? A: yes, kappa does."
+    },
+    {
+      "id": "ex-0592",
+      "split": "test",
+      "text": "sigma and alpha follows 346 zeta tokens. Note rare142 appears here."
+    },
+    {
+      "id": "ex-0593",
+      "split": "test",
+      "text": "When theta meets omega, epsilon requires 478."
+    },
+    {
+      "id": "ex-0594",
+      "split": "test",
+      "text": "Sequence 705: epsilon alpha beta; dense novel; follows Привет."
+    },
+    {
+      "id": "ex-0595",
+      "split": "test",
+      "text": "First beta follows eta; then sigma follows 391; finally 😀 follows beta."
+    },
+    {
+      "id": "ex-0596",
+      "split": "test",
+      "text": "Sequence 960: sigma omega eta; bright novel; transforms café."
+    },
+    {
+      "id": "ex-0597",
+      "split": "test",
+      "text": "First theta likes delta; then epsilon likes 840; finally 😀 follows theta."
+    },
+    {
+      "id": "ex-0598",
+      "split": "test",
+      "text": "First beta likes omega; then epsilon likes 455; finally 世界 follows beta."
+    },
+    {
+      "id": "ex-0599",
+      "split": "test",
+      "text": "Q385: does gamma transforms theta? A: yes, eta does."
+    }
+  ],
+  "sha256": "2abe504bb94901d96b32f9554780fa4772c71f53ff8cd1ee36020050f26fb73b"
+}

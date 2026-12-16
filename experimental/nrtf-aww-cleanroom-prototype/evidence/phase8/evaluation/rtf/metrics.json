@@ -1,0 +1,25 @@
+{
+  "tokenizer": "rtf",
+  "final_training_loss": 0.6556317051251729,
+  "best_validation_loss": 0.9195848658618742,
+  "final_validation_loss": 0.9436523267722097,
+  "final_validation_token_accuracy": 0.7385257301808067,
+  "test_loss": 0.9006339675314251,
+  "test_token_accuracy": 0.7584059775840598,
+  "test_perplexity": 2.461162914049568,
+  "test_loss_after_checkpoint_reload": 0.9006339675314251,
+  "test_accuracy_after_checkpoint_reload": 0.7584059775840598,
+  "checkpoint_reload_ok": true,
+  "checkpoint_reloaded": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\training\\rtf\\final_checkpoint.pt",
+  "training_duration_seconds": 11.624714500037953,
+  "tokens_processed_per_second": 16506.211829922664,
+  "mean_inference_latency_seconds": 0.006574362487299368,
+  "successful_decode_rate": 1.0,
+  "vocab_size": 457,
+  "specials": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2
+  },
+  "seed": 20261203
+}

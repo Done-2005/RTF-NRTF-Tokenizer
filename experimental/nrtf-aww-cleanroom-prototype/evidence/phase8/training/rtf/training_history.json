@@ -1,0 +1,92 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 4.074684190750122,
+    "val_loss": 2.6785559302742525,
+    "val_token_accuracy": 0.39290681502086233
+  },
+  {
+    "epoch": 2,
+    "train_loss": 2.0917301098505656,
+    "val_loss": 1.7175734391298678,
+    "val_token_accuracy": 0.5876216968011126
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.4305157820383707,
+    "val_loss": 1.3042528685674548,
+    "val_token_accuracy": 0.6759388038942976
+  },
+  {
+    "epoch": 4,
+    "train_loss": 1.136800765991211,
+    "val_loss": 1.1279262919419333,
+    "val_token_accuracy": 0.6981919332406119
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.9551867445309957,
+    "val_loss": 1.0173796970754738,
+    "val_token_accuracy": 0.7329624478442281
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.8509070912996928,
+    "val_loss": 0.9647292772486744,
+    "val_token_accuracy": 0.7350486787204451
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.79038481314977,
+    "val_loss": 0.9541918843445758,
+    "val_token_accuracy": 0.741307371349096
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.7576262434323628,
+    "val_loss": 0.9222488933876261,
+    "val_token_accuracy": 0.7461752433936022
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.7328129887580872,
+    "val_loss": 0.9306686465033901,
+    "val_token_accuracy": 0.7406119610570236
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.7145048936208089,
+    "val_loss": 0.9195848658618742,
+    "val_token_accuracy": 0.7357440890125174
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.7014826377232869,
+    "val_loss": 0.9268933377113395,
+    "val_token_accuracy": 0.7385257301808067
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.6924898743629455,
+    "val_loss": 0.9359215323881911,
+    "val_token_accuracy": 0.7385257301808067
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.6807821234067281,
+    "val_loss": 0.9528722007019298,
+    "val_token_accuracy": 0.7364394993045897
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.6695350329081218,
+    "val_loss": 0.9456168693362091,
+    "val_token_accuracy": 0.7454798331015299
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.6556317051251729,
+    "val_loss": 0.9436523267722097,
+    "val_token_accuracy": 0.7385257301808067
+  }
+]

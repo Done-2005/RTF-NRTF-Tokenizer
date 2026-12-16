@@ -1,0 +1,247 @@
+{
+  "timestamp": "2026-12-03T13:39:03.836058+00:00",
+  "python_base": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "environments": {
+    "nrtf_aww": {
+      "dir": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww",
+      "python": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+      "wheel": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\dist\\nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl",
+      "steps": [
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "--version"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_python_version.stdout.txt",
+          "stderr": "logs/nrtf_aww_python_version.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "--version"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_pip_version.stdout.txt",
+          "stderr": "logs/nrtf_aww_pip_version.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "--upgrade",
+            "pip"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_pip_upgrade.stdout.txt",
+          "stderr": "logs/nrtf_aww_pip_upgrade.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "numpy",
+            "torch"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_install_runtime.stdout.txt",
+          "stderr": "logs/nrtf_aww_install_runtime.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "--no-deps",
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\dist\\nrtf_aww_cleanroom_prototype-0.1.0-py3-none-any.whl"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_install_wheel.stdout.txt",
+          "stderr": "logs/nrtf_aww_install_wheel.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "show",
+            "nrtf-aww-cleanroom-prototype"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_pip_show.stdout.txt",
+          "stderr": "logs/nrtf_aww_pip_show.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "check"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_pip_check.stdout.txt",
+          "stderr": "logs/nrtf_aww_pip_check.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "list",
+            "--editable"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_pip_editable.stdout.txt",
+          "stderr": "logs/nrtf_aww_pip_editable.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+            "-c",
+            "import json,os,sys,importlib;m=importlib.import_module('nrtf_aww_cleanroom');print(json.dumps({'module':m.__name__,'version':getattr(m,'__version__',None),'file':m.__file__,'sys_path':sys.path,'cwd':os.getcwd()}))"
+          ],
+          "cwd": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8",
+          "rc": 0,
+          "stdout": "logs/nrtf_aww_import_verify.stdout.txt",
+          "stderr": "logs/nrtf_aww_import_verify.stderr.txt"
+        }
+      ]
+    },
+    "rtf": {
+      "dir": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf",
+      "python": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+      "wheel": "C:\\Users\\<user>\\RTF-V5\\RTF_NRTF_PHASE7_RTF_IMPLEMENTATION_001\\dist_phase8\\relational_token_framework-0.2.2rc1-py3-none-any.whl",
+      "steps": [
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "--version"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_python_version.stdout.txt",
+          "stderr": "logs/rtf_python_version.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "--version"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_pip_version.stdout.txt",
+          "stderr": "logs/rtf_pip_version.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "--upgrade",
+            "pip"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_pip_upgrade.stdout.txt",
+          "stderr": "logs/rtf_pip_upgrade.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "numpy",
+            "torch"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_install_runtime.stdout.txt",
+          "stderr": "logs/rtf_install_runtime.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "install",
+            "--no-deps",
+            "C:\\Users\\<user>\\RTF-V5\\RTF_NRTF_PHASE7_RTF_IMPLEMENTATION_001\\dist_phase8\\relational_token_framework-0.2.2rc1-py3-none-any.whl"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_install_wheel.stdout.txt",
+          "stderr": "logs/rtf_install_wheel.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "show",
+            "relational-token-framework"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_pip_show.stdout.txt",
+          "stderr": "logs/rtf_pip_show.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "check"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_pip_check.stdout.txt",
+          "stderr": "logs/rtf_pip_check.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-m",
+            "pip",
+            "list",
+            "--editable"
+          ],
+          "cwd": "None",
+          "rc": 0,
+          "stdout": "logs/rtf_pip_editable.stdout.txt",
+          "stderr": "logs/rtf_pip_editable.stderr.txt"
+        },
+        {
+          "cmd": [
+            "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+            "-c",
+            "import json,os,sys,importlib;m=importlib.import_module('relational_token_framework');print(json.dumps({'module':m.__name__,'version':getattr(m,'__version__',None),'file':m.__file__,'sys_path':sys.path,'cwd':os.getcwd()}))"
+          ],
+          "cwd": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8",
+          "rc": 1,
+          "stdout": "logs/rtf_import_verify.stdout.txt",
+          "stderr": "logs/rtf_import_verify.stderr.txt"
+        }
+      ]
+    }
+  }
+}

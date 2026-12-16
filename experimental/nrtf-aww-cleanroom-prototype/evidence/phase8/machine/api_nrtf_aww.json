@@ -1,0 +1,159 @@
+{
+  "key": "aww",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cwd": "C:\\Users\\<user>\\RTF-V5",
+  "sys_path": [
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\scripts",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\DLLs",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\Lib",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312",
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww",
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Lib\\site-packages"
+  ],
+  "module": "nrtf_aww_cleanroom",
+  "module_file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Lib\\site-packages\\nrtf_aww_cleanroom\\__init__.py",
+  "module_file_in_site_packages": true,
+  "module_file_in_source_tree": false,
+  "distribution": {
+    "name": "nrtf-aww-cleanroom-prototype",
+    "version": "0.1.0",
+    "location": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_nrtf_aww\\Lib\\site-packages",
+    "files": [
+      "nrtf_aww_cleanroom/__init__.py",
+      "nrtf_aww_cleanroom/__pycache__/__init__.cpython-312.pyc",
+      "nrtf_aww_cleanroom/__pycache__/tokenizer.cpython-312.pyc",
+      "nrtf_aww_cleanroom/tokenizer.py",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/INSTALLER",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/METADATA",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/RECORD",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/REQUESTED",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/WHEEL",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/direct_url.json",
+      "nrtf_aww_cleanroom_prototype-0.1.0.dist-info/top_level.txt"
+    ]
+  },
+  "module_version_attribute": "0.1.0",
+  "public_classes_and_functions": [
+    {
+      "name": "AwwCleanroomTokenizer",
+      "qualname": "AwwCleanroomTokenizer",
+      "kind": "class",
+      "signature": "(config: 'AwwTokenizerConfig | None' = None)",
+      "doc": "Atomic Whole-Word tokenizer (clean-room prototype).",
+      "module": "nrtf_aww_cleanroom.tokenizer",
+      "methods": [
+        {
+          "name": "decode",
+          "qualname": "AwwCleanroomTokenizer.decode",
+          "kind": "function",
+          "signature": "(self, ids: 'Sequence[int]', skip_special: 'bool' = True, stop_at_eos: 'bool' = True) -> 'str'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "encode",
+          "qualname": "AwwCleanroomTokenizer.encode",
+          "kind": "function",
+          "signature": "(self, text: 'str', add_eos: 'bool' = True) -> 'List[int]'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "fit",
+          "qualname": "AwwCleanroomTokenizer.fit",
+          "kind": "function",
+          "signature": "(self, texts: 'Iterable[str]') -> \"'AwwCleanroomTokenizer'\"",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "from_dict",
+          "qualname": "AwwCleanroomTokenizer.from_dict",
+          "kind": "callable",
+          "signature": "(payload: 'dict') -> \"'AwwCleanroomTokenizer'\"",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "load",
+          "qualname": "AwwCleanroomTokenizer.load",
+          "kind": "callable",
+          "signature": "(path: 'str | Path') -> \"'AwwCleanroomTokenizer'\"",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "normalize",
+          "qualname": "AwwCleanroomTokenizer.normalize",
+          "kind": "function",
+          "signature": "(text: 'str') -> 'str'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "save",
+          "qualname": "AwwCleanroomTokenizer.save",
+          "kind": "function",
+          "signature": "(self, path: 'str | Path') -> 'None'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        },
+        {
+          "name": "to_dict",
+          "qualname": "AwwCleanroomTokenizer.to_dict",
+          "kind": "function",
+          "signature": "(self) -> 'dict'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        }
+      ]
+    },
+    {
+      "name": "AwwTokenizerConfig",
+      "qualname": "AwwTokenizerConfig",
+      "kind": "class",
+      "signature": "(unknown_policy: 'str' = 'unk', normalization: 'str' = 'NFC') -> None",
+      "doc": "AwwTokenizerConfig(unknown_policy: 'str' = 'unk', normalization: 'str' = 'NFC')",
+      "module": "nrtf_aww_cleanroom.tokenizer",
+      "methods": [
+        {
+          "name": "validate",
+          "qualname": "AwwTokenizerConfig.validate",
+          "kind": "function",
+          "signature": "(self) -> 'None'",
+          "doc": null,
+          "module": "nrtf_aww_cleanroom.tokenizer"
+        }
+      ]
+    },
+    {
+      "name": "TokenizerError",
+      "qualname": "TokenizerError",
+      "kind": "class",
+      "signature": "UNAVAILABLE:ValueError",
+      "doc": "Inappropriate argument value (of correct type).",
+      "module": "nrtf_aww_cleanroom.tokenizer",
+      "methods": [
+        {
+          "name": "add_note",
+          "qualname": "BaseException.add_note",
+          "kind": "callable",
+          "signature": "UNAVAILABLE:ValueError",
+          "doc": "Exception.add_note(note) --\nadd a note to the exception",
+          "module": null
+        },
+        {
+          "name": "with_traceback",
+          "qualname": "BaseException.with_traceback",
+          "kind": "callable",
+          "signature": "UNAVAILABLE:ValueError",
+          "doc": "Exception.with_traceback(tb) --\nset self.__traceback__ to tb and return self.",
+          "module": null
+        }
+      ]
+    }
+  ]
+}

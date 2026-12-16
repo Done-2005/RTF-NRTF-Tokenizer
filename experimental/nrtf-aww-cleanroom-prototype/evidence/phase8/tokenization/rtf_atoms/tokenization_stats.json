@@ -1,0 +1,284 @@
+{
+  "adapter": "rtf_atoms",
+  "api_info": {
+    "module": "rtf",
+    "module_file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\__init__.py",
+    "distribution": "relational-token-framework",
+    "version": "0.2.2-rc1",
+    "tokenizer_kind": "atoms",
+    "vocab_construction": "RTFTokenizer(kind='atoms').fit_texts(texts): [T,R,V] atom vocabulary",
+    "encode": "encode_text(text) (EOS appended by installed tokenizer)",
+    "decode": "decode(ids) -> list[str] atom symbols",
+    "specials": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2
+    },
+    "serialization": "RTFTokenizer.save/load JSON",
+    "note": "RTF token semantics are not assumed to match NRTF/AWW word tokens."
+  },
+  "tokenizer_guards": [
+    {
+      "code": "V01",
+      "status": "PASS",
+      "detail": "specials present: ['<eos>', '<pad>', '<unk>']"
+    },
+    {
+      "code": "V02",
+      "status": "PASS",
+      "detail": "ids contiguous 0..456: True"
+    },
+    {
+      "code": "V03",
+      "status": "PASS",
+      "detail": "stoi/itos bijective: True"
+    },
+    {
+      "code": "V04",
+      "status": "PASS",
+      "detail": "atoms symbols parseable: []"
+    },
+    {
+      "code": "V05",
+      "status": "PASS",
+      "detail": "reverse-map sample ok: 1"
+    }
+  ],
+  "specials": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<eos>": 2
+  },
+  "max_len": 64,
+  "splits": {
+    "train": {
+      "examples": 480,
+      "total_ids_including_eos": 12792,
+      "total_non_eos_units": 12312,
+      "unknown_token_count": 0,
+      "unknown_token_rate": 0.0,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 62,
+      "length_mean": 26.65,
+      "length_median": 26.0
+    },
+    "val": {
+      "examples": 60,
+      "total_ids_including_eos": 1498,
+      "total_non_eos_units": 1438,
+      "unknown_token_count": 49,
+      "unknown_token_rate": 0.034075104311543813,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 44,
+      "length_mean": 24.966666666666665,
+      "length_median": 26.0
+    },
+    "test": {
+      "examples": 60,
+      "total_ids_including_eos": 1666,
+      "total_non_eos_units": 1606,
+      "unknown_token_count": 45,
+      "unknown_token_rate": 0.028019925280199254,
+      "truncated_sequences": 0,
+      "length_min": 18,
+      "length_max": 50,
+      "length_mean": 27.766666666666666,
+      "length_median": 30.0
+    }
+  },
+  "empty_input": {
+    "ids": [
+      3,
+      2
+    ],
+    "decoded": "T:ENGLISH <eos>",
+    "atoms": [
+      "T:ENGLISH",
+      "<eos>"
+    ]
+  },
+  "round_trip_examples": [
+    {
+      "id": "ex-0540",
+      "raw": "Sequence 701: gamma theta omega; quick slow; precedes مرحبا.",
+      "ids": [
+        3,
+        4,
+        31,
+        13,
+        1,
+        9,
+        28,
+        4,
+        6,
+        4,
+        34,
+        4,
+        50,
+        9,
+        10,
+        4,
+        41,
+        4,
+        77,
+        9,
+        10,
+        4,
+        56,
+        9,
+        16,
+        9,
+        17,
+        9,
+        18,
+        9,
+        19,
+        9,
+        20,
+        9,
+        22,
+        2
+      ],
+      "decoded_text": "T:ENGLISH R:WORD V:Sequence R:INTEGER_LITERAL <unk> R:DELIMITER V:: R:WORD V:gamma R:WORD V:theta R:WORD V:omega R:DELIMITER V:; R:WORD V:quick R:WORD V:slow R:DELIMITER V:; R:WORD V:precedes R:DELIMITER V:م R:DELIMITER V:ر R:DELIMITER V:ح R:DELIMITER V:ب R:DELIMITER V:ا R:DELIMITER V:. <eos>",
+      "decoded_atoms": [
+        "T:ENGLISH",
+        "R:WORD",
+        "V:Sequence",
+        "R:INTEGER_LITERAL",
+        "<unk>",
+        "R:DELIMITER",
+        "V::",
+        "R:WORD",
+        "V:gamma",
+        "R:WORD",
+        "V:theta",
+        "R:WORD",
+        "V:omega",
+        "R:DELIMITER",
+        "V:;",
+        "R:WORD",
+        "V:quick",
+        "R:WORD",
+        "V:slow",
+        "R:DELIMITER",
+        "V:;",
+        "R:WORD",
+        "V:precedes",
+        "R:DELIMITER",
+        "V:م",
+        "R:DELIMITER",
+        "V:ر",
+        "R:DELIMITER",
+        "V:ح",
+        "R:DELIMITER",
+        "V:ب",
+        "R:DELIMITER",
+        "V:ا",
+        "R:DELIMITER",
+        "V:.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": false
+    },
+    {
+      "id": "ex-0541",
+      "raw": "zeta and alpha requires 304 omega tokens.",
+      "ids": [
+        3,
+        4,
+        60,
+        54,
+        55,
+        4,
+        8,
+        4,
+        7,
+        13,
+        423,
+        4,
+        50,
+        4,
+        58,
+        9,
+        22,
+        2
+      ],
+      "decoded_text": "T:ENGLISH R:WORD V:zeta R:CONJUNCTION V:and R:WORD V:alpha R:WORD V:requires R:INTEGER_LITERAL V:304 R:WORD V:omega R:WORD V:tokens R:DELIMITER V:. <eos>",
+      "decoded_atoms": [
+        "T:ENGLISH",
+        "R:WORD",
+        "V:zeta",
+        "R:CONJUNCTION",
+        "V:and",
+        "R:WORD",
+        "V:alpha",
+        "R:WORD",
+        "V:requires",
+        "R:INTEGER_LITERAL",
+        "V:304",
+        "R:WORD",
+        "V:omega",
+        "R:WORD",
+        "V:tokens",
+        "R:DELIMITER",
+        "V:.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": false
+    },
+    {
+      "id": "ex-0542",
+      "raw": "The bright zeta follows the quiet theta.",
+      "ids": [
+        3,
+        4,
+        40,
+        4,
+        36,
+        4,
+        60,
+        4,
+        21,
+        44,
+        45,
+        4,
+        46,
+        4,
+        34,
+        9,
+        22,
+        2
+      ],
+      "decoded_text": "T:ENGLISH R:WORD V:The R:WORD V:bright R:WORD V:zeta R:WORD V:follows R:DETERMINER V:the R:WORD V:quiet R:WORD V:theta R:DELIMITER V:. <eos>",
+      "decoded_atoms": [
+        "T:ENGLISH",
+        "R:WORD",
+        "V:The",
+        "R:WORD",
+        "V:bright",
+        "R:WORD",
+        "V:zeta",
+        "R:WORD",
+        "V:follows",
+        "R:DETERMINER",
+        "V:the",
+        "R:WORD",
+        "V:quiet",
+        "R:WORD",
+        "V:theta",
+        "R:DELIMITER",
+        "V:.",
+        "<eos>"
+      ],
+      "exact_raw_round_trip": false
+    }
+  ],
+  "persistence": {
+    "path": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\tokenization\\rtf_atoms\\tokenizer_state.json",
+    "vocab_size_before": 457,
+    "vocab_size_after": 457,
+    "probe_ids_equal": true
+  }
+}

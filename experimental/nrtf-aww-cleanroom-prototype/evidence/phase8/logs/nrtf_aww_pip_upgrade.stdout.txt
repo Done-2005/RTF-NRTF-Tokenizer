@@ -1,0 +1,10 @@
+Requirement already satisfied: pip in <user_home>/rtf-v5\nrtf_aww_cleanroom_implementation_001\evidence\phase8\environment\phase8_env_nrtf_aww\lib\site-packages (25.0.1)
+Collecting pip
+  Using cached pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Using cached pip-26.3-py3-none-any.whl (2.0 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.0.1
+    Uninstalling pip-25.0.1:
+      Successfully uninstalled pip-25.0.1
+Successfully installed pip-26.3

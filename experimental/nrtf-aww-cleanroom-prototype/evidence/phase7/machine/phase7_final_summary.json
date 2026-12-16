@@ -1,0 +1,14 @@
+{
+  "now": "2026-12-02T22:43:13.977712+00:00",
+  "prot": {
+    "aww_010": "4195c8685e1e59fb70d21671db5a2b96fd80c7ed1a8bea417df257acea501e84",
+    "rtf_022rc1": "e1ffdb9bbf8e62897508259ba26e4df0806aafb70e196a3f1118698a30204b64"
+  },
+  "prot_ok": true,
+  "pytest_log": "\ufffd\ufffd.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000.\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000[\u00001\u00000\u00000\u0000%\u0000]\u0000\n\u0000\n\u0000",
+  "collect": "tests/test_phase7_decode_matrix.py: 5\ntests/test_phase7_oov_tool.py: 2\ntests/test_phase7_property_fuzz.py: 22\ntests/test_phase7_serialization_hardening.py: 16\ntests/test_tokenizer.py: 15",
+  "src_manifest_n": 33,
+  "ev_manifest_n": 48,
+  "bad_src": [],
+  "bad_ev": []
+}

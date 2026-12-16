@@ -1,0 +1,6 @@
+# Phase 8 Defect and Iteration Register
+
+- **P8-D01** [medium/resolved] installation/import: RTF import verification initially used wrong module name `relational_token_framework` and failed (RC 1). Evidence: logs/rtf_import_verify.stderr.txt, logs/rtf_import_verify_correct*.stdout.txt
+- **P8-D02** [high/mitigated] environment: Importing `rtf` from workspace root can resolve to source tree <workspace>/rtf (v0.1.7) due sys.path shadowing. Evidence: logs/rtf_import_verify_correct.stdout.txt; adapters assert site-packages; workflow run with PYTHONPATH cleared from phase8 cwd
+- **P8-D03** [medium/resolved] training harness: Initial TinyLM used torch Transformer mask API incompatible with torch 2.15 bool/float mask semantics, causing NaN/non-finite. Evidence: logs/aww_workflow_attempt*.stderr.txt; scripts/phase8_workflow.py fixed to explicit MultiheadAttention masks
+- **P8-D04** [medium/resolved] evaluation: Initial checkpoint reload compared best checkpoint to final-model test metrics, reporting checkpoint_reload_ok=false. Evidence: evaluation/aww/metrics_pre_checkpoint_fix.json; final metrics show reload ok for final checkpoint

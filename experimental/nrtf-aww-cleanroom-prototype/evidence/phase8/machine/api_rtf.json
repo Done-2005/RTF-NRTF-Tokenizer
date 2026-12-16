@@ -1,0 +1,1203 @@
+{
+  "key": "rtf",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cwd": "C:\\Users\\<user>\\RTF-V5",
+  "sys_path": [
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\scripts",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\DLLs",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312\\Lib",
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python312",
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf",
+    "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages"
+  ],
+  "module": "rtf",
+  "module_file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\__init__.py",
+  "module_file_in_site_packages": true,
+  "module_file_in_source_tree": false,
+  "distribution": {
+    "name": "relational-token-framework",
+    "version": "0.2.2rc1",
+    "location": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages",
+    "files": [
+      "relational_token_framework-0.2.2rc1.dist-info/INSTALLER",
+      "relational_token_framework-0.2.2rc1.dist-info/METADATA",
+      "relational_token_framework-0.2.2rc1.dist-info/RECORD",
+      "relational_token_framework-0.2.2rc1.dist-info/REQUESTED",
+      "relational_token_framework-0.2.2rc1.dist-info/WHEEL",
+      "relational_token_framework-0.2.2rc1.dist-info/direct_url.json",
+      "relational_token_framework-0.2.2rc1.dist-info/licenses/LICENSE",
+      "relational_token_framework-0.2.2rc1.dist-info/top_level.txt",
+      "rtf/__init__.py",
+      "rtf/__pycache__/__init__.cpython-312.pyc",
+      "rtf/__pycache__/_version.cpython-312.pyc",
+      "rtf/__pycache__/architecture.cpython-312.pyc",
+      "rtf/__pycache__/engine.cpython-312.pyc",
+      "rtf/__pycache__/lifecycle.cpython-312.pyc",
+      "rtf/__pycache__/method.cpython-312.pyc",
+      "rtf/__pycache__/registration.cpython-312.pyc",
+      "rtf/__pycache__/representation.cpython-312.pyc",
+      "rtf/__pycache__/roles.cpython-312.pyc",
+      "rtf/__pycache__/tokenizer.cpython-312.pyc",
+      "rtf/_version.py",
+      "rtf/architecture.py",
+      "rtf/ast/__init__.py",
+      "rtf/ast/__pycache__/__init__.cpython-312.pyc",
+      "rtf/ast/__pycache__/builder.cpython-312.pyc",
+      "rtf/ast/builder.py",
+      "rtf/atomic/__init__.py",
+      "rtf/atomic/__pycache__/__init__.cpython-312.pyc",
+      "rtf/atomic/__pycache__/rules.cpython-312.pyc",
+      "rtf/atomic/rules.py",
+      "rtf/canonical/__init__.py",
+      "rtf/canonical/__pycache__/__init__.cpython-312.pyc",
+      "rtf/canonical/__pycache__/case_diag.cpython-312.pyc",
+      "rtf/canonical/__pycache__/case_variant.cpython-312.pyc",
+      "rtf/canonical/__pycache__/cell_diag.cpython-312.pyc",
+      "rtf/canonical/__pycache__/data.cpython-312.pyc",
+      "rtf/canonical/__pycache__/encoder.cpython-312.pyc",
+      "rtf/canonical/__pycache__/meanings.cpython-312.pyc",
+      "rtf/canonical/__pycache__/registry.cpython-312.pyc",
+      "rtf/canonical/__pycache__/serializer.cpython-312.pyc",
+      "rtf/canonical/__pycache__/slot_diag.cpython-312.pyc",
+      "rtf/canonical/__pycache__/tags.cpython-312.pyc",
+      "rtf/canonical/__pycache__/tokenizer.cpython-312.pyc",
+      "rtf/canonical/__pycache__/typed_atoms.cpython-312.pyc",
+      "rtf/canonical/__pycache__/validation.cpython-312.pyc",
+      "rtf/canonical/__pycache__/value_diag.cpython-312.pyc",
+      "rtf/canonical/case_diag.py",
+      "rtf/canonical/case_variant.py",
+      "rtf/canonical/cell_diag.py",
+      "rtf/canonical/data.py",
+      "rtf/canonical/encoder.py",
+      "rtf/canonical/meanings.py",
+      "rtf/canonical/registry.py",
+      "rtf/canonical/serializer.py",
+      "rtf/canonical/slot_diag.py",
+      "rtf/canonical/tags.py",
+      "rtf/canonical/tokenizer.py",
+      "rtf/canonical/typed_atoms.py",
+      "rtf/canonical/validation.py",
+      "rtf/canonical/value_diag.py",
+      "rtf/cells/__init__.py",
+      "rtf/cells/__pycache__/__init__.cpython-312.pyc",
+      "rtf/cells/__pycache__/builder.cpython-312.pyc",
+      "rtf/cells/builder.py",
+      "rtf/core/__pycache__/codes.cpython-312.pyc",
+      "rtf/core/__pycache__/errors.cpython-312.pyc",
+      "rtf/core/__pycache__/model.cpython-312.pyc",
+      "rtf/core/__pycache__/schema.cpython-312.pyc",
+      "rtf/core/codes.py",
+      "rtf/core/errors.py",
+      "rtf/core/model.py",
+      "rtf/core/schema.py",
+      "rtf/cross_domain/__init__.py",
+      "rtf/cross_domain/__pycache__/__init__.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/deterministic_executor.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/graph.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/relationships.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/router.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/tags.cpython-312.pyc",
+      "rtf/cross_domain/__pycache__/validator.cpython-312.pyc",
+      "rtf/cross_domain/deterministic_executor.py",
+      "rtf/cross_domain/graph.py",
+      "rtf/cross_domain/relationships.py",
+      "rtf/cross_domain/router.py",
+      "rtf/cross_domain/tags.py",
+      "rtf/cross_domain/validator.py",
+      "rtf/crossdomain/__init__.py",
+      "rtf/crossdomain/__pycache__/__init__.cpython-312.pyc",
+      "rtf/crossdomain/__pycache__/lookup.cpython-312.pyc",
+      "rtf/crossdomain/lookup.py",
+      "rtf/engine.py",
+      "rtf/lifecycle.py",
+      "rtf/matrix/__init__.py",
+      "rtf/matrix/__pycache__/__init__.cpython-312.pyc",
+      "rtf/matrix/__pycache__/view.cpython-312.pyc",
+      "rtf/matrix/view.py",
+      "rtf/method.py",
+      "rtf/parsing/__init__.py",
+      "rtf/parsing/__pycache__/__init__.cpython-312.pyc",
+      "rtf/parsing/__pycache__/base.cpython-312.pyc",
+      "rtf/parsing/__pycache__/comment_span.cpython-312.pyc",
+      "rtf/parsing/__pycache__/domain_line.cpython-312.pyc",
+      "rtf/parsing/__pycache__/generic_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/java_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/math_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/python_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/r_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/rust_parser.cpython-312.pyc",
+      "rtf/parsing/__pycache__/sql_parser.cpython-312.pyc",
+      "rtf/parsing/base.py",
+      "rtf/parsing/comment_span.py",
+      "rtf/parsing/domain_line.py",
+      "rtf/parsing/generic_parser.py",
+      "rtf/parsing/java_parser.py",
+      "rtf/parsing/math_parser.py",
+      "rtf/parsing/python_parser.py",
+      "rtf/parsing/r_parser.py",
+      "rtf/parsing/rust_parser.py",
+      "rtf/parsing/sql_parser.py",
+      "rtf/registration.py",
+      "rtf/registries/__init__.py",
+      "rtf/registries/__pycache__/__init__.cpython-312.pyc",
+      "rtf/registries/__pycache__/rows.cpython-312.pyc",
+      "rtf/registries/__pycache__/tags.cpython-312.pyc",
+      "rtf/registries/__pycache__/values.cpython-312.pyc",
+      "rtf/registries/rows.py",
+      "rtf/registries/tags.py",
+      "rtf/registries/values.py",
+      "rtf/representation.py",
+      "rtf/roles.py",
+      "rtf/semantics/__init__.py",
+      "rtf/semantics/__pycache__/__init__.cpython-312.pyc",
+      "rtf/semantics/__pycache__/concepts.cpython-312.pyc",
+      "rtf/semantics/__pycache__/mapper.cpython-312.pyc",
+      "rtf/semantics/concepts.py",
+      "rtf/semantics/mapper.py",
+      "rtf/sequences/__init__.py",
+      "rtf/sequences/__pycache__/__init__.cpython-312.pyc",
+      "rtf/sequences/__pycache__/occurrences.cpython-312.pyc",
+      "rtf/sequences/occurrences.py",
+      "rtf/serialization/__init__.py",
+      "rtf/serialization/__pycache__/__init__.cpython-312.pyc",
+      "rtf/serialization/__pycache__/export.cpython-312.pyc",
+      "rtf/serialization/export.py",
+      "rtf/structures/__init__.py",
+      "rtf/structures/__pycache__/__init__.cpython-312.pyc",
+      "rtf/structures/__pycache__/store.cpython-312.pyc",
+      "rtf/structures/store.py",
+      "rtf/tokenization/__init__.py",
+      "rtf/tokenization/__pycache__/__init__.cpython-312.pyc",
+      "rtf/tokenization/__pycache__/addresses.cpython-312.pyc",
+      "rtf/tokenization/__pycache__/codec.cpython-312.pyc",
+      "rtf/tokenization/__pycache__/domains.cpython-312.pyc",
+      "rtf/tokenization/__pycache__/tokens.cpython-312.pyc",
+      "rtf/tokenization/addresses.py",
+      "rtf/tokenization/codec.py",
+      "rtf/tokenization/domains.py",
+      "rtf/tokenization/tokens.py",
+      "rtf/tokenizer.py",
+      "rtf/validation/__init__.py",
+      "rtf/validation/__pycache__/__init__.cpython-312.pyc",
+      "rtf/validation/__pycache__/validator.cpython-312.pyc",
+      "rtf/validation/validator.py"
+    ]
+  },
+  "module_version_attribute": "0.2.2-rc1",
+  "public_classes_and_functions": [
+    {
+      "name": "CanonicalTokenizer",
+      "qualname": "CanonicalTokenizer",
+      "kind": "class",
+      "signature": "(domains=None) -> 'None'",
+      "doc": "Canonical Copy-3 tokenizer over typed-atom streams (DB-free).",
+      "module": "rtf.canonical.tokenizer",
+      "methods": [
+        {
+          "name": "build_pairs",
+          "qualname": "CanonicalTokenizer.build_pairs",
+          "kind": "function",
+          "signature": "(self)",
+          "doc": "EncodedPairs for every fitted record (solution region loss).",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "cross_domain",
+          "qualname": "CanonicalTokenizer.cross_domain",
+          "kind": "function",
+          "signature": "(self, subj: 'str', rel=None, obj=None)",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "decode",
+          "qualname": "CanonicalTokenizer.decode",
+          "kind": "function",
+          "signature": "(self, ids) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "decode_triples",
+          "qualname": "CanonicalTokenizer.decode_triples",
+          "kind": "function",
+          "signature": "(self, ids) -> 'list[tuple[str, str, str]]'",
+          "doc": "Decode a typed stream back to (prefix, value, kind) triples.\n\nSplit the canonical stream on its E/ASK boundaries: every (prefix,\nvalue) content pair becomes (prefix, value, 'PROCEDURAL_CONTENT');\nT: pivots and the ASK category are reported as structural atoms.\n\nOA-02/D02 disposition: published 0.2.1 COL behavior retained;\nlocal bare-colon-after-empty-prefix change rejected pending\nowner-approved evidence and contract review.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "definition_answer_stream",
+          "qualname": "CanonicalTokenizer.definition_answer_stream",
+          "kind": "function",
+          "signature": "(self, tag: 'str') -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "definition_stream",
+          "qualname": "CanonicalTokenizer.definition_stream",
+          "kind": "function",
+          "signature": "(self, tag: 'str') -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "deserialize",
+          "qualname": "CanonicalTokenizer.deserialize",
+          "kind": "function",
+          "signature": "(self, atoms: 'list[str]') -> 'str'",
+          "doc": "Typed stream -> readable text.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "encode",
+          "qualname": "CanonicalTokenizer.encode",
+          "kind": "function",
+          "signature": "(self, stream) -> 'list[int]'",
+          "doc": "Typed symbol stream -> ids. Unknown symbols map to the <unk> id\nsilently (no error, count, or report); <eos> appended. Default\nbehavior preserved (L04/L06 contract).",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "encode_question",
+          "qualname": "CanonicalTokenizer.encode_question",
+          "kind": "function",
+          "signature": "(self, question: 'str', tag: 'str', category: 'str') -> 'list[int]'",
+          "doc": "Plain question -> typed stream -> ids (canonical serializer).",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "encode_report",
+          "qualname": "CanonicalTokenizer.encode_report",
+          "kind": "function",
+          "signature": "(self, stream) -> 'dict'",
+          "doc": "Additive OOV observability (OA-07). Default encode() unchanged.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "encode_text",
+          "qualname": "CanonicalTokenizer.encode_text",
+          "kind": "function",
+          "signature": "(self, text: 'str', language: 'str | None' = None, *, filename: 'str | None' = None) -> 'list[int]'",
+          "doc": "Encode a raw text into typed atoms.\n\nRequires a fitted tokenizer. Every atom's value encodes as a V:\natom; numeric-literal N: routing exists only in ``fit_texts``\n(the two paths are representation-mismatched, pending\nreconciliation). Uncovered symbols map to the <unk> id silently\n(no error, count, or report); lossless only for fully covered\nstreams. An explicit ``language`` takes precedence over the new\nkeyword-only ``filename`` extension evidence.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "fit",
+          "qualname": "CanonicalTokenizer.fit",
+          "kind": "function",
+          "signature": "(self, defs=None, relations=None, procedural=None) -> \"'CanonicalTokenizer'\"",
+          "doc": "Build canonical records from the source tables and the union Enc.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "fit_texts",
+          "qualname": "CanonicalTokenizer.fit_texts",
+          "kind": "function",
+          "signature": "(self, texts, languages=None, *, filenames=None) -> \"'CanonicalTokenizer'\"",
+          "doc": "Fit a canonical tokenizer from raw texts using the 5-domain atom\ntokenizer, building a content-preserving typed stream per text\n(content-preserving for covered inputs; uncovered symbols map to\n<unk> silently, see encode()).\n\nEach text becomes a procedural record (tag detected per domain) with\nthe full typed stream as its problem and the SAME typed stream as its\nanswer container via definition-style triples. OOV text values are\npreserved as V:/N: typed atoms (v3 rule), so identical inputs can\nnever carry different answers. ``filenames`` is optional and\nkeyword-only; explicit ``languages`` take precedence.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "id_to_token",
+          "qualname": "CanonicalTokenizer.id_to_token",
+          "kind": "function",
+          "signature": "(self, token_id: 'int') -> 'str'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "load",
+          "qualname": "CanonicalTokenizer.load",
+          "kind": "callable",
+          "signature": "(path) -> \"'CanonicalTokenizer'\"",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "make_pair",
+          "qualname": "CanonicalTokenizer.make_pair",
+          "kind": "function",
+          "signature": "(self, problem, answer, pair_id: 'str' = 'p', solution_domain: 'str' = 'direct') -> 'EncodedPair'",
+          "doc": "EncodedPair: ids = problem + [SEP] + answer + [EOS].",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "procedural_stream",
+          "qualname": "CanonicalTokenizer.procedural_stream",
+          "kind": "function",
+          "signature": "(self, tag: 'str', category: 'str', content) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "relation_stream",
+          "qualname": "CanonicalTokenizer.relation_stream",
+          "kind": "function",
+          "signature": "(self, subj: 'str', rel: 'str', obj: 'str') -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "relationships",
+          "qualname": "CanonicalTokenizer.relationships",
+          "kind": "function",
+          "signature": "(self, tag: 'str')",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "respond_relation",
+          "qualname": "CanonicalTokenizer.respond_relation",
+          "kind": "function",
+          "signature": "(self, subj: 'str', rel=None, obj=None) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "save",
+          "qualname": "CanonicalTokenizer.save",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "serialize",
+          "qualname": "CanonicalTokenizer.serialize",
+          "kind": "function",
+          "signature": "(self, question: 'str', tag: 'str', category: 'str') -> 'list[str]'",
+          "doc": "Plain question -> typed stream (canonical serializer).",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "token_to_id",
+          "qualname": "CanonicalTokenizer.token_to_id",
+          "kind": "function",
+          "signature": "(self, token: 'str') -> 'int'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "validate",
+          "qualname": "CanonicalTokenizer.validate",
+          "kind": "function",
+          "signature": "(self) -> 'list[dict]'",
+          "doc": "Run the canonical permanent safety checks over the fitted state.\n\nReturns [{\"code\", \"status\", \"detail\"}]; status 'PASS'/'FAIL'.",
+          "module": "rtf.canonical.tokenizer"
+        },
+        {
+          "name": "vocab",
+          "qualname": "CanonicalTokenizer.vocab",
+          "kind": "function",
+          "signature": "(self) -> 'dict[str, int]'",
+          "doc": null,
+          "module": "rtf.canonical.tokenizer"
+        }
+      ]
+    },
+    {
+      "name": "CombinedTokenizer",
+      "qualname": "CombinedTokenizer",
+      "kind": "class",
+      "signature": "(conn: 'sqlite3.Connection') -> 'None'",
+      "doc": "Experiment A: one vocabulary entry per unique (TAG|ROW|VALUE) fact.\n\nEvery entry keeps its numeric relational address; token ids decode back.",
+      "module": "rtf.tokenization.tokens",
+      "methods": [
+        {
+          "name": "address_of",
+          "qualname": "CombinedTokenizer.address_of",
+          "kind": "function",
+          "signature": "(self, token_id: 'int') -> 'tuple[int, int, int] | None'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "attach_addresses",
+          "qualname": "CombinedTokenizer.attach_addresses",
+          "kind": "function",
+          "signature": "(self) -> 'None'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "decode",
+          "qualname": "CombinedTokenizer.decode",
+          "kind": "function",
+          "signature": "(self, token_id: 'int') -> 'str'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "encode_document",
+          "qualname": "CombinedTokenizer.encode_document",
+          "kind": "function",
+          "signature": "(self, document_id: 'int') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "fit_from_db",
+          "qualname": "CombinedTokenizer.fit_from_db",
+          "kind": "function",
+          "signature": "(self) -> \"'CombinedTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        }
+      ]
+    },
+    {
+      "name": "ConventionalTokenizer",
+      "qualname": "ConventionalTokenizer",
+      "kind": "class",
+      "signature": "() -> 'None'",
+      "doc": "Char-level control baseline over raw source text.",
+      "module": "rtf.tokenization.tokens",
+      "methods": [
+        {
+          "name": "encode",
+          "qualname": "ConventionalTokenizer.encode",
+          "kind": "function",
+          "signature": "(self, text: 'str') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "fit",
+          "qualname": "ConventionalTokenizer.fit",
+          "kind": "function",
+          "signature": "(self, texts: 'list[str]') -> \"'ConventionalTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        }
+      ]
+    },
+    {
+      "name": "Extraction",
+      "qualname": "Extraction",
+      "kind": "class",
+      "signature": "(concept: 'str', value: 'str', line: 'int | None' = None, col: 'int | None' = None, provenance: 'str' = 'CODE') -> None",
+      "doc": "One atomic extraction proposed by a parser.\n\nconcept: canonical universal concept name proposed by the parser\n         (a PARSER_RULE proposal; the semantic layer still adjudicates it).\nvalue:   the atomic source-level literal.\nline/col: 1-based source position when the parser can provide it.\nprovenance: CODE or COMMENT - where the atom was read from, lexically.\n         A COMMENT atom is still extracted (never silently dropped) so the\n         refusal can be audited later; it is simply not program structure.",
+      "module": "rtf.core.model",
+      "methods": []
+    },
+    {
+      "name": "IngestionReport",
+      "qualname": "IngestionReport",
+      "kind": "class",
+      "signature": "(document_id: 'int | None' = None, tag_code: 'str | None' = None, language: 'str | None' = None, duplicate_document: 'bool' = False, cells_created: 'int' = 0, cells_duplicate: 'int' = 0, values_created: 'int' = 0, occurrences_recorded: 'int' = 0, unresolved: 'list[tuple[str, str]]' = <factory>, rejections: 'list[Rejection]' = <factory>, structures_created: 'int' = 0, comment_excluded: 'int' = 0, comment_excluded_samples: 'list[tuple[str, str]]' = <factory>) -> None",
+      "doc": "IngestionReport(document_id: 'int | None' = None, tag_code: 'str | None' = None, language: 'str | None' = None, duplicate_document: 'bool' = False, cells_created: 'int' = 0, cells_duplicate: 'int' = 0, values_created: 'int' = 0, occurrences_recorded: 'int' = 0, unresolved: 'list[tuple[str, str]]' = <factory>, rejections: 'list[Rejection]' = <factory>, structures_created: 'int' = 0, comment_excluded: 'int' = 0, comment_excluded_samples: 'list[tuple[str, str]]' = <factory>)",
+      "module": "rtf.core.model",
+      "methods": []
+    },
+    {
+      "name": "ParseResult",
+      "qualname": "ParseResult",
+      "kind": "class",
+      "signature": "(extractions: 'list[Extraction]' = <factory>, rejected: 'list[Rejection]' = <factory>, structures: 'list[StructureNode]' = <factory>) -> None",
+      "doc": "ParseResult(extractions: 'list[Extraction]' = <factory>, rejected: 'list[Rejection]' = <factory>, structures: 'list[StructureNode]' = <factory>)",
+      "module": "rtf.core.model",
+      "methods": []
+    },
+    {
+      "name": "RTF",
+      "qualname": "RTF",
+      "kind": "class",
+      "signature": "(db_path: 'str' = ':memory:', config: 'RTFConfig | None' = None) -> 'None'",
+      "doc": null,
+      "module": "rtf.method",
+      "methods": [
+        {
+          "name": "add_batch",
+          "qualname": "RTF.add_batch",
+          "kind": "function",
+          "signature": "(self, items, language: 'str' = 'auto', commit_every: 'int' = 500, progress=None) -> 'dict'",
+          "doc": "Ingest many items with periodic commits and progress reports.\n\nitems: iterable of text, or of (text, language[, source_name]) tuples.\nDesigned for large corpora on a FILE-backed database: every document\nis durable after its own ingest, and commit_every bounds the transaction\nwindow. progress, when given, is called as progress(done, summary).",
+          "module": "rtf.method"
+        },
+        {
+          "name": "add_dir",
+          "qualname": "RTF.add_dir",
+          "kind": "function",
+          "signature": "(self, path, language: 'str | None' = None) -> 'list[IngestionReport]'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "add_file",
+          "qualname": "RTF.add_file",
+          "kind": "function",
+          "signature": "(self, path, language: 'str | None' = None) -> 'IngestionReport'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "add_text",
+          "qualname": "RTF.add_text",
+          "kind": "function",
+          "signature": "(self, text: 'str', language: 'str' = 'auto', source_name: 'str | None' = None) -> 'IngestionReport'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "check_relation",
+          "qualname": "RTF.check_relation",
+          "kind": "function",
+          "signature": "(self, subj=None, rel=None, obj=None)",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "close",
+          "qualname": "RTF.close",
+          "kind": "function",
+          "signature": "(self) -> 'None'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "commit",
+          "qualname": "RTF.commit",
+          "kind": "function",
+          "signature": "(self) -> 'None'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "decode",
+          "qualname": "RTF.decode",
+          "kind": "function",
+          "signature": "(self, ids: 'list[int]', kind: 'str' = 'structured') -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "detect_language",
+          "qualname": "RTF.detect_language",
+          "kind": "function",
+          "signature": "(text: 'str') -> 'str'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "encode",
+          "qualname": "RTF.encode",
+          "kind": "function",
+          "signature": "(self, text: 'str', language: 'str' = 'auto', kind: 'str' = 'structured') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "export_json",
+          "qualname": "RTF.export_json",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "export_matrix_xlsx",
+          "qualname": "RTF.export_matrix_xlsx",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "fit_tokenizer",
+          "qualname": "RTF.fit_tokenizer",
+          "kind": "function",
+          "signature": "(self, kind: 'str' = 'structured') -> 'RTFTokenizer'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "language_for_file",
+          "qualname": "RTF.language_for_file",
+          "kind": "callable",
+          "signature": "(path, language: 'str | None' = None) -> 'str'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "open",
+          "qualname": "RTF.open",
+          "kind": "callable",
+          "signature": "(path) -> \"'RTF'\"",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "relationships",
+          "qualname": "RTF.relationships",
+          "kind": "function",
+          "signature": "(self, tag: 'str')",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "respond_relation",
+          "qualname": "RTF.respond_relation",
+          "kind": "function",
+          "signature": "(self, subj=None, rel=None, obj=None) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "save",
+          "qualname": "RTF.save",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": "Snapshot an in-memory database to a file.\n\nFor large corpora, construct RTF(file_path) up front and use\nsnapshot() for safety copies instead: no giant in-memory build,\nno giant save.",
+          "module": "rtf.method"
+        },
+        {
+          "name": "snapshot",
+          "qualname": "RTF.snapshot",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": "Fast online copy of a FILE-backed database (no memory doubling).\n\nUnlike save() from :memory:, this copies file to file, so it stays\ncheap at any corpus size. Use for periodic safety copies during\nlong ingestions.",
+          "module": "rtf.method"
+        },
+        {
+          "name": "stats",
+          "qualname": "RTF.stats",
+          "kind": "function",
+          "signature": "(self) -> 'dict'",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "streams",
+          "qualname": "RTF.streams",
+          "kind": "function",
+          "signature": "(self)",
+          "doc": null,
+          "module": "rtf.method"
+        },
+        {
+          "name": "validate",
+          "qualname": "RTF.validate",
+          "kind": "function",
+          "signature": "(self)",
+          "doc": null,
+          "module": "rtf.method"
+        }
+      ]
+    },
+    {
+      "name": "RTFConfig",
+      "qualname": "RTFConfig",
+      "kind": "class",
+      "signature": "(auto_row_creation: 'bool' = False, matrix_default_marker: 'str' = 'EMPTY', include_delimiters: 'bool' = True, similarity_threshold: 'float' = 0.95) -> None",
+      "doc": "Engine configuration. Defaults implement the no-fabrication policy.",
+      "module": "rtf.core.model",
+      "methods": [
+        {
+          "name": "from_json",
+          "qualname": "RTFConfig.from_json",
+          "kind": "callable",
+          "signature": "(path) -> \"'RTFConfig'\"",
+          "doc": null,
+          "module": "rtf.core.model"
+        }
+      ]
+    },
+    {
+      "name": "RTFSerializationError",
+      "qualname": "RTFSerializationError",
+      "kind": "class",
+      "signature": "UNAVAILABLE:ValueError",
+      "doc": "Clear serialization/compatibility error for RTFTokenizer persistence.",
+      "module": "rtf.tokenizer",
+      "methods": [
+        {
+          "name": "add_note",
+          "qualname": "BaseException.add_note",
+          "kind": "callable",
+          "signature": "UNAVAILABLE:ValueError",
+          "doc": "Exception.add_note(note) --\nadd a note to the exception",
+          "module": null
+        },
+        {
+          "name": "with_traceback",
+          "qualname": "BaseException.with_traceback",
+          "kind": "callable",
+          "signature": "UNAVAILABLE:ValueError",
+          "doc": "Exception.with_traceback(tb) --\nset self.__traceback__ to tb and return self.",
+          "module": null
+        }
+      ]
+    },
+    {
+      "name": "RTFTokenizer",
+      "qualname": "RTFTokenizer",
+      "kind": "class",
+      "signature": "(kind: 'str' = 'structured', conn=None, domains=None, *, strict_invalid_ids: 'bool' = False) -> 'None'",
+      "doc": null,
+      "module": "rtf.tokenizer",
+      "methods": [
+        {
+          "name": "attach_connection",
+          "qualname": "RTFTokenizer.attach_connection",
+          "kind": "function",
+          "signature": "(self, conn) -> \"'RTFTokenizer'\"",
+          "doc": "Attach/restore a DB connection for a DB-backed kind.\n\nThis does not serialize credentials and does not invent a database.\nIt rebinds the in-memory DB-backed tokenizer to a caller-supplied\nconnection compatible with the fitted vocabulary/DB schema.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "cross_domain",
+          "qualname": "RTFTokenizer.cross_domain",
+          "kind": "function",
+          "signature": "(self, subj: 'str', rel=None, obj=None)",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "decode",
+          "qualname": "RTFTokenizer.decode",
+          "kind": "function",
+          "signature": "(self, ids: 'list[int]') -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "decode_atoms",
+          "qualname": "RTFTokenizer.decode_atoms",
+          "kind": "function",
+          "signature": "(self, ids: 'list[int]') -> 'list[tuple]'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "encode_document",
+          "qualname": "RTFTokenizer.encode_document",
+          "kind": "function",
+          "signature": "(self, document_id: 'int') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "encode_text",
+          "qualname": "RTFTokenizer.encode_text",
+          "kind": "function",
+          "signature": "(self, text: 'str', language: 'str | None' = None, *, filename: 'str | None' = None) -> 'list[int]'",
+          "doc": "Encode raw text. Default behavior preserved; OOV report is additive.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "encode_text_report",
+          "qualname": "RTFTokenizer.encode_text_report",
+          "kind": "function",
+          "signature": "(self, text: 'str', language: 'str | None' = None, *, filename: 'str | None' = None) -> 'dict[str, Any]'",
+          "doc": "Additive OOV observability (OA-07). Default encoding unchanged.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "encode_tool_call",
+          "qualname": "RTFTokenizer.encode_tool_call",
+          "kind": "function",
+          "signature": "(self, fn_call) -> 'list[int]'",
+          "doc": "Encode a function-call spec (dict or list of dicts) to ids.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "fit",
+          "qualname": "RTFTokenizer.fit",
+          "kind": "function",
+          "signature": "(self, conn=None) -> \"'RTFTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "fit_texts",
+          "qualname": "RTFTokenizer.fit_texts",
+          "kind": "function",
+          "signature": "(self, texts, languages=None, *, filenames=None) -> \"'RTFTokenizer'\"",
+          "doc": "Fit a vocabulary from raw texts (no DB).\n\n- kind='char':   character vocabulary over the strings.\n- kind='atoms':  [T,R,V] vocabulary over campaign domains.\n  Each item may be a str or a function-call dict -> tool atoms.\n- filenames is an optional keyword-only sequence aligned with texts;\n  a bare string is applied to every item. Filename evidence is used\n  only when no explicit language is supplied.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "fit_tool_examples",
+          "qualname": "RTFTokenizer.fit_tool_examples",
+          "kind": "function",
+          "signature": "(self, examples) -> \"'RTFTokenizer'\"",
+          "doc": "Add function-call specs to the atoms vocabulary.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "from_dict",
+          "qualname": "RTFTokenizer.from_dict",
+          "kind": "callable",
+          "signature": "(data: 'dict[str, Any]', *, strict_invalid_ids: 'bool' = False) -> \"'RTFTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "id_to_token",
+          "qualname": "RTFTokenizer.id_to_token",
+          "kind": "function",
+          "signature": "(self, token_id: 'int') -> 'str'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "load",
+          "qualname": "RTFTokenizer.load",
+          "kind": "callable",
+          "signature": "(path, *, strict_invalid_ids: 'bool' = False) -> \"'RTFTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "relationships",
+          "qualname": "RTFTokenizer.relationships",
+          "kind": "function",
+          "signature": "(self, tag: 'str')",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "respond_relation",
+          "qualname": "RTFTokenizer.respond_relation",
+          "kind": "function",
+          "signature": "(self, subj: 'str', rel=None, obj=None) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "save",
+          "qualname": "RTFTokenizer.save",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "token_to_id",
+          "qualname": "RTFTokenizer.token_to_id",
+          "kind": "function",
+          "signature": "(self, token: 'str') -> 'int'",
+          "doc": null,
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "validate",
+          "qualname": "RTFTokenizer.validate",
+          "kind": "function",
+          "signature": "(self) -> 'list[dict]'",
+          "doc": "Structural/schema guards over the fitted vocabulary.",
+          "module": "rtf.tokenizer"
+        },
+        {
+          "name": "vocab",
+          "qualname": "RTFTokenizer.vocab",
+          "kind": "function",
+          "signature": "(self) -> 'dict[str, int]'",
+          "doc": "Immutable snapshot of the token->id vocabulary.",
+          "module": "rtf.tokenizer"
+        }
+      ]
+    },
+    {
+      "name": "Registration",
+      "qualname": "Registration",
+      "kind": "class",
+      "signature": "() -> 'None'",
+      "doc": "Global monotonic TAG/ROW/VALUE/CELL registry (permanent ids).",
+      "module": "rtf.registration",
+      "methods": [
+        {
+          "name": "cell",
+          "qualname": "Registration.cell",
+          "kind": "function",
+          "signature": "(self, tag: 'str', row: 'str', value: 'str') -> 'tuple[int, int, int, int]'",
+          "doc": "Register (or fetch) a full (TAG, ROW, VALUE) cell identity.",
+          "module": "rtf.registration"
+        },
+        {
+          "name": "cell_id",
+          "qualname": "Registration.cell_id",
+          "kind": "function",
+          "signature": "(self, tag_id: 'int', row_id: 'int', value_id: 'int') -> 'int'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "load",
+          "qualname": "Registration.load",
+          "kind": "callable",
+          "signature": "(path) -> \"'Registration'\"",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "row_id",
+          "qualname": "Registration.row_id",
+          "kind": "function",
+          "signature": "(self, name: 'str') -> 'int'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "row_name",
+          "qualname": "Registration.row_name",
+          "kind": "function",
+          "signature": "(self, row_id: 'int') -> 'str | None'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "save",
+          "qualname": "Registration.save",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "tag_id",
+          "qualname": "Registration.tag_id",
+          "kind": "function",
+          "signature": "(self, name: 'str') -> 'int'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "tag_name",
+          "qualname": "Registration.tag_name",
+          "kind": "function",
+          "signature": "(self, tag_id: 'int') -> 'str | None'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "value_id",
+          "qualname": "Registration.value_id",
+          "kind": "function",
+          "signature": "(self, value: 'str') -> 'int'",
+          "doc": null,
+          "module": "rtf.registration"
+        },
+        {
+          "name": "value_text",
+          "qualname": "Registration.value_text",
+          "kind": "function",
+          "signature": "(self, value_id: 'int') -> 'str | None'",
+          "doc": null,
+          "module": "rtf.registration"
+        }
+      ]
+    },
+    {
+      "name": "Rejection",
+      "qualname": "Rejection",
+      "kind": "class",
+      "signature": "(raw: 'str', reason: 'str', line: 'int | None' = None, col: 'int | None' = None, provenance: 'str' = 'CODE') -> None",
+      "doc": "Rejection(raw: 'str', reason: 'str', line: 'int | None' = None, col: 'int | None' = None, provenance: 'str' = 'CODE')",
+      "module": "rtf.core.model",
+      "methods": []
+    },
+    {
+      "name": "RepresentationEngine",
+      "qualname": "RepresentationEngine",
+      "kind": "class",
+      "signature": "(db_path: 'str', config: 'RTFConfig | None' = None) -> 'None'",
+      "doc": null,
+      "module": "rtf.engine",
+      "methods": [
+        {
+          "name": "build_matrix",
+          "qualname": "RepresentationEngine.build_matrix",
+          "kind": "function",
+          "signature": "(self)",
+          "doc": null,
+          "module": "rtf.engine"
+        },
+        {
+          "name": "close",
+          "qualname": "RepresentationEngine.close",
+          "kind": "function",
+          "signature": "(self) -> 'None'",
+          "doc": null,
+          "module": "rtf.engine"
+        },
+        {
+          "name": "export_json",
+          "qualname": "RepresentationEngine.export_json",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.engine"
+        },
+        {
+          "name": "export_matrix_xlsx",
+          "qualname": "RepresentationEngine.export_matrix_xlsx",
+          "kind": "function",
+          "signature": "(self, path) -> 'str'",
+          "doc": null,
+          "module": "rtf.engine"
+        },
+        {
+          "name": "ingest",
+          "qualname": "RepresentationEngine.ingest",
+          "kind": "function",
+          "signature": "(self, source: 'str', language: 'str | None' = None, source_name: 'str | None' = None) -> 'IngestionReport'",
+          "doc": null,
+          "module": "rtf.engine"
+        },
+        {
+          "name": "validate",
+          "qualname": "RepresentationEngine.validate",
+          "kind": "function",
+          "signature": "(self)",
+          "doc": null,
+          "module": "rtf.engine"
+        }
+      ]
+    },
+    {
+      "name": "StructuralTokenizer",
+      "qualname": "StructuralTokenizer",
+      "kind": "class",
+      "signature": "(conn: 'sqlite3.Connection') -> 'None'",
+      "doc": "Higher-level representation: structure markers interleave with atoms.\n\nEncoding walks each document's structural_element forest depth-first and\nemits STRUCT_OPEN:<KIND> ... members ... STRUCT_CLOSE:<KIND> at every\nsubtree boundary, so nesting (CONDITION inside CONDITIONAL_EXPRESSION,\nBODY inside FUNCTION_DECLARATION, ...) is visible to attention directly\n(spec section 23). Members resolve to structured T/R/V triple tokens;\nmapped occurrences not referenced by any structure are appended in\nposition order so the encoding always covers the full atom stream.",
+      "module": "rtf.tokenization.tokens",
+      "methods": [
+        {
+          "name": "encode_document",
+          "qualname": "StructuralTokenizer.encode_document",
+          "kind": "function",
+          "signature": "(self, document_id: 'int') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "fit_from_db",
+          "qualname": "StructuralTokenizer.fit_from_db",
+          "kind": "function",
+          "signature": "(self) -> \"'StructuralTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "vocab",
+          "qualname": "StructuralTokenizer.vocab",
+          "kind": "function",
+          "signature": "(self) -> 'list[str]'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        }
+      ]
+    },
+    {
+      "name": "StructuredTokenizer",
+      "qualname": "StructuredTokenizer",
+      "kind": "class",
+      "signature": "(conn: 'sqlite3.Connection') -> 'None'",
+      "doc": "Experiment B: three factorized tokens per occurrence.",
+      "module": "rtf.tokenization.tokens",
+      "methods": [
+        {
+          "name": "encode_document",
+          "qualname": "StructuredTokenizer.encode_document",
+          "kind": "function",
+          "signature": "(self, document_id: 'int') -> 'list[int]'",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        },
+        {
+          "name": "fit_from_db",
+          "qualname": "StructuredTokenizer.fit_from_db",
+          "kind": "function",
+          "signature": "(self) -> \"'StructuredTokenizer'\"",
+          "doc": null,
+          "module": "rtf.tokenization.tokens"
+        }
+      ]
+    },
+    {
+      "name": "Window",
+      "qualname": "Window",
+      "kind": "class",
+      "signature": "(ids: 'list', loss_start: 'int' = 1) -> None",
+      "doc": "Window(ids: 'list', loss_start: 'int' = 1)",
+      "module": "rtf.representation",
+      "methods": []
+    },
+    {
+      "name": "build_streams",
+      "qualname": "build_streams",
+      "kind": "function",
+      "signature": "(engine, raw_sources: 'list[str]')",
+      "doc": null,
+      "module": "rtf.representation"
+    },
+    {
+      "name": "chunk",
+      "qualname": "chunk",
+      "kind": "function",
+      "signature": "(stream: 'list[int]', size: 'int' = 160) -> 'list[Window]'",
+      "doc": null,
+      "module": "rtf.representation"
+    },
+    {
+      "name": "combine_address",
+      "qualname": "combine_address",
+      "kind": "function",
+      "signature": "(tag_id: 'int', row_id: 'int', value_id: 'int') -> 'int'",
+      "doc": null,
+      "module": "rtf.tokenization.addresses"
+    },
+    {
+      "name": "decompose_address",
+      "qualname": "decompose_address",
+      "kind": "function",
+      "signature": "(address: 'int') -> 'tuple[int, int, int]'",
+      "doc": null,
+      "module": "rtf.tokenization.addresses"
+    },
+    {
+      "name": "detect_domain",
+      "qualname": "detect_domain",
+      "kind": "function",
+      "signature": "(text: 'str', filename: 'str | None' = None) -> 'str'",
+      "doc": "Best-effort domain detection over the five canonical domains.\n\nDeterministic keyword scoring; ties resolved in fixed order. Falls\nback to 'english' for prose and 'tool' for structured call specs.",
+      "module": "rtf.tokenization.domains"
+    },
+    {
+      "name": "normalise",
+      "qualname": "normalise",
+      "kind": "function",
+      "signature": "(value) -> 'str'",
+      "doc": "Deterministic string rendering for V: slot values.",
+      "module": "rtf.tokenization.domains"
+    },
+    {
+      "name": "split",
+      "qualname": "split",
+      "kind": "function",
+      "signature": "(stream: 'list[int]', split_frac: 'float' = 0.8) -> 'tuple[list[int], list[int]]'",
+      "doc": null,
+      "module": "rtf.representation"
+    },
+    {
+      "name": "tokenize_text",
+      "qualname": "tokenize_text",
+      "kind": "function",
+      "signature": "(text: 'str', language: 'str | None' = None, filename: 'str | None' = None) -> 'tuple[str, list[tuple[str, str]]]'",
+      "doc": "Tokenize raw text into (concept, value) atoms for one domain.",
+      "module": "rtf.tokenization.domains"
+    },
+    {
+      "name": "tool_call_atoms",
+      "qualname": "tool_call_atoms",
+      "kind": "function",
+      "signature": "(fn_call) -> 'list[tuple[str, str, str]]'",
+      "doc": "Canonical [T,R,V] representation of a function-call spec.\n\nfn_call is a dict with keys 'function' (or 'name') and 'arguments'\n(a mapping), or a list of such dicts (multi-tool order preserved).",
+      "module": "rtf.tokenization.domains"
+    }
+  ]
+}

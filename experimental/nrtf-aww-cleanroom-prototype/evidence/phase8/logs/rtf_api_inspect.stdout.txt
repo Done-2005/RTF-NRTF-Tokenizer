@@ -1,0 +1,163 @@
+{
+  "rtf": {
+    "error": "ValueError(\"no signature found for builtin type <class 'rtf.tokenizer.RTFSerializationError'>\")"
+  },
+  "rtf.tokenizer": {
+    "error": "ValueError(\"no signature found for builtin type <class 'rtf.tokenizer.RTFSerializationError'>\")"
+  },
+  "rtf.canonical.tokenizer": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\canonical\\tokenizer.py",
+    "attrs": [
+      {
+        "name": "CanonicalTokenizer",
+        "kind": "class",
+        "signature": "(domains=None) -> 'None'"
+      },
+      {
+        "name": "DeterministicExecutor",
+        "kind": "class",
+        "signature": "(relations=[('PYTHON', 'RELATED_TO', 'MATHEMATICS'), ('PYTHON', 'USED_FOR', 'STATISTICS'), ('JAVA', 'RELATED_TO', 'MATHEMATICS'), ('RUST', 'USED_FOR', 'STATISTICS'), ('MATHEMATICS', 'SUPPORTS', 'STATISTICS'), ('STATISTICS', 'USES', 'MATHEMATICS'), ('PYTHON', 'HAS', 'PYTHON_FUNCTIONS'), ('PYTHON', 'HAS', 'PYTHON_SOLUTIONS'), ('JAVA', 'HAS', 'JAVA_METHODS'), ('RUST', 'HAS', 'RUST_OWNERSHIP'), ('MATHEMATICS', 'HAS', 'ARITHMETIC'), ('STATISTICS', 'HAS', 'MEAN')])"
+      },
+      {
+        "name": "Enc",
+        "kind": "class",
+        "signature": "(symbols)"
+      },
+      {
+        "name": "EncodedPair",
+        "kind": "class",
+        "signature": "(pair_id: 'str', solution_domain: 'str', ids: 'list[int]', loss_start: 'int', slots: 'list[tuple[int, str]]' = <factory>) -> None"
+      },
+      {
+        "name": "RelationshipGraph",
+        "kind": "class",
+        "signature": "(relations=[('PYTHON', 'RELATED_TO', 'MATHEMATICS'), ('PYTHON', 'USED_FOR', 'STATISTICS'), ('JAVA', 'RELATED_TO', 'MATHEMATICS'), ('RUST', 'USED_FOR', 'STATISTICS'), ('MATHEMATICS', 'SUPPORTS', 'STATISTICS'), ('STATISTICS', 'USES', 'MATHEMATICS'), ('PYTHON', 'HAS', 'PYTHON_FUNCTIONS'), ('PYTHON', 'HAS', 'PYTHON_SOLUTIONS'), ('JAVA', 'HAS', 'JAVA_METHODS'), ('RUST', 'HAS', 'RUST_OWNERSHIP'), ('MATHEMATICS', 'HAS', 'ARITHMETIC'), ('STATISTICS', 'HAS', 'MEAN')])"
+      },
+      {
+        "name": "audit_collisions",
+        "kind": "function",
+        "signature": "(records, encode_input, encode_answer, name: 'str' = 'arm', raise_on_fail: 'bool' = True) -> 'int'"
+      },
+      {
+        "name": "build_records",
+        "kind": "function",
+        "signature": "(defs, relations, procedural)"
+      },
+      {
+        "name": "definition_answer",
+        "kind": "function",
+        "signature": "(tag: 'str') -> 'list[str]'"
+      },
+      {
+        "name": "definition_atoms",
+        "kind": "function",
+        "signature": "(tag: 'str') -> 'list[str]'"
+      },
+      {
+        "name": "deserialize",
+        "kind": "function",
+        "signature": "(atoms: 'list[str]') -> 'str'"
+      },
+      {
+        "name": "guard_records",
+        "kind": "function",
+        "signature": "(records, expected: 'int' = 6)"
+      },
+      {
+        "name": "make_pair",
+        "kind": "function",
+        "signature": "(enc: 'Enc', problem, answer, pair_id: 'str' = 'p', solution_domain: 'str' = 'direct') -> 'EncodedPair'"
+      },
+      {
+        "name": "procedural_atoms",
+        "kind": "function",
+        "signature": "(tag: 'str', category: 'str', content) -> 'list[str]'"
+      },
+      {
+        "name": "relation_atoms",
+        "kind": "function",
+        "signature": "(subj: 'str', rel: 'str', obj: 'str') -> 'list[str]'"
+      },
+      {
+        "name": "serialize_plain",
+        "kind": "function",
+        "signature": "(question: 'str', tag: 'str', category: 'str') -> 'list[str]'"
+      },
+      {
+        "name": "verify_parity",
+        "kind": "function",
+        "signature": "(rtf_params: 'int', bpe_params: 'int', arm_names=('RTF', 'BPE'), require_equal: 'bool' = True) -> 'bool'"
+      }
+    ]
+  },
+  "rtf.tokenization.codec": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\tokenization\\codec.py",
+    "attrs": [
+      {
+        "name": "decode_composite",
+        "kind": "function",
+        "signature": "(symbol: 'str') -> 'tuple[str, str, str] | None'"
+      },
+      {
+        "name": "encode_composite",
+        "kind": "function",
+        "signature": "(tag: 'str', row: 'str', value: 'str') -> 'str'"
+      },
+      {
+        "name": "escape_value",
+        "kind": "function",
+        "signature": "(value: 'str') -> 'str'"
+      },
+      {
+        "name": "unescape_value",
+        "kind": "function",
+        "signature": "(text: 'str') -> 'str'"
+      }
+    ]
+  },
+  "rtf.tokenization.tokens": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\tokenization\\tokens.py",
+    "attrs": [
+      {
+        "name": "CombinedTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "ConventionalTokenizer",
+        "kind": "class",
+        "signature": "() -> 'None'"
+      },
+      {
+        "name": "StructuralTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "StructuredTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "combine_address",
+        "kind": "function",
+        "signature": "(tag_id: 'int', row_id: 'int', value_id: 'int') -> 'int'"
+      },
+      {
+        "name": "decode_composite",
+        "kind": "function",
+        "signature": "(symbol: 'str') -> 'tuple[str, str, str] | None'"
+      },
+      {
+        "name": "decompose_address",
+        "kind": "function",
+        "signature": "(address: 'int') -> 'tuple[int, int, int]'"
+      },
+      {
+        "name": "encode_composite",
+        "kind": "function",
+        "signature": "(tag: 'str', row: 'str', value: 'str') -> 'str'"
+      }
+    ]
+  }
+}

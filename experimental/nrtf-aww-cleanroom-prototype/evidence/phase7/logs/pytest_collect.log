@@ -1,0 +1,6 @@
+tests/test_phase7_decode_matrix.py: 5
+tests/test_phase7_oov_tool.py: 2
+tests/test_phase7_property_fuzz.py: 22
+tests/test_phase7_serialization_hardening.py: 16
+tests/test_tokenizer.py: 15
+

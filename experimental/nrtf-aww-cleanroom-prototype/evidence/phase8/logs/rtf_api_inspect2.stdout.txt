@@ -1,0 +1,277 @@
+{
+  "rtf": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\__init__.py",
+    "attrs": [
+      {
+        "name": "CanonicalTokenizer",
+        "kind": "class",
+        "signature": "(domains=None) -> 'None'"
+      },
+      {
+        "name": "CombinedTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "ConventionalTokenizer",
+        "kind": "class",
+        "signature": "() -> 'None'"
+      },
+      {
+        "name": "Extraction",
+        "kind": "class",
+        "signature": "(concept: 'str', value: 'str', line: 'int | None' = None, col: 'int | None' = None, provenance: 'str' = 'CODE') -> None"
+      },
+      {
+        "name": "IngestionReport",
+        "kind": "class",
+        "signature": "(document_id: 'int | None' = None, tag_code: 'str | None' = None, language: 'str | None' = None, duplicate_document: 'bool' = False, cells_created: 'int' = 0, cells_duplicate: 'int' = 0, values_created: 'int' = 0, occurrences_recorded: 'int' = 0, unresolved: 'list[tuple[str, str]]' = <factory>, rejections: 'list[Rejection]' = <factory>, structures_created: 'int' = 0, comment_excluded: 'int' = 0, comment_excluded_samples: 'list[tuple[str, str]]' = <factory>) -> None"
+      },
+      {
+        "name": "ParseResult",
+        "kind": "class",
+        "signature": "(extractions: 'list[Extraction]' = <factory>, rejected: 'list[Rejection]' = <factory>, structures: 'list[StructureNode]' = <factory>) -> None"
+      },
+      {
+        "name": "RTF",
+        "kind": "class",
+        "signature": "(db_path: 'str' = ':memory:', config: 'RTFConfig | None' = None) -> 'None'"
+      },
+      {
+        "name": "RTFConfig",
+        "kind": "class",
+        "signature": "(auto_row_creation: 'bool' = False, matrix_default_marker: 'str' = 'EMPTY', include_delimiters: 'bool' = True, similarity_threshold: 'float' = 0.95) -> None"
+      },
+      {
+        "name": "RTFSerializationError",
+        "kind": "class",
+        "signature": "ERR:ValueError"
+      },
+      {
+        "name": "RTFTokenizer",
+        "kind": "class",
+        "signature": "(kind: 'str' = 'structured', conn=None, domains=None, *, strict_invalid_ids: 'bool' = False) -> 'None'"
+      },
+      {
+        "name": "Registration",
+        "kind": "class",
+        "signature": "() -> 'None'"
+      },
+      {
+        "name": "Rejection",
+        "kind": "class",
+        "signature": "(raw: 'str', reason: 'str', line: 'int | None' = None, col: 'int | None' = None, provenance: 'str' = 'CODE') -> None"
+      },
+      {
+        "name": "RepresentationEngine",
+        "kind": "class",
+        "signature": "(db_path: 'str', config: 'RTFConfig | None' = None) -> 'None'"
+      },
+      {
+        "name": "StructuralTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "StructuredTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "Window",
+        "kind": "class",
+        "signature": "(ids: 'list', loss_start: 'int' = 1) -> None"
+      },
+      {
+        "name": "build_streams",
+        "kind": "function",
+        "signature": "(engine, raw_sources: 'list[str]')"
+      },
+      {
+        "name": "chunk",
+        "kind": "function",
+        "signature": "(stream: 'list[int]', size: 'int' = 160) -> 'list[Window]'"
+      },
+      {
+        "name": "combine_address",
+        "kind": "function",
+        "signature": "(tag_id: 'int', row_id: 'int', value_id: 'int') -> 'int'"
+      },
+      {
+        "name": "decompose_address",
+        "kind": "function",
+        "signature": "(address: 'int') -> 'tuple[int, int, int]'"
+      },
+      {
+        "name": "detect_domain",
+        "kind": "function",
+        "signature": "(text: 'str', filename: 'str | None' = None) -> 'str'"
+      },
+      {
+        "name": "normalise",
+        "kind": "function",
+        "signature": "(value) -> 'str'"
+      },
+      {
+        "name": "split",
+        "kind": "function",
+        "signature": "(stream: 'list[int]', split_frac: 'float' = 0.8) -> 'tuple[list[int], list[int]]'"
+      },
+      {
+        "name": "tokenize_text",
+        "kind": "function",
+        "signature": "(text: 'str', language: 'str | None' = None, filename: 'str | None' = None) -> 'tuple[str, list[tuple[str, str]]]'"
+      },
+      {
+        "name": "tool_call_atoms",
+        "kind": "function",
+        "signature": "(fn_call) -> 'list[tuple[str, str, str]]'"
+      }
+    ]
+  },
+  "rtf.tokenizer": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\tokenizer.py",
+    "attrs": [
+      {
+        "name": "Any",
+        "kind": "class",
+        "signature": "(*args, **kwargs)"
+      },
+      {
+        "name": "CombinedTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "ConventionalTokenizer",
+        "kind": "class",
+        "signature": "() -> 'None'"
+      },
+      {
+        "name": "RTFSerializationError",
+        "kind": "class",
+        "signature": "ERR:ValueError"
+      },
+      {
+        "name": "RTFTokenizer",
+        "kind": "class",
+        "signature": "(kind: 'str' = 'structured', conn=None, domains=None, *, strict_invalid_ids: 'bool' = False) -> 'None'"
+      },
+      {
+        "name": "StructuralTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "StructuredTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "detect_domain",
+        "kind": "function",
+        "signature": "(text: 'str', filename: 'str | None' = None) -> 'str'"
+      },
+      {
+        "name": "tokenize_text",
+        "kind": "function",
+        "signature": "(text: 'str', language: 'str | None' = None, filename: 'str | None' = None) -> 'tuple[str, list[tuple[str, str]]]'"
+      },
+      {
+        "name": "tool_call_atoms",
+        "kind": "function",
+        "signature": "(fn_call) -> 'list[tuple[str, str, str]]'"
+      }
+    ]
+  },
+  "rtf.tokenization.tokens": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\tokenization\\tokens.py",
+    "attrs": [
+      {
+        "name": "CombinedTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "ConventionalTokenizer",
+        "kind": "class",
+        "signature": "() -> 'None'"
+      },
+      {
+        "name": "StructuralTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "StructuredTokenizer",
+        "kind": "class",
+        "signature": "(conn: 'sqlite3.Connection') -> 'None'"
+      },
+      {
+        "name": "combine_address",
+        "kind": "function",
+        "signature": "(tag_id: 'int', row_id: 'int', value_id: 'int') -> 'int'"
+      },
+      {
+        "name": "decode_composite",
+        "kind": "function",
+        "signature": "(symbol: 'str') -> 'tuple[str, str, str] | None'"
+      },
+      {
+        "name": "decompose_address",
+        "kind": "function",
+        "signature": "(address: 'int') -> 'tuple[int, int, int]'"
+      },
+      {
+        "name": "encode_composite",
+        "kind": "function",
+        "signature": "(tag: 'str', row: 'str', value: 'str') -> 'str'"
+      }
+    ]
+  },
+  "rtf.representation": {
+    "file": "C:\\Users\\<user>\\RTF-V5\\NRTF_AWW_CLEANROOM_IMPLEMENTATION_001\\evidence\\phase8\\environment\\phase8_env_rtf\\Lib\\site-packages\\rtf\\representation.py",
+    "attrs": [
+      {
+        "name": "Any",
+        "kind": "class",
+        "signature": "(*args, **kwargs)"
+      },
+      {
+        "name": "Window",
+        "kind": "class",
+        "signature": "(ids: 'list', loss_start: 'int' = 1) -> None"
+      },
+      {
+        "name": "build_streams",
+        "kind": "function",
+        "signature": "(engine, raw_sources: 'list[str]')"
+      },
+      {
+        "name": "chunk",
+        "kind": "function",
+        "signature": "(stream: 'list[int]', size: 'int' = 160) -> 'list[Window]'"
+      },
+      {
+        "name": "dataclass",
+        "kind": "function",
+        "signature": "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
+      },
+      {
+        "name": "load_json",
+        "kind": "function",
+        "signature": "(path) -> 'Any'"
+      },
+      {
+        "name": "save_json",
+        "kind": "function",
+        "signature": "(path, data) -> 'None'"
+      },
+      {
+        "name": "split",
+        "kind": "function",
+        "signature": "(stream: 'list[int]', split_frac: 'float' = 0.8) -> 'tuple[list[int], list[int]]'"
+      }
+    ]
+  }
+}

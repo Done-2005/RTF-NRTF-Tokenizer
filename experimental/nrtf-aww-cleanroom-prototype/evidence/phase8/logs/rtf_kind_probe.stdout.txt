@@ -1,0 +1,310 @@
+{
+  "char": {
+    "ok": true,
+    "vocab_size": 16,
+    "sample_vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2,
+      " ": 3,
+      "?": 4,
+      "a": 5,
+      "c": 6,
+      "d": 7,
+      "e": 8,
+      "f": 9,
+      "h": 10,
+      "l": 11,
+      "o": 12,
+      "r": 13,
+      "t": 14,
+      "w": 15
+    },
+    "ids": [
+      10,
+      8,
+      11,
+      11,
+      12,
+      3,
+      15,
+      12,
+      13,
+      11,
+      7,
+      3,
+      6,
+      5,
+      9,
+      4,
+      3,
+      1,
+      1,
+      1,
+      1,
+      12,
+      15,
+      1,
+      2
+    ],
+    "report_keys": [
+      "ids",
+      "kind",
+      "mode",
+      "notes",
+      "oov_count",
+      "oov_occurrences",
+      "oov_rate",
+      "total_units",
+      "unique_oov_count",
+      "unique_oov_units"
+    ],
+    "report": {
+      "kind": "char",
+      "mode": "encode_text",
+      "total_units": 24,
+      "oov_count": 5,
+      "oov_rate": 0.20833333333333334,
+      "unique_oov_count": 3,
+      "unique_oov_units": [
+        "u",
+        "n",
+        "k"
+      ],
+      "oov_occurrences": [
+        {
+          "position": 17,
+          "unit": "u",
+          "kind": "char"
+        },
+        {
+          "position": 18,
+          "unit": "n",
+          "kind": "char"
+        },
+        {
+          "position": 19,
+          "unit": "k",
+          "kind": "char"
+        },
+        {
+          "position": 20,
+          "unit": "n",
+          "kind": "char"
+        },
+        {
+          "position": 23,
+          "unit": "n",
+          "kind": "char"
+        }
+      ],
+      "notes": "EOS appended by char encoder is not counted as an input unit.",
+      "ids": [
+        10,
+        8,
+        11,
+        11,
+        12,
+        3,
+        15,
+        12,
+        13,
+        11,
+        7,
+        3,
+        6,
+        5,
+        9,
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        12,
+        15,
+        1,
+        2
+      ]
+    },
+    "decode": [
+      "h",
+      "e",
+      "l",
+      "l",
+      "o",
+      " ",
+      "w",
+      "o",
+      "r",
+      "l",
+      "d",
+      " ",
+      "c",
+      "a",
+      "f",
+      "?",
+      " ",
+      "<unk>",
+      "<unk>",
+      "<unk>",
+      "<unk>",
+      "o",
+      "w",
+      "<unk>",
+      "<eos>"
+    ],
+    "validate": [
+      {
+        "code": "V01",
+        "status": "PASS",
+        "detail": "specials present: ['<eos>', '<pad>', '<unk>']"
+      },
+      {
+        "code": "V02",
+        "status": "PASS",
+        "detail": "ids contiguous 0..15: True"
+      },
+      {
+        "code": "V03",
+        "status": "PASS",
+        "detail": "stoi/itos bijective: True"
+      },
+      {
+        "code": "V05",
+        "status": "PASS",
+        "detail": "reverse-map sample ok: 1"
+      }
+    ],
+    "reload_vocab_equal": true,
+    "reload_ids_equal": true
+  },
+  "atoms": {
+    "ok": true,
+    "vocab_size": 11,
+    "sample_vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<eos>": 2,
+      "T:ENGLISH": 3,
+      "R:WORD": 4,
+      "V:hello": 5,
+      "V:world": 6,
+      "V:there": 7,
+      "V:caf": 8,
+      "R:DELIMITER": 9,
+      "V:?": 10
+    },
+    "ids": [
+      3,
+      4,
+      5,
+      4,
+      6,
+      4,
+      8,
+      9,
+      10,
+      4,
+      1,
+      2
+    ],
+    "report_keys": [
+      "ids",
+      "kind",
+      "mode",
+      "notes",
+      "oov_count",
+      "oov_occurrences",
+      "oov_rate",
+      "total_units",
+      "unique_oov_count",
+      "unique_oov_units"
+    ],
+    "report": {
+      "kind": "atoms",
+      "mode": "encode_text",
+      "total_units": 12,
+      "oov_count": 1,
+      "oov_rate": 0.08333333333333333,
+      "unique_oov_count": 1,
+      "unique_oov_units": [
+        "unknown"
+      ],
+      "oov_occurrences": [
+        {
+          "position": 10,
+          "unit": "unknown",
+          "symbol": "V:unknown",
+          "kind": "value"
+        }
+      ],
+      "notes": "Total units are emitted token symbols including T/EOS; OOV counts symbols mapped to UNK because absent from vocab.",
+      "ids": [
+        3,
+        4,
+        5,
+        4,
+        6,
+        4,
+        8,
+        9,
+        10,
+        4,
+        1,
+        2
+      ]
+    },
+    "decode": [
+      "T:ENGLISH",
+      "R:WORD",
+      "V:hello",
+      "R:WORD",
+      "V:world",
+      "R:WORD",
+      "V:caf",
+      "R:DELIMITER",
+      "V:?",
+      "R:WORD",
+      "<unk>",
+      "<eos>"
+    ],
+    "validate": [
+      {
+        "code": "V01",
+        "status": "PASS",
+        "detail": "specials present: ['<eos>', '<pad>', '<unk>']"
+      },
+      {
+        "code": "V02",
+        "status": "PASS",
+        "detail": "ids contiguous 0..10: True"
+      },
+      {
+        "code": "V03",
+        "status": "PASS",
+        "detail": "stoi/itos bijective: True"
+      },
+      {
+        "code": "V04",
+        "status": "PASS",
+        "detail": "atoms symbols parseable: []"
+      },
+      {
+        "code": "V05",
+        "status": "PASS",
+        "detail": "reverse-map sample ok: 1"
+      }
+    ],
+    "reload_vocab_equal": true,
+    "reload_ids_equal": true
+  },
+  "structured": {
+    "ok": false,
+    "error": "ValueError(\"fit_texts() is only for kind='char'/'atoms'\")"
+  },
+  "conventional": {
+    "ok": false,
+    "error": "ValueError(\"kind must be one of ('atoms', 'structured', 'combined', 'structural', 'char')\")"
+  }
+}
