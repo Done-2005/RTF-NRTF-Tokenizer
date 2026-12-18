@@ -15,14 +15,14 @@ From the root of a local clone of `Done-2005/RTF-NRTF-Tokenizer`:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1   # Linux/macOS: source .venv/bin/activate
 
-# Track A — Canonical baseline (0.2.1) and Engineering versions (0.3.0, 0.4.0)
+# Track A — Canonical baseline (0.2.1) and Engineering versions (0.3.0, 0.4.0, 0.4.1 patch)
 pip install --no-deps ./rtf_published/relational-token-framework
 pip install --no-deps ./rtf_engineering/rtf_v0_3_0
-pip install --no-deps ./rtf_engineering/rtf_v0_4_0
+pip install --no-deps ./rtf_engineering/rtf_v0_4_1   # patched 0.4.1 (or ./rtf_engineering/rtf_v0_4_0)
 
-# Track B — Non-canonical clean-room prototypes (0.2.0*, 0.3.0*)
+# Track B — Non-canonical clean-room prototypes (0.2.0*, 0.3.0*, 0.3.1* patch)
 pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_2_0
-pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_0
+pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_1   # patched 0.3.1* (or ./experimental/nrtf-aww-cleanroom-v0_3_0)
 ```
 
 Each package uses its own import namespace (`rtf`, `rtf_v3`, `rtf_v4`, `nrtf_v2`, `nrtf_v3`) so they install side by side without symbol collisions.
@@ -101,7 +101,7 @@ from pathlib import Path
 import nrtf_v3
 from nrtf_v3 import AwwCleanroomTokenizerV3, AwwTokenizerConfigV3, CANONICAL_STATUS
 
-assert CANONICAL_STATUS == "NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_0"
+assert CANONICAL_STATUS in ("NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_0", "NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_1")
 
 corpus = ["def add(a, b):\n    return a + b\n", "x = 42  # total\n"]
 sample = "def mul(x, y):\n    # cafe\x00test\n    return x * y\n"
@@ -144,6 +144,8 @@ assert tok_n2.decode(ids_n2) == "def add(a, b):\n    return a + b\n"
 pip install pytest
 pytest rtf_engineering/rtf_v0_3_0/tests -q             # 5 passed
 pytest rtf_engineering/rtf_v0_4_0/tests -q             # 5 passed
+pytest rtf_engineering/rtf_v0_4_1/tests -q             # 6 passed
 pytest experimental/nrtf-aww-cleanroom-v0_2_0/tests -q # 5 passed
 pytest experimental/nrtf-aww-cleanroom-v0_3_0/tests -q # 4 passed
+pytest experimental/nrtf-aww-cleanroom-v0_3_1/tests -q # 7 passed
 ```

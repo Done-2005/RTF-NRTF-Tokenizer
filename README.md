@@ -19,10 +19,12 @@
 |---|---|---|---|---|---|
 | **RTF** | `0.2.1` | [`rtf_published/relational-token-framework/`](rtf_published/relational-token-framework/) | **Canonical Published Baseline** *(Preserved)* | Lossy (`0%` raw-byte round-trip); `3.69%` Stdlib `<unk>`; `RTF-SER-01` (`char` bug) | `0.2598 tok/B`, `5.94 MB/s` enc, `54.71 MB/s` *lossy symbol decode*, `6.77 MB` snapshot |
 | **RTF** | `0.3.0` | [`rtf_engineering/rtf_v0_3_0/`](rtf_engineering/rtf_v0_3_0/) | Phase 7 Engineering Version | `100.0%` raw-text round-trip (`exact_ws`); `0.00%` OOV via `B_xx` fallback | `1.1268 tok/B`, `2.66 MB/s` enc, `4.18 MB/s` *raw-byte decode*, `796,785 B` snapshot |
-| **RTF** | **`0.4.0`** | [`rtf_engineering/rtf_v0_4_0/`](rtf_engineering/rtf_v0_4_0/) | **Latest Phase 8 Engineering Release Candidate** | `100.0%` raw-byte SHA-256 (`1,755/1,755` docs + `\x00` + binary bytes); `0.00%` OOV | `0.6975 tok/B`, `5.23 MB/s` enc, `12.73 MB/s` *raw-byte decode* (`3.05x`), `618,806 B` snapshot |
+| **RTF** | `0.4.0` | [`rtf_engineering/rtf_v0_4_0/`](rtf_engineering/rtf_v0_4_0/) | Phase 8 Engineering Candidate | `100.0%` raw-byte SHA-256 (`1,755/1,755` docs + `\x00` + binary bytes); `0.00%` OOV | `0.6975 tok/B`, `5.23 MB/s` enc, `12.73 MB/s` *raw-byte decode* (`3.05x`), `618,806 B` snapshot |
+| **RTF** | **`0.4.1`** | [`rtf_engineering/rtf_v0_4_1/`](rtf_engineering/rtf_v0_4_1/) | **Bounded Defect-Remediation Patch** *(over `0.4.0`)* | Fixes `DEF-NEW-RTF-01..04` (`byte_fallback=False` strict UNK, `bytes` container guard, `char` strict, `domains` scoping) | Preserves `0.4.0` format (`format_version=4`); `6/6` `pytest` passing |
 | **NRTF\*** | `0.1.0` | [`experimental/nrtf-aww-cleanroom-prototype/`](experimental/nrtf-aww-cleanroom-prototype/) | **Historical Non-Canonical Baseline** *(Preserved)* | Lossy (`0%` raw-byte round-trip); `16.64%` Stdlib `<unk>` | `0.1092 tok/B`, `41.48 MB/s` enc, `41.57 MB/s` *lossy decode*, `4.16 MB` snapshot |
 | **NRTF\*** | `0.2.0` | [`experimental/nrtf-aww-cleanroom-v0_2_0/`](experimental/nrtf-aww-cleanroom-v0_2_0/) | Phase 7 Non-Canonical Prototype | `100.0%` raw-text round-trip (`_SPAN_RE` + `<0x..>`); `0.00%` OOV | `0.5108 tok/B`, `9.62 MB/s` enc, `5.61 MB/s` *raw-byte decode*, `137,748 B` snapshot |
-| **NRTF\*** | **`0.3.0`** | [`experimental/nrtf-aww-cleanroom-v0_3_0/`](experimental/nrtf-aww-cleanroom-v0_3_0/) | **Latest Phase 8 Non-Canonical Prototype** | `100.0%` raw-byte SHA-256 (`1,755/1,755` docs + `\x00`); `0.00%` OOV | `0.4047 tok/B`, `12.28 MB/s` enc, `22.28 MB/s` *raw-byte decode* (`3.97x`), `86,314 B` snapshot |
+| **NRTF\*** | `0.3.0` | [`experimental/nrtf-aww-cleanroom-v0_3_0/`](experimental/nrtf-aww-cleanroom-v0_3_0/) | Phase 8 Non-Canonical Prototype | `100.0%` raw-byte SHA-256 (`1,755/1,755` docs + `\x00`); `0.00%` OOV | `0.4047 tok/B`, `12.28 MB/s` enc, `22.28 MB/s` *raw-byte decode* (`3.97x`), `86,314 B` snapshot |
+| **NRTF\*** | **`0.3.1`** | [`experimental/nrtf-aww-cleanroom-v0_3_1/`](experimental/nrtf-aww-cleanroom-v0_3_1/) | **Latest Non-Canonical Patch** (`NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_1`) | Fixes `DEF-NEW-NRTF-01..03` (`max_vocab_size 259..279` crash, `<0xzz>` hex error, `load()` `validate()`, `legacy` UNK) | Preserves `0.3.0*` format (`SNAPSHOT_VERSION=3`); `7/7` `pytest` passing |
 
 *\*Decode numbers from legacy `0.2.1` (`54.71 MB/s`) and `0.1.0` (`41.57 MB/s`) measure lossy string/symbol reconstruction and are not comparable to bit-exact SHA-256 byte reconstruction (`decode_bytes`).*
 
@@ -46,9 +48,9 @@
 All Phase 7 and Phase 8 packages have zero third-party runtime dependencies. In a fresh Python 3.10+ virtual environment:
 
 ```powershell
-# Recommended: install Phase 8 RTF v0.4.0 engineering candidate and/or historical 0.2.1
-pip install --no-deps ./rtf_engineering/rtf_v0_4_0
-pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_0
+# Recommended: install patched RTF v0.4.1 and/or non-canonical NRTF v0.3.1* (backward-compatible with 0.4.0 / 0.3.0*)
+pip install --no-deps ./rtf_engineering/rtf_v0_4_1
+pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_1
 ```
 
 Quick API smoke test (verified in clean Python 3.12 venv):
@@ -84,11 +86,15 @@ See **[`INSTALL_AND_QUICKSTART.md`](INSTALL_AND_QUICKSTART.md)** for full save/l
 ## Running Package Tests
 
 ```powershell
-pytest rtf_engineering/rtf_v0_3_0/tests -q          # 5 passed
-pytest rtf_engineering/rtf_v0_4_0/tests -q          # 5 passed
+pytest rtf_engineering/rtf_v0_3_0/tests -q              # 5 passed
+pytest rtf_engineering/rtf_v0_4_0/tests -q              # 5 passed
+pytest rtf_engineering/rtf_v0_4_1/tests -q              # 6 passed
 pytest experimental/nrtf-aww-cleanroom-v0_2_0/tests -q  # 5 passed
 pytest experimental/nrtf-aww-cleanroom-v0_3_0/tests -q  # 4 passed
+pytest experimental/nrtf-aww-cleanroom-v0_3_1/tests -q  # 7 passed
 ```
+
+See [`docs/final_technical_audit/`](docs/final_technical_audit/) for the full defect register (`TOKENIZER_DEFECT_REGISTER.csv`), remediation report (`TOKENIZER_DEFECT_REMEDIATION_REPORT.md`), and regression results.
 
 *(Historical `rtf_published/relational-token-framework/` and `experimental/nrtf-aww-cleanroom-prototype/` retain their original release tests and manifests untouched.)*
 
