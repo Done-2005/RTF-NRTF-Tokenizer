@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrtf-aww-cleanroom-v2"
+version = "0.2.0"
+description = "Phase 7 independent NRTF clean-room prototype v0.2.0 (NON_CANONICAL_INTERNAL_PROTOTYPE_0_2_0). Preserves compact atomic whole-word design while adding exact lossless whitespace/byte round-trip, 0% OOV byte fallback, and frequency-bounded vocabulary."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

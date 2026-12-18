@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relational-token-framework-v3"
+version = "0.3.0"
+description = "Phase 7 independent RTF v0.3.0 improvement candidate preserving [T,R,V] architecture while fixing RTF-SER-01, OOV, singleton bloat, and optional byte-exact whitespace preservation."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

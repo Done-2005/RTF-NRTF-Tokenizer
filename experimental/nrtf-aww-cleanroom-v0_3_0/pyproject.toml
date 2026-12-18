@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrtf-aww-cleanroom-v3"
+version = "0.3.0"
+description = "NRTF Clean-Room Prototype v0.3.0 (NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_0) Phase 8 optimized lossless prototype"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
