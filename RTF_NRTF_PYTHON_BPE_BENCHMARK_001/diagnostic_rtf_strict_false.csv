@@ -1,0 +1,4 @@
+dataset,tokenizer,docs,utf8_bytes,dec_mean_s,dec_sd_s,dec_mean_mb_s_decimal,dec_sd_mb_s_decimal,dec_min_mb_s_decimal,dec_max_mb_s_decimal,strict_true_mean_mb_s_decimal,speedup_strict_false_over_true
+gsm8k_main,RTF_0_4_1_PYTHON_STRICT_FALSE_DIAG,1319,729560,0.250723110,0.017202924,2.9218,0.1949,2.6324,3.1471,2.0138,1.4509
+cpython_stdlib,RTF_0_4_1_PYTHON_STRICT_FALSE_DIAG,179,1301038,0.347702760,0.022332178,3.7556,0.2388,3.4279,4.0822,2.8582,1.3140
+mbpp_sanitized,RTF_0_4_1_PYTHON_STRICT_FALSE_DIAG,257,119956,0.045644430,0.003168982,2.6400,0.1919,2.3646,3.0379,2.0156,1.3098

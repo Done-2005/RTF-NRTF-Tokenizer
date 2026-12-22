@@ -1,0 +1,260 @@
+{
+  "gsm8k_main": {
+    "empty_string": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 1
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      }
+    },
+    "whitespace_variants": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 16
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 15
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 15
+      }
+    },
+    "unicode_multibyte": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 94
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 46
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 41
+      }
+    },
+    "special_tokens_literal": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 92
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 46
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": false,
+        "len_tokens": 29
+      }
+    },
+    "unseen_ascii_ident": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 56
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 28
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 22
+      }
+    },
+    "raw_invalid_utf8_bytes": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 34
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 17
+      },
+      "BPE_2K_PYTHON": {
+        "supported": false,
+        "note": "HF Bpe2kArm accepts str input only (UTF-8 text)"
+      }
+    }
+  },
+  "cpython_stdlib": {
+    "empty_string": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 1
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      }
+    },
+    "whitespace_variants": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 16
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 15
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 10
+      }
+    },
+    "unicode_multibyte": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 90
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 45
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 43
+      }
+    },
+    "special_tokens_literal": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 76
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 40
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": false,
+        "len_tokens": 26
+      }
+    },
+    "unseen_ascii_ident": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 34
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 19
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 25
+      }
+    },
+    "raw_invalid_utf8_bytes": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 34
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 17
+      },
+      "BPE_2K_PYTHON": {
+        "supported": false,
+        "note": "HF Bpe2kArm accepts str input only (UTF-8 text)"
+      }
+    }
+  },
+  "mbpp_sanitized": {
+    "empty_string": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 1
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 2
+      }
+    },
+    "whitespace_variants": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 16
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 15
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 10
+      }
+    },
+    "unicode_multibyte": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 98
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 49
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 43
+      }
+    },
+    "special_tokens_literal": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 100
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 50
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": false,
+        "len_tokens": 26
+      }
+    },
+    "unseen_ascii_ident": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 56
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 28
+      },
+      "BPE_2K_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 24
+      }
+    },
+    "raw_invalid_utf8_bytes": {
+      "RTF_0_4_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 34
+      },
+      "NRTF_0_3_1_PYTHON": {
+        "exact_bytes": true,
+        "len_tokens": 17
+      },
+      "BPE_2K_PYTHON": {
+        "supported": false,
+        "note": "HF Bpe2kArm accepts str input only (UTF-8 text)"
+      }
+    }
+  }
+}

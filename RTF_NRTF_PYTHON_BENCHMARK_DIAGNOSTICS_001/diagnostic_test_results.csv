@@ -1,0 +1,12 @@
+case,bpe_p6_exact,bpe_exp_outer_strip_exact,rtf_0_4_1_exact,nrtf_0_3_1_exact,note
+empty_string,true,true,true,true,No inner special IDs
+literal_single_pad,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+literal_single_unk,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+literal_single_bos,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+literal_single_eos,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+literal_all_specials,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+repeated_specials,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+mixed_ordinary_and_special,false,true,true,true,"Inner special IDs emitted as {0,1,2,3}"
+unicode_multibyte,true,true,true,true,No inner special IDs
+ordinary_code_sample,true,true,true,true,No inner special IDs
+raw_invalid_utf8_bytes,unsupported,unsupported,true,true,TypeError: TextInputSequence must be str

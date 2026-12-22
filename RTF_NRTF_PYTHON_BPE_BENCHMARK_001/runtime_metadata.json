@@ -1,0 +1,186 @@
+{
+  "python_executable": "C:\\Users\\Done m s\\.gemini\\antigravity\\brain\\c49499cb-186c-40cb-abb0-3ba4a7a6aea9\\scratch\\venv_py_bpe0233\\Scripts\\python.exe",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tokenizers_version": "0.23.3",
+  "gc_initial": {
+    "enabled": true,
+    "thresholds": [
+      700,
+      10,
+      10
+    ],
+    "initial_counts": [
+      471,
+      11,
+      2
+    ],
+    "initial_stats": [
+      {
+        "collections": 33,
+        "collected": 201,
+        "uncollectable": 0
+      },
+      {
+        "collections": 2,
+        "collected": 0,
+        "uncollectable": 0
+      },
+      {
+        "collections": 0,
+        "collected": 0,
+        "uncollectable": 0
+      }
+    ]
+  },
+  "gc_run_stats": {
+    "gsm8k_main/RTF_0_4_1_PYTHON": {
+      "enc_collections_delta": [
+        14,
+        1,
+        1
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gsm8k_main/NRTF_0_3_1_PYTHON": {
+      "enc_collections_delta": [
+        11,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gsm8k_main/BPE_2K_PYTHON": {
+      "enc_collections_delta": [
+        10,
+        1,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cpython_stdlib/RTF_0_4_1_PYTHON": {
+      "enc_collections_delta": [
+        110,
+        10,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cpython_stdlib/NRTF_0_3_1_PYTHON": {
+      "enc_collections_delta": [
+        0,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cpython_stdlib/BPE_2K_PYTHON": {
+      "enc_collections_delta": [
+        1,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mbpp_sanitized/RTF_0_4_1_PYTHON": {
+      "enc_collections_delta": [
+        1,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mbpp_sanitized/NRTF_0_3_1_PYTHON": {
+      "enc_collections_delta": [
+        1,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mbpp_sanitized/BPE_2K_PYTHON": {
+      "enc_collections_delta": [
+        1,
+        0,
+        0
+      ],
+      "dec_collections_delta": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "datasets": {
+    "gsm8k_main/train": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\gsm8k\\train.jsonl",
+      "sha256": "a502e087d6b5daa6376cccfcc7fbf7039adfcc97766965a48ac47a7b019111bc",
+      "bytes": 3956302
+    },
+    "gsm8k_main/test": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\gsm8k\\test.jsonl",
+      "sha256": "99a71b6709c3d63bc573928078bb1b0cfcaff4caaa55f99dbf4d4c92110136f2",
+      "bytes": 788712
+    },
+    "cpython_stdlib/train": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\cpython_stdlib\\train.jsonl",
+      "sha256": "a7b34fdf5bb81c931b5917c7f1ab37098a6dac988b829b294c5493e16c0fa25b",
+      "bytes": 9184765
+    },
+    "cpython_stdlib/test": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\cpython_stdlib\\test.jsonl",
+      "sha256": "b10567ecbc8557b9c89e2d8ac7b3da3abccbb548e5f5c666cd655bd98fbf9dd2",
+      "bytes": 1378071
+    },
+    "mbpp_sanitized/train": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\mbpp\\train.jsonl",
+      "sha256": "84e23cea36eb76493716cfdc260c79485ddf21f6b16d321acea976f0ffa2801a",
+      "bytes": 66191
+    },
+    "mbpp_sanitized/test": {
+      "path": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\datasets_prepared\\mbpp\\test.jsonl",
+      "sha256": "9dc898911fd047f67d6767696d5d5455dec05610ad9200f60fefc330c56bf1f3",
+      "bytes": 136899
+    }
+  },
+  "source_files": {
+    "rtf_v0_4_1_py": "C:\\Users\\Done m s\\RTF-FINAL-GITHUB-REPRODUCTION\\RTF-NRTF-Tokenizer\\rtf_engineering\\rtf_v0_4_1\\src\\rtf_v4\\tokenizer.py",
+    "rtf_v0_4_1_py_sha256": "7fd026f234e41f11d9e1b6f2c9a3944b595c44838c7d72a7ac893dea352b1035",
+    "nrtf_v0_3_1_py": "C:\\Users\\Done m s\\RTF-FINAL-GITHUB-REPRODUCTION\\RTF-NRTF-Tokenizer\\experimental\\nrtf-aww-cleanroom-v0_3_1\\src\\nrtf_v3\\tokenizer.py",
+    "nrtf_v0_3_1_py_sha256": "0f54f56f54ce886106ddf6ad815318d20ad9386f3a8d27a245e3deabbedd7ae3",
+    "p6_benchmark_tokenizers_py": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE6_CONFIRMATORY_VALIDATION_001\\scripts\\benchmark_tokenizers.py",
+    "p6_benchmark_tokenizers_py_sha256": "62fb09dcb5442f510bef45ae8ef7a07c15966e70ecc4a656ecba8da0d77d4d4a"
+  }
+}

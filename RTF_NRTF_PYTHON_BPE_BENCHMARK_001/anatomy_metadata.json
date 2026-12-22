@@ -1,0 +1,82 @@
+[
+  {
+    "t_tokens": 1319,
+    "r_tokens": 353269,
+    "v_tokens": 353269,
+    "eos_tokens": 1319,
+    "ws_pair_tokens": 266532,
+    "fallback_value_tokens": 26451,
+    "fallback_pair_tokens": 52902,
+    "note": "Role-level fallback attribution computed separately via original-atom fallback check where needed",
+    "dataset": "gsm8k_main",
+    "tokenizer": "RTF_0_4_1_PYTHON"
+  },
+  {
+    "direct_span_hits": 338310,
+    "ws_span_hits": 133273,
+    "subchunk_hits": 2,
+    "byte_fallback_tokens": 32310,
+    "eos_tokens": 1319,
+    "fallback_by_class": {
+      "identifier_or_word": 30370,
+      "digits": 1923,
+      "symbol_or_punct": 3,
+      "non_ascii": 14
+    },
+    "dataset": "gsm8k_main",
+    "tokenizer": "NRTF_0_3_1_PYTHON"
+  },
+  {
+    "t_tokens": 179,
+    "r_tokens": 453532,
+    "v_tokens": 453532,
+    "eos_tokens": 179,
+    "ws_pair_tokens": 280318,
+    "fallback_value_tokens": 42923,
+    "fallback_pair_tokens": 85846,
+    "note": "Role-level fallback attribution computed separately via original-atom fallback check where needed",
+    "dataset": "cpython_stdlib",
+    "tokenizer": "RTF_0_4_1_PYTHON"
+  },
+  {
+    "direct_span_hits": 403151,
+    "ws_span_hits": 152783,
+    "subchunk_hits": 33179,
+    "byte_fallback_tokens": 89986,
+    "eos_tokens": 179,
+    "fallback_by_class": {
+      "identifier_or_word": 88470,
+      "digits": 1504,
+      "non_ascii": 12
+    },
+    "dataset": "cpython_stdlib",
+    "tokenizer": "NRTF_0_3_1_PYTHON"
+  },
+  {
+    "t_tokens": 257,
+    "r_tokens": 73079,
+    "v_tokens": 73079,
+    "eos_tokens": 257,
+    "ws_pair_tokens": 34476,
+    "fallback_value_tokens": 19370,
+    "fallback_pair_tokens": 38740,
+    "note": "Role-level fallback attribution computed separately via original-atom fallback check where needed",
+    "dataset": "mbpp_sanitized",
+    "tokenizer": "RTF_0_4_1_PYTHON"
+  },
+  {
+    "direct_span_hits": 52959,
+    "ws_span_hits": 18213,
+    "subchunk_hits": 3647,
+    "byte_fallback_tokens": 18234,
+    "eos_tokens": 257,
+    "fallback_by_class": {
+      "identifier_or_word": 15888,
+      "digits": 2330,
+      "symbol_or_punct": 10,
+      "non_ascii": 6
+    },
+    "dataset": "mbpp_sanitized",
+    "tokenizer": "NRTF_0_3_1_PYTHON"
+  }
+]
