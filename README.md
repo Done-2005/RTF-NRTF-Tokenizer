@@ -96,6 +96,8 @@ pytest experimental/nrtf-aww-cleanroom-v0_3_1/tests -q  # 7 passed
 
 See [`docs/final_technical_audit/`](docs/final_technical_audit/) for the full defect register (`TOKENIZER_DEFECT_REGISTER.csv`), remediation report (`TOKENIZER_DEFECT_REMEDIATION_REPORT.md`), and regression results.
 
+See [`docs/phase10_audit_summary/`](docs/phase10_audit_summary/) for the Phase 10 final decision, publication-readiness assessment, and review errata (`RESEARCH_EVIDENCE_AUDIT_COMPLETE_WITH_LIMITATIONS`; full evidence & charts live in `TBAF-Evidence` and `TBAF-Benchmarking`).
+
 *(Historical `rtf_published/relational-token-framework/` and `experimental/nrtf-aww-cleanroom-prototype/` retain their original release tests and manifests untouched.)*
 
 ---
