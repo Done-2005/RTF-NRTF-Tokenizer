@@ -1,0 +1,106 @@
+[
+  {
+    "dataset": "gsm8k_main",
+    "eos_tokens": 1319,
+    "fallback_by_role": {
+      "DELIMITER": 8,
+      "FLOAT_LITERAL": 570,
+      "INTEGER_LITERAL": 1719,
+      "SUBWORD_CONT": 156,
+      "VARIABLE_BINDING": 23952,
+      "WORD": 46
+    },
+    "fallback_pair_tokens": 52902,
+    "fallback_value_tokens": 26451,
+    "r_tokens": 353269,
+    "t_tokens": 1319,
+    "tokenizer": "RTF_0_4_1_RUST",
+    "v_tokens": 353269,
+    "ws_pair_tokens": 266532
+  },
+  {
+    "byte_fallback_tokens": 32310,
+    "dataset": "gsm8k_main",
+    "direct_span_hits": 338310,
+    "eos_tokens": 1319,
+    "fallback_by_class": {
+      "digits": 1923,
+      "identifier_or_word": 30370,
+      "non_ascii": 14,
+      "symbol_or_punct": 3
+    },
+    "subchunk_hits": 2,
+    "tokenizer": "NRTF_0_3_1_RUST",
+    "ws_span_hits": 133273
+  },
+  {
+    "dataset": "cpython_stdlib",
+    "eos_tokens": 179,
+    "fallback_by_role": {
+      "DELIMITER": 6,
+      "FLOAT_LITERAL": 95,
+      "INTEGER_LITERAL": 993,
+      "STRING_LITERAL": 255,
+      "SUBWORD_CONT": 23458,
+      "VARIABLE_BINDING": 18116
+    },
+    "fallback_pair_tokens": 85846,
+    "fallback_value_tokens": 42923,
+    "r_tokens": 453532,
+    "t_tokens": 179,
+    "tokenizer": "RTF_0_4_1_RUST",
+    "v_tokens": 453532,
+    "ws_pair_tokens": 280318
+  },
+  {
+    "byte_fallback_tokens": 89986,
+    "dataset": "cpython_stdlib",
+    "direct_span_hits": 403151,
+    "eos_tokens": 179,
+    "fallback_by_class": {
+      "digits": 1504,
+      "identifier_or_word": 88464,
+      "non_ascii": 12,
+      "symbol_or_punct": 6
+    },
+    "subchunk_hits": 33179,
+    "tokenizer": "NRTF_0_3_1_RUST",
+    "ws_span_hits": 152783
+  },
+  {
+    "dataset": "mbpp_sanitized",
+    "eos_tokens": 257,
+    "fallback_by_role": {
+      "DELIMITER": 56,
+      "EXCEPTION_HANDLING": 3,
+      "FLOAT_LITERAL": 958,
+      "FUNCTION_CALL": 5,
+      "INTEGER_LITERAL": 1584,
+      "STRING_LITERAL": 822,
+      "SUBWORD_CONT": 7690,
+      "VARIABLE_BINDING": 8252
+    },
+    "fallback_pair_tokens": 38740,
+    "fallback_value_tokens": 19370,
+    "r_tokens": 73079,
+    "t_tokens": 257,
+    "tokenizer": "RTF_0_4_1_RUST",
+    "v_tokens": 73079,
+    "ws_pair_tokens": 34476
+  },
+  {
+    "byte_fallback_tokens": 18234,
+    "dataset": "mbpp_sanitized",
+    "direct_span_hits": 52959,
+    "eos_tokens": 257,
+    "fallback_by_class": {
+      "digits": 2330,
+      "identifier_or_word": 15888,
+      "non_ascii": 6,
+      "symbol_or_punct": 10
+    },
+    "subchunk_hits": 3647,
+    "tokenizer": "NRTF_0_3_1_RUST",
+    "ws_span_hits": 18213
+  }
+]

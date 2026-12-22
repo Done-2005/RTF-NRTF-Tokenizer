@@ -1,0 +1,50 @@
+[
+  {
+    "dataset": "gsm8k_main",
+    "expected_vocab_size": 2048,
+    "actual_vocab_size": 2048,
+    "vocab_match": true,
+    "expected_test_raw_tokens": 252689,
+    "actual_test_raw_tokens": 252689,
+    "raw_token_count_match": true,
+    "expected_test_chunks": 1529,
+    "actual_test_chunks": 1529,
+    "exact_chunk_mismatches": 0,
+    "exact_token_id_parity": true,
+    "exact_byte_reconstruction_hits": 1319,
+    "total_docs": 1319,
+    "note": "Compared against Phase 6 cache encoded_splits.pkl test chunks (gsm8k_main__BPE_2K_test_chunks.json)"
+  },
+  {
+    "dataset": "cpython_stdlib",
+    "expected_vocab_size": 2048,
+    "actual_vocab_size": 2048,
+    "vocab_match": true,
+    "expected_test_raw_tokens": 429391,
+    "actual_test_raw_tokens": 429391,
+    "raw_token_count_match": true,
+    "expected_test_chunks": 1764,
+    "actual_test_chunks": 1764,
+    "exact_chunk_mismatches": 0,
+    "exact_token_id_parity": true,
+    "exact_byte_reconstruction_hits": 179,
+    "total_docs": 179,
+    "note": "Compared against Phase 6 cache encoded_splits.pkl test chunks (cpython_stdlib__BPE_2K_test_chunks.json)"
+  },
+  {
+    "dataset": "mbpp_sanitized",
+    "expected_vocab_size": 1880,
+    "actual_vocab_size": 1880,
+    "vocab_match": true,
+    "expected_test_raw_tokens": 49402,
+    "actual_test_raw_tokens": 49402,
+    "raw_token_count_match": true,
+    "expected_test_chunks": null,
+    "actual_test_chunks": null,
+    "exact_chunk_mismatches": null,
+    "exact_token_id_parity": null,
+    "exact_byte_reconstruction_hits": 257,
+    "total_docs": 257,
+    "note": "No Phase 6 encoded_splits.pkl retained for mbpp_sanitized; verified against tokenizer_benchmark_results.json (V=1880, test_tokens=49402)"
+  }
+]
