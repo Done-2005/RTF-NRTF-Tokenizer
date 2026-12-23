@@ -1,5 +1,8 @@
 # `relational-token-framework-v4` (`rtf_v4` v0.4.1 Patch Release)
 
+> [!NOTE]
+> **Engineering / Non-Canonical Line:** Not formally promoted. The sole canonical approved release remains **`RTF 0.2.1`** ([`rtf_published/relational-token-framework/`](../../rtf_published/relational-token-framework/)).
+
 **Status:** Bounded Defect-Remediation Engineering Patch *(Preserves Canonical `RTF 0.2.1` and Phase 8 `RTF 0.4.0` Untouched)*  
 **Package / Import:** `relational-token-framework-v4` (`0.4.1`) / `import rtf_v4`  
 **Dependencies:** Python `>= 3.10`, zero external runtime dependencies.

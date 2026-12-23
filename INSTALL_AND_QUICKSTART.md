@@ -1,37 +1,53 @@
 # Installation & Quickstart Guide (`RTF-NRTF-Tokenizer`)
 
-All Phase 7 and Phase 8 packages are pure Python (`>= 3.10`) with zero external runtime dependencies.
+All Python packages in this repository are pure Python (`>= 3.10`) with zero required external runtime dependencies.
 
 > [!NOTE]
 > **Python 3.12+ Fresh `venv` Tip:** Fresh Python 3.12+ virtual environments bundle `pip` without `setuptools`. Use standard `pip install --no-deps <path>` (PEP 517 build isolation fetches/caches `setuptools>=68`), or run `pip install setuptools` first if installing offline with `--no-build-isolation`.
 
 ---
 
-## 1. Tested Package Installation Commands
+## 1. Primary Installation — Approved Canonical Release (`RTF 0.2.1`)
 
-From the root of a local clone of `Done-2005/RTF-NRTF-Tokenizer`:
+Use this command unless you explicitly need an unpromoted engineering patch or a non-canonical research prototype:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1   # Linux/macOS: source .venv/bin/activate
-
-# Track A — Canonical baseline (0.2.1) and Engineering versions (0.3.0, 0.4.0, 0.4.1 patch)
 pip install --no-deps ./rtf_published/relational-token-framework
-pip install --no-deps ./rtf_engineering/rtf_v0_3_0
-pip install --no-deps ./rtf_engineering/rtf_v0_4_1   # patched 0.4.1 (or ./rtf_engineering/rtf_v0_4_0)
-
-# Track B — Non-canonical clean-room prototypes (0.2.0*, 0.3.0*, 0.3.1* patch)
-pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_2_0
-pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_1   # patched 0.3.1* (or ./experimental/nrtf-aww-cleanroom-v0_3_0)
 ```
 
-Each package uses its own import namespace (`rtf`, `rtf_v3`, `rtf_v4`, `nrtf_v2`, `nrtf_v3`) so they install side by side without symbol collisions.
+Quick verification:
+
+```python
+from rtf import RTF, RTFTokenizer
+
+tok = RTFTokenizer(kind="atoms").fit_texts(
+    ["def add(a, b): return a + b", "The cat sat.", "10 + 32 = 42"],
+    ["python", "english", "math"],
+)
+ids = tok.encode_text("a = 2 + 3", "python")
+print(tok.decode_atoms(ids))
+```
+
+> **Note:** The frozen package's internal `rtf_published/relational-token-framework/README.md` retains its original `0.2.0` heading unmodified for provenance; `pyproject.toml` declares `version = "0.2.1"`. See [`rtf_published/relational-token-framework/README.md`](rtf_published/relational-token-framework/README.md) for the original full API guide and [`examples/`](rtf_published/relational-token-framework/examples/) for examples.
 
 ---
 
-## 2. Verified Usage Examples
+## 2. Engineering Versions *(Non-Canonical — Not Promoted)*
 
-### A. RTF `v0.4.0` (`relational-token-framework-v4`, recommended engineering API)
+> [!WARNING]
+> The packages below (`rtf_v3`, `rtf_v4`) are **engineering/patch lines** from Phases 7–8. They are **not** formally promoted to replace canonical `RTF 0.2.1`. Each uses its own import namespace so it can be installed alongside `rtf` without symbol collisions.
+
+```powershell
+# Phase 7 engineering version (rtf_v3, 0.3.0)
+pip install --no-deps ./rtf_engineering/rtf_v0_3_0
+
+# Phase 8 engineering version (rtf_v4, 0.4.0) or bounded patch (0.4.1)
+pip install --no-deps ./rtf_engineering/rtf_v0_4_1   # patched 0.4.1 (or ./rtf_engineering/rtf_v0_4_0)
+```
+
+### Usage Example — RTF `v0.4.0` / `v0.4.1` (`relational-token-framework-v4`, engineering API)
 
 ```python
 import tempfile
@@ -77,7 +93,7 @@ with tempfile.TemporaryDirectory() as td:
 print("RTF", rtf_v4.__version__, "verified OK")
 ```
 
-### B. RTF `v0.3.0` (`relational-token-framework-v3`, Phase 7 candidate)
+### Usage Example — RTF `v0.3.0` (`relational-token-framework-v3`, Phase 7 engineering version)
 
 ```python
 from rtf_v3 import RTFTokenizerV3
@@ -90,7 +106,22 @@ ids3 = tok3.encode_text("def g():\n    return 2\n")
 assert tok3.decode_source(ids3) == "def g():\n    return 2\n"
 ```
 
-### C. NRTF `v0.3.0` (`nrtf-aww-cleanroom-v3` — Non-Canonical Prototype)
+---
+
+## 3. Experimental NRTF Prototypes *(Strictly Non-Canonical)*
+
+> [!CAUTION]
+> All NRTF packages are **`NON_CANONICAL_INTERNAL_PROTOTYPE_*`** (`G14 PARTIAL`, `P8-CLM-08 NOT_VALIDATED`). Canonical NRTF/AWW identity, rights, and acceptance gates remain unresolved. Do **not** present NRTF as a released or production tokenizer.
+
+```powershell
+# Phase 7 non-canonical prototype (nrtf_v2, 0.2.0*)
+pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_2_0
+
+# Phase 8 non-canonical prototype (nrtf_v3, 0.3.0*) or bounded patch (0.3.1*)
+pip install --no-deps ./experimental/nrtf-aww-cleanroom-v0_3_1   # patched 0.3.1* (or ./experimental/nrtf-aww-cleanroom-v0_3_0)
+```
+
+### Usage Example — NRTF `v0.3.0*` / `v0.3.1*` (`nrtf-aww-cleanroom-v3` — Non-Canonical Prototype)
 
 > [!CAUTION]
 > Always set `max_vocab_size >= 259` (`3` special tokens `[BOS]`, `[EOS]`, `<unk>` plus `256` byte tokens `<0x00>..<0xff>`). Lower values raise `TokenizerError`.
@@ -124,7 +155,7 @@ with tempfile.TemporaryDirectory() as td:
 print("NRTF", nrtf_v3.__version__, CANONICAL_STATUS, "verified OK")
 ```
 
-### D. NRTF `v0.2.0` (`nrtf-aww-cleanroom-v2` — Phase 7 Non-Canonical Prototype)
+### Usage Example — NRTF `v0.2.0*` (`nrtf-aww-cleanroom-v2` — Phase 7 Non-Canonical Prototype)
 
 ```python
 from nrtf_v2 import AwwCleanroomTokenizerV2, AwwTokenizerConfigV2
@@ -138,14 +169,30 @@ assert tok_n2.decode(ids_n2) == "def add(a, b):\n    return a + b\n"
 
 ---
 
-## 3. Running Tests
+## 4. Running Unit Tests
 
 ```powershell
 pip install pytest
-pytest rtf_engineering/rtf_v0_3_0/tests -q             # 5 passed
-pytest rtf_engineering/rtf_v0_4_0/tests -q             # 5 passed
-pytest rtf_engineering/rtf_v0_4_1/tests -q             # 6 passed
-pytest experimental/nrtf-aww-cleanroom-v0_2_0/tests -q # 5 passed
-pytest experimental/nrtf-aww-cleanroom-v0_3_0/tests -q # 4 passed
-pytest experimental/nrtf-aww-cleanroom-v0_3_1/tests -q # 7 passed
+
+# Canonical baseline (RTF 0.2.1)
+pytest rtf_published/relational-token-framework/tests -q
+
+# Engineering patch lines (non-canonical)
+pytest rtf_engineering/rtf_v0_3_0/tests -q             # 5 passed (historical)
+pytest rtf_engineering/rtf_v0_4_0/tests -q             # 5 passed (historical)
+pytest rtf_engineering/rtf_v0_4_1/tests -q             # 6 passed (historical)
+
+# Experimental NRTF prototypes (non-canonical)
+pytest experimental/nrtf-aww-cleanroom-v0_2_0/tests -q # 5 passed (historical)
+pytest experimental/nrtf-aww-cleanroom-v0_3_0/tests -q # 4 passed (historical)
+pytest experimental/nrtf-aww-cleanroom-v0_3_1/tests -q # 7 passed (historical)
 ```
+
+*(Historical pass counts recorded prior to this documentation update; no tests were executed as part of repository organization.)*
+
+## 5. Rust Crates (`rust/`)
+
+- `rust/rtf_v4_rs/` (`0.4.1`, engineering Rust port — not promoted)
+- `rust/nrtf_v3_rs/` (`0.3.1*`, non-canonical Rust prototype)
+
+To build the benchmarking harnesses against these crates without duplicating tokenizer source, see `rust_harnesses/CROSS_REPO_BUILD.md` in [`Done-2005/TBAF-Benchmarking`](https://github.com/Done-2005/TBAF-Benchmarking).
