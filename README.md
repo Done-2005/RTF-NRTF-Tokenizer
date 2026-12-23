@@ -8,6 +8,13 @@
 | **B: TBAF-Evidence** *(planned future name: `TBAF-Evidence-Archive`)* | **Inspect the research evidence** | [Done-2005/TBAF-Evidence](https://github.com/Done-2005/TBAF-Evidence) | `8cb875a18b4b2be325b410cd87239dcf97e5395f` |
 | **C: TBAF-Benchmarking** *(planned future name: `TBAF-Benchmarking-Tools`)* | **Develop and run the benchmarking tools** | [Done-2005/TBAF-Benchmarking](https://github.com/Done-2005/TBAF-Benchmarking) | `4fe41c8ecfbb13104f733215a960519795d399a1` |
 
+## Reproduce the Research
+
+Use the unified reproduction CLI in **Repository C (`Done-2005/TBAF-Benchmarking`)** after cloning all three repositories side-by-side:
+- **Guide & Matrix:** [`REPRODUCTION_GUIDE.md`](https://github.com/Done-2005/TBAF-Benchmarking/blob/main/REPRODUCTION_GUIDE.md) · [`REPRODUCIBILITY_MATRIX.md`](https://github.com/Done-2005/TBAF-Benchmarking/blob/main/REPRODUCIBILITY_MATRIX.md)
+- **Canonical `RTF 0.2.1` unit tests:** `python reproduce.py --task tokenizer-rtf-021` (or `python reproduce.py --all`)
+- **Engineering (`0.3.0 / 0.4.0 / 0.4.1`) & non-canonical NRTF prototype tests:** `python reproduce.py --phase phase7` · `--phase phase8` *(unit tests only; do not attribute engineering benchmark results to `RTF 0.2.1`)*
+
 ---
 
 ## Primary Approved Release: `RTF 0.2.1`
